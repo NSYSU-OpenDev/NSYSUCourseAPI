@@ -1,6 +1,6 @@
 url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS121&Crsname=物理演示,異動,異動教室9/9,False,物理系,PHYS121,1,不分班,"物理演示
-DEMONSTRATION OF PHYSICS",2,期,False,50,1,32,18,"吳紘丞,嚴祖強","二C,D(理PH 5008)","['', 'CD', '', '', '', '', '']",《講授類》,[],False
+DEMONSTRATION OF PHYSICS",2,期,False,50,1,31,19,"吳紘丞,嚴祖強","二C,D(理PH 5008)","['', 'CD', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS201&Crsname=應用數學（一）,,,False,物理系,PHYS201,2,不分班,"應用數學（一）
 APPLIED MATHEMATICS (I)",3,期,True,80,0,33,47,黃信銘,"三6(理PH 1008) 四3,4(理PH 1008)","['', '', '6', '34', '', '', '']","《講授類》
 此為一般組必修課程，提供全英組學生做為選修課程","['金融工程學程', '半導體製程模組學程']",False
