@@ -1,0 +1,4 @@
+Value of root[2253]['selected'] changed from 9 to 8.
+Value of root[2253]['remaining'] changed from 26 to 27.
+Value of root[2257]['selected'] changed from 69 to 68.
+Value of root[2257]['remaining'] changed from 16 to 17.
