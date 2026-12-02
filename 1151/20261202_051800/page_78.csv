@@ -1,16 +1,16 @@
 url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EE5122&Crsname=微機電系統,,,False,電機碩,EE5122,0,不分班,"微機電系統
-MICROELECTROMECHANICAL SYSTEM (MEMS)",3,期,False,50,1,2,48,黃義佑,"三5,6,7(國IR 6002J)","['', '', '567', '', '', '', '']",《講授類》,"['半導體設備工程學程', '半導體元件學程']",False
+MICROELECTROMECHANICAL SYSTEM (MEMS)",3,期,False,50,1,1,49,黃義佑,"三5,6,7(國IR 6002J)","['', '', '567', '', '', '', '']",《講授類》,"['半導體設備工程學程', '半導體元件學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EE5132&Crsname=先進元件分析專題,,,False,電機碩,EE5132,0,不分班,"先進元件分析專題
 INDEPENDENT STUDIES IN ADVANCED DEVICE ANALYSIS",3,期,False,50,0,4,46,馬誠佑,"三5,6,7(工EC 7040)","['', '', '567', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EE5133&Crsname=積體電路技術,新增,8/6,False,電機碩,EE5133,0,不分班,"積體電路技術
-INTEGRATED CIRCUIT TECHNOLOGY",3,期,False,50,0,37,13,劉漢胤,"五2,3,4(工EC 3012)","['', '', '', '', '234', '', '']",《講授類》,"['半導體設備工程學程', '半導體元件學程', '半導體製程模組學程']",False
+INTEGRATED CIRCUIT TECHNOLOGY",3,期,False,50,0,36,14,劉漢胤,"五2,3,4(工EC 3012)","['', '', '', '', '234', '', '']",《講授類》,"['半導體設備工程學程', '半導體元件學程', '半導體製程模組學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EE5137&Crsname=二維材料合成專題,,,False,電機碩,EE5137,0,不分班,"二維材料合成專題
 INDEPENDENT STUDIES IN TWO-DIMENSIONAL MATERIALS FABRICATION",3,期,False,50,0,3,47,陳昶孝,"五8,6,7(工EC 7040)","['', '', '', '', '678', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EE5141&Crsname=氧化物電子專題,,,False,電機碩,EE5141,0,不分班,"氧化物電子專題
 INDEPENDENT STUDIES IN OXIDE-BASED ELECTRONICS",3,期,False,50,0,3,47,劉漢胤,"四2,3,4(工EC 8037)","['', '', '', '234', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EE5142&Crsname=高速電子與光電元件,,,False,電機碩,EE5142,0,不分班,"高速電子與光電元件
-HIGH-SPEED ELECTRONIC AND OPTOELECTRONIC DEVICES",3,期,False,50,1,19,31,劉漢胤,"四8,6,7(工EC 2010)","['', '', '', '678', '', '', '']",《講授類》,[],False
+HIGH-SPEED ELECTRONIC AND OPTOELECTRONIC DEVICES",3,期,False,50,1,18,32,劉漢胤,"四8,6,7(工EC 2010)","['', '', '', '678', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EE5201&Crsname=切換系統控制專題,,,False,電機碩,EE5201,0,不分班,"切換系統控制專題
 SPECIAL TOPICS IN CONTROL OF SWITCHED SYSTEMS",3,期,False,50,0,6,44,李廸章,"二2,3,4(工EC 6015-2)","['', '234', '', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EE5208&Crsname=希爾伯特空間方法與應用,,,False,電機碩,EE5208,0,不分班,"希爾伯特空間方法與應用
