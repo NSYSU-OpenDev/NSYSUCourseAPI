@@ -1,0 +1,16 @@
+Value of root[49]['selected'] changed from 39 to 38.
+Value of root[49]['remaining'] changed from -4 to -3.
+Value of root[96]['selected'] changed from 77 to 76.
+Value of root[96]['remaining'] changed from -27 to -26.
+Value of root[171]['selected'] changed from 98 to 97.
+Value of root[171]['remaining'] changed from -3 to -2.
+Value of root[263]['selected'] changed from 60 to 59.
+Value of root[263]['remaining'] changed from -10 to -9.
+Value of root[377]['selected'] changed from 29 to 28.
+Value of root[377]['remaining'] changed from 1 to 2.
+Value of root[533]['selected'] changed from 6 to 5.
+Value of root[533]['remaining'] changed from 44 to 45.
+Value of root[540]['selected'] changed from 44 to 43.
+Value of root[540]['remaining'] changed from 6 to 7.
+Value of root[551]['selected'] changed from 21 to 20.
+Value of root[551]['remaining'] changed from 29 to 30.
