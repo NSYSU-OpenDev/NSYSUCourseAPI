@@ -1,63 +1,63 @@
 url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP101&Crsname=教育心理學,,,False,中學學程,STP101,0,不分班,"教育心理學
-EDUCATIONAL PSYCHOLOGY",2,期,False,50,0,38,12,馮雅群,"三3,4(社SS 2006)","['', '', '34', '', '', '', '']","《講授類》
+EDUCATIONAL PSYCHOLOGY",2,期,False,50,0,38,12,馮雅群,,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程。",['社會情緒學習與內在永續發展微學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP104&Crsname=教學原理,,,False,中學學程,STP104,0,不分班,"教學原理
-PRINCIPLES OF TEACHING",2,期,False,50,1,20,30,陳威霖,"四B,5(社SS 2006)","['', '', '', 'B5', '', '', '']","《講授類》
+PRINCIPLES OF TEACHING",2,期,False,50,1,20,30,陳威霖,,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程，雙語授課。如欲採計為雙語次專長學分，須於申請通過後始得採計。",['社會情緒學習與內在永續發展微學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP105&Crsname=輔導原理與實務,,,False,中學學程,STP105,0,不分班,"輔導原理與實務
-THEORY AND PRACTICE OF GUIDANCE",2,期,False,50,2,37,13,鄭雯,"一8,9(社SS 2001)","['89', '', '', '', '', '', '']","《講授類》
+THEORY AND PRACTICE OF GUIDANCE",2,期,False,50,2,37,13,鄭雯,,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP110&Crsname=教育概論,異動,更換時間及教室8/13,False,中學學程,STP110,0,不分班,"教育概論
-INTRODUCTION TO EDUCATION",2,期,False,50,0,12,38,張至慶,"四B,5(社SS 2002-1)","['', '', '', 'B5', '', '', '']","《講授類》
+INTRODUCTION TO EDUCATION",2,期,False,50,0,12,38,張至慶,,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程，雙語授課。如欲採計為雙語次專長學分，須於申請通過後始得採計。",['環境教育學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP117&Crsname=班級經營,,,False,中學學程,STP117,0,不分班,"班級經營
-CLASSROOM MANAGEMENT",2,期,False,50,0,47,3,陳利銘,"二3,4(社SS 2001)","['', '34', '', '', '', '', '']","《講授類》
+CLASSROOM MANAGEMENT",2,期,False,50,0,47,3,陳利銘,,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP121&Crsname=性別教育,,,False,中學學程,STP121,0,不分班,"性別教育
-GENDER EDUCATION",2,期,False,25,0,8,17,"宋呈澔,林靜慧","三3,4(社SS 2001)","['', '', '34', '', '', '', '']","《講授類》
+GENDER EDUCATION",2,期,False,25,0,8,17,"宋呈澔,林靜慧",,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程。","['性別研究學程', '社會情緒學習與內在永續發展微學程', '性別與社會微學程', '性別與管理微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP123&Crsname=教學媒體與運用,,,False,中學學程,STP123,0,不分班,"教學媒體與運用
-THE USE OF INSTRUCTIONAL MEDIA",2,期,False,50,0,8,42,陳菁徽,"五3,4(社SS 2006)","['', '', '', '', '34', '', '']","《講授類》
+THE USE OF INSTRUCTIONAL MEDIA",2,期,False,50,0,8,42,陳菁徽,,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程。",['社會情緒學習與內在永續發展微學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP170&Crsname=心理學,異動,增加合授故師8/7,False,中學學程,STP170,0,不分班,"心理學
-INTRODUCTION TO PSYCHOLOGY",3,期,False,10,1,10,0,"邱文彬,鄭雯","一5,6,7(社SS 2001)","['567', '', '', '', '', '', '']","《講授類》
+INTRODUCTION TO PSYCHOLOGY",3,期,False,10,1,10,0,"邱文彬,鄭雯",,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程",['人力資源管理學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP173&Crsname=教育行政,異動,更換教室9/8,False,中學學程,STP173,0,不分班,"教育行政
-EDUCATIONAL ADMINISTRATION",2,期,False,50,1,35,15,林靜慧,"一3,4(社SS 2005)","['34', '', '', '', '', '', '']","《講授類》
+EDUCATIONAL ADMINISTRATION",2,期,False,50,1,35,15,林靜慧,,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP174&Crsname=環境教育,異動,更換教室9/11,False,中學學程,STP174,0,不分班,"環境教育
-ENVIROMENTAL EDUCATION",2,期,False,20,0,20,0,謝百淇,"三6,7(社SS 2001)","['', '', '67', '', '', '', '']","《講授類》
+ENVIROMENTAL EDUCATION",2,期,False,20,0,20,0,謝百淇,,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程。","['永續發展與社會創新微學程', '社會情緒學習與內在永續發展微學程', 'STREAM永續發展培力微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP182&Crsname=探究與實作,,,False,中學學程,STP182,0,不分班,"探究與實作
-INQUIRY AND PRACTICE",2,期,False,50,1,8,42,楊淑晴,"二8,9(社SS 2006)","['', '89', '', '', '', '', '']","《講授類》
+INQUIRY AND PRACTICE",2,期,False,50,1,8,42,楊淑晴,,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程","['社會情緒學習與內在永續發展微學程', 'STREAM永續發展培力微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP250&Crsname=適性教學,,,False,中學學程,STP250,0,不分班,"適性教學
-ADAPTIVE EDUCATION",2,期,False,50,0,10,40,陳菁徽,"五5,6(社SS 2006)","['', '', '', '', '56', '', '']","《講授類》
+ADAPTIVE EDUCATION",2,期,False,50,0,10,40,陳菁徽,,"['', '', '', '', '', '', '']","《講授類》
 本課程為教育學程課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP260&Crsname=自然領域-化學科/化學專長教材教法,異動,更換教室9/11,False,中學學程,STP260,0,不分班,"自然領域-化學科/化學專長教材教法
-SUBJECT MATTER AND PEDAGOGY FOR SCIENCE/CHEMISTRY",2,期,False,50,0,1,49,李偉廷,"一B,5(社SS 2002-2)","['B5', '', '', '', '', '', '']","《講授類》
+SUBJECT MATTER AND PEDAGOGY FOR SCIENCE/CHEMISTRY",2,期,False,50,0,1,49,李偉廷,,"['', '', '', '', '', '', '']","《講授類》
 本課程為中等教育學程課程，需修畢(含當學期修習)教育基礎必選課程至少4學分、教育方法必選課程至少4學分，選修至少4學分，共計12學分，始得修習本課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP262&Crsname=自然領域-物理科/物理專長教材教法,異動,確認教師9/14,False,中學學程,STP262,0,不分班,"自然領域-物理科/物理專長教材教法
-SUBJECT MATTER AND PEDAGOGY FOR SCIENCE/PHYSICS",2,期,False,50,1,1,49,郭俐蘭,"四6,7(社SS 2004-3)","['', '', '', '67', '', '', '']","《講授類》
+SUBJECT MATTER AND PEDAGOGY FOR SCIENCE/PHYSICS",2,期,False,50,1,1,49,郭俐蘭,,"['', '', '', '', '', '', '']","《講授類》
 本課程為中等教育學程課程，需修畢(含當學期修習)教育基礎必選課程至少4學分、教育方法必選課程至少4學分，選修至少4學分，共計12學分，始得修習本課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP264&Crsname=自然領域-生物科/生物專長教材教法,,,False,中學學程,STP264,0,不分班,"自然領域-生物科/生物專長教材教法
-SUBJECT MATTER AND PEDAGOGY FOR SCIENCE/BIOLOGY",2,期,False,50,0,2,48,王麗雅,"一8,9(社SS 2002-2)","['89', '', '', '', '', '', '']","《講授類》
+SUBJECT MATTER AND PEDAGOGY FOR SCIENCE/BIOLOGY",2,期,False,50,0,2,48,王麗雅,,"['', '', '', '', '', '', '']","《講授類》
 本課程為中等教育學程課程，需修畢(含當學期修習)教育基礎必選課程至少4學分、教育方法必選課程至少4學分，選修至少4學分，共計12學分，始得修習本課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP266&Crsname=語文領域-國語文專長教材教法,,,False,中學學程,STP266,0,不分班,"語文領域-國語文專長教材教法
-SUBJECT MATTER AND PEDAGOGY FOR CHINESE",2,期,False,50,0,13,37,陳威霖,"五B,5(社SS 2005)","['', '', '', '', 'B5', '', '']","《講授類》
+SUBJECT MATTER AND PEDAGOGY FOR CHINESE",2,期,False,50,0,13,37,陳威霖,,"['', '', '', '', '', '', '']","《講授類》
 本課程為中等教育學程課程，需修畢(含當學期修習)教育基礎必選課程至少4學分、教育方法必選課程至少4學分，選修至少4學分，共計12學分，始得修習本課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP268&Crsname=語文領域-英語文專長教材教法,異動,更換教室9/8,False,中學學程,STP268,0,不分班,"語文領域-英語文專長教材教法
-SUBJECT MATTER AND PEDAGOGY FOR ENGLISH",2,期,False,50,0,3,47,張宇慧,"一8,9(社SS 2002-1)","['89', '', '', '', '', '', '']","《講授類》
+SUBJECT MATTER AND PEDAGOGY FOR ENGLISH",2,期,False,50,0,3,47,張宇慧,,"['', '', '', '', '', '', '']","《講授類》
 本課程為中等教育學程課程，需修畢(含當學期修習)教育基礎必選課程至少4學分、教育方法必選課程至少4學分，選修至少4學分，共計12學分，始得修習本課程。",[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP270&Crsname=數學領域-數學專長教材教法,,,False,中學學程,STP270,0,不分班,"數學領域-數學專長教材教法
-MATHEMATICS TEACHING METHODS",2,期,False,50,0,3,47,黃家杰,"三A,1(社SS 2002-2)","['', '', 'A1', '', '', '', '']","《講授類》
+MATHEMATICS TEACHING METHODS",2,期,False,50,0,3,47,黃家杰,,"['', '', '', '', '', '', '']","《講授類》
 本課程為中等教育學程課程，需修畢(含當學期修習)教育基礎必選課程至少4學分、教育方法必選課程至少4學分，選修至少4學分，共計12學分，始得修習本課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP272&Crsname=社會領域-公民與社會專長教材教法,異動,更換時間及教室8/13,False,中學學程,STP272,0,不分班,"社會領域-公民與社會專長教材教法
-SUBJECT MATTER AND PEDAGOGY FOR SOCIAL STUDIES",2,期,False,50,0,3,47,張至慶,"四3,4(社SS 2005)","['', '', '', '34', '', '', '']","《講授類》
+SUBJECT MATTER AND PEDAGOGY FOR SOCIAL STUDIES",2,期,False,50,0,3,47,張至慶,,"['', '', '', '', '', '', '']","《講授類》
 本課程為中等教育學程課程，需修畢(含當學期修習)教育基礎必選課程至少4學分、教育方法必選課程至少4學分，選修至少4學分，共計12學分，始得修習本課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP274&Crsname=藝術領域-音樂藝術專長教材教法,,,False,中學學程,STP274,0,不分班,"藝術領域-音樂藝術專長教材教法
-SUBJECT MATTER AND PEDAGOGY FOR ARTS/MUSIC",2,期,False,50,0,12,38,洪佳慧,"三3,4(社SS 2005)","['', '', '34', '', '', '', '']","《講授類》
+SUBJECT MATTER AND PEDAGOGY FOR ARTS/MUSIC",2,期,False,50,0,12,38,洪佳慧,,"['', '', '', '', '', '', '']","《講授類》
 本課程為中等教育學程課程，需修畢(含當學期修習)教育基礎必選課程至少4學分、教育方法必選課程至少4學分，選修至少4學分，共計12學分，始得修習本課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=STP276&Crsname=藝術領域-表演藝術專長教材教法,,,False,中學學程,STP276,0,不分班,"藝術領域-表演藝術專長教材教法
 SUBJECT MATTER AND PEDAGOGY FOR ARTS/PERFORMING ARTS",2,期,False,50,0,1,49,鍾佳玲,"三3,4(社SS 2004-3)","['', '', '34', '', '', '', '']","《講授類》
@@ -356,52 +356,52 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEPE232
 SPORT & HEALTH: BASIC TABLE TENNIS ASSEMBLED TRAINING CLASS",1,期,True,100,0,9,91,莊智淵,一A() 三A(),"['A', '', 'A', '', '', '', '']","《體育類》
 限大二以上選修且本校校隊學生需自行加選；非校隊加選以零分計。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEPE303&Crsname=運動與健康：進階集訓班,異動,確認教師8/11,False,運動進階(選),GEPE303,3,不分班,"運動與健康：進階集訓班
-SPORT & HEALTH:  ADVANCED ASSEMBLED TRAINING CLASS",2,期,False,100,1,36,64,"林國欽,羅凱暘,蔡鋒樺,黃義博",,"['', '', '', '', '', '', '']","《體育類》
+SPORT & HEALTH:  ADVANCED ASSEMBLED TRAINING CLASS",2,期,False,100,1,36,64,"林國欽,羅凱暘,蔡鋒樺,黃義博",二A() 四A(),"['', 'A', '', 'A', '', '', '']","《體育類》
 限大三以上選修且本校校隊學生需自行加選；非校隊加選以零分計。以運動績優管道入學之學生必修此課程二學期。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEPE306&Crsname=運動與健康：進階競技桌球,,,False,運動進階(選),GEPE306,3,不分班,"運動與健康：進階競技桌球
-SPORT & HEALTH ADVANCED ATHLETIC TABLE TENNIS TRAINING",2,期,False,24,0,19,5,莊智淵,,"['', '', '', '', '', '', '']","《體育類》
+SPORT & HEALTH ADVANCED ATHLETIC TABLE TENNIS TRAINING",2,期,False,24,0,19,5,莊智淵,"三3,4(桌球室/Table tennis room)","['', '', '34', '', '', '', '']","《體育類》
 限大三以上選修。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEPE307&Crsname=運動與健康：進階桌球集訓班,,,False,運動進階(選),GEPE307,3,不分班,"運動與健康：進階桌球集訓班
-SPORT & HEALTH:ADVANCED TABLE TENNIS ASSEMBLED TRAINING CLASS",2,期,False,100,0,3,97,莊智淵,,"['', '', '', '', '', '', '']","《體育類》
+SPORT & HEALTH:ADVANCED TABLE TENNIS ASSEMBLED TRAINING CLASS",2,期,False,100,0,3,97,莊智淵,二A() 四A() 五A(),"['', 'A', '', 'A', 'A', '', '']","《體育類》
 限大三以上選修。本校校隊學生需自行加選，非校隊加選以零分計算。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2105&Crsname=莎劇與文化詮釋,,,False,博雅向度一,GEAE2105,0,不分班,"莎劇與文化詮釋
-APPROACHING SHAKESPEARE：FROM PAGE TO PERFORMANCE",3,期,True,50,9,55,-5,林季怡,,"['', '', '', '', '', '', '']",《講授類》,"['生成式AI素養微學程', '國際素養微學程']",False
+APPROACHING SHAKESPEARE：FROM PAGE TO PERFORMANCE",3,期,True,50,9,55,-5,林季怡,"四8,6,7(通GE 2006)","['', '', '', '678', '', '', '']",《講授類》,"['生成式AI素養微學程', '國際素養微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2108&Crsname=台灣社會與文化,,,False,博雅向度一,GEAE2108,0,不分班,"台灣社會與文化
-SOCIETY AND CULTURE IN TAIWAN",3,期,True,80,6,84,-4,江政寬,,"['', '', '', '', '', '', '']",《講授類》,"['日本研究學程', '環境教育學程', '地方創生與區域治理微學程', '地方敘事與創生學程', '社區文創微學程', '台日跨文化微學程', '地方敘事與文化設計微學程', '地方創生與永續發展整合學程', '臺灣研究學程', '地方發展與永續農業微學程']",False
+SOCIETY AND CULTURE IN TAIWAN",3,期,True,80,6,84,-4,江政寬,"一5,6,7(通GE 1008)","['567', '', '', '', '', '', '']",《講授類》,"['日本研究學程', '環境教育學程', '地方創生與區域治理微學程', '地方敘事與創生學程', '社區文創微學程', '台日跨文化微學程', '地方敘事與文化設計微學程', '地方創生與永續發展整合學程', '臺灣研究學程', '地方發展與永續農業微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2109&Crsname=生命禮儀與文化詮釋,,,False,博雅向度一,GEAE2109,0,不分班,"生命禮儀與文化詮釋
-ANALYSIS OF CULTURE PERSPECTIVE ABOUT LIFE CEREMONY",3,期,True,80,15,80,0,楊濟襄,,"['', '', '', '', '', '', '']","《講授類》
+ANALYSIS OF CULTURE PERSPECTIVE ABOUT LIFE CEREMONY",3,期,True,80,15,80,0,楊濟襄,"一2,3,4(文LA 0002)","['234', '', '', '', '', '', '']","《講授類》
 限非中文系學生修習",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2113&Crsname=通識專題講座：美學與文化識讀,,,False,博雅向度一,GEAE2113,0,不分班,"通識專題講座：美學與文化識讀
-LECTURESHIP ON GENERAL EDUCATION－ESTHETICS AND CULTURAL LITERACY",2,期,True,110,22,116,-6,"吳亦昕,林季怡",,"['', '', '', '', '', '', '']",《演講/參訪》,"['日本研究學程', '法國語言、文化與社會學程', '地方敘事與創生學程']",False
+LECTURESHIP ON GENERAL EDUCATION－ESTHETICS AND CULTURAL LITERACY",2,期,True,110,22,116,-6,"吳亦昕,林季怡","一6,7(通GE 1010)","['67', '', '', '', '', '', '']",《演講/參訪》,"['日本研究學程', '法國語言、文化與社會學程', '地方敘事與創生學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2117&Crsname=當代劇場藝術的價值與思維,,,False,博雅向度一,GEAE2117,0,不分班,"當代劇場藝術的價值與思維
-MODERNISM IN THEATRE",2,期,True,50,5,46,4,林宜誠,,"['', '', '', '', '', '', '']","《講授類》
+MODERNISM IN THEATRE",2,期,True,50,5,46,4,林宜誠,"二8,9(文FA 3007)","['', '89', '', '', '', '', '']","《講授類》
 限非劇藝系學生修習","['法國語言、文化與社會學程', '音樂劇學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2127&Crsname=台灣的族群文化與文學,,,False,博雅向度一,GEAE2127,0,不分班,"台灣的族群文化與文學
-TAIWAN ETHNIC CULTURE AND LITERATURE",3,期,True,50,4,53,-3,劉庭彰,,"['', '', '', '', '', '', '']",《講授類》,[],False
+TAIWAN ETHNIC CULTURE AND LITERATURE",3,期,True,50,4,53,-3,劉庭彰,"五3,4,B(西SW 1005)","['', '', '', '', '34B', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2135&Crsname=創意繪畫之美學實踐,,,False,博雅向度一,GEAE2135,0,不分班,"創意繪畫之美學實踐
-AESTHETIC PRACTICE OF CREATIVE PAINTING",2,期,True,50,4,53,-3,王以亮,,"['', '', '', '', '', '', '']",《講授類》,"['臺灣研究學程', 'STREAM永續發展培力微學程']",False
+AESTHETIC PRACTICE OF CREATIVE PAINTING",2,期,True,50,4,53,-3,王以亮,"一8,7(文FA 3009)","['78', '', '', '', '', '', '']",《講授類》,"['臺灣研究學程', 'STREAM永續發展培力微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2144&Crsname=美學與美感體驗,,,False,博雅向度一,GEAE2144,0,不分班,"美學與美感體驗
-AESTHETICS AND AESTHETIC EXPERIENCE",2,期,True,50,9,56,-6,王以亮,,"['', '', '', '', '', '', '']",《講授類》,[],False
+AESTHETICS AND AESTHETIC EXPERIENCE",2,期,True,50,9,56,-6,王以亮,"三3,4(通GE 2006)","['', '', '34', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2148&Crsname=藝術行政與管理,,,False,博雅向度一,GEAE2148,0,不分班,"藝術行政與管理
-ARTS ADMINISTRATION AND MANAGEMENT",3,期,True,50,2,65,-15,張正霖,,"['', '', '', '', '', '', '']",《講授類》,[],False
+ARTS ADMINISTRATION AND MANAGEMENT",3,期,True,50,2,65,-15,張正霖,"三2,3,4(文FA 3007)","['', '', '234', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2154&Crsname=探索音樂劇表演,,,False,博雅向度一,GEAE2154,0,不分班,"探索音樂劇表演
-EXPLORING MUSICAL THEATRE THROUGH PERFORMANCE",3,期,True,50,1,51,-1,林宜誠,,"['', '', '', '', '', '', '']",《展演》,[],False
+EXPLORING MUSICAL THEATRE THROUGH PERFORMANCE",3,期,True,50,1,51,-1,林宜誠,"四5,6,7(通GE 4016)","['', '', '', '567', '', '', '']",《展演》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2155&Crsname=世界音樂,異動,更換時間6/29,False,博雅向度一,GEAE2155,0,不分班,"世界音樂
-WORLD MUSIC",2,期,True,50,5,59,-9,楊妮蓉,,"['', '', '', '', '', '', '']","《講授類》
+WORLD MUSIC",2,期,True,50,5,59,-9,楊妮蓉,"一3,4(文FA 7003)","['34', '', '', '', '', '', '']","《講授類》
 音樂系「世界音樂」與校內外音樂系相關系所課程不得抵免本課程",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2156&Crsname=西洋文學導讀,,,False,博雅向度一,GEAE2156,0,不分班,"西洋文學導讀
-GUIDED READINGS OF WESTERN LITERATURE",3,期,True,80,17,96,-16,盧莉茹,,"['', '', '', '', '', '', '']","《講授類》
+GUIDED READINGS OF WESTERN LITERATURE",3,期,True,80,17,96,-16,盧莉茹,"二5,6,7(文LA 0002)","['', '567', '', '', '', '', '']","《講授類》
 本課程為優先選修課程，依選課須知規定，優先條件為第一篩選順序，志願序或點數加選為次要篩選順序。優先條件順序:(1)全英語學士專班(分組/班)學生。(2)其他學士班學生。",['法國語言、文化與社會學程'],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2204&Crsname=自由與責任,,,False,博雅向度二,GEAE2204,0,不分班,"自由與責任
-FREEDOM AND RESPONSIBILITY",3,期,True,50,13,48,2,戴遠雄,,"['', '', '', '', '', '', '']",《講授類》,['國際素養微學程'],False
+FREEDOM AND RESPONSIBILITY",3,期,True,50,13,48,2,戴遠雄,"二2,3,4(文LA 1004)","['', '234', '', '', '', '', '']",《講授類》,['國際素養微學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2205&Crsname=視覺文化與哲學反思,,,False,博雅向度二,GEAE2205,0,不分班,"視覺文化與哲學反思
-VISUAL CULTURE AND PHILOSOPHICAL REFLECTION",3,期,True,80,18,90,-10,楊婉儀,,"['', '', '', '', '', '', '']",《講授類》,"['臺灣研究學程', '法國語言、文化與社會學程', '生成式AI素養微學程']",False
+VISUAL CULTURE AND PHILOSOPHICAL REFLECTION",3,期,True,80,18,90,-10,楊婉儀,"四2,3,4(通GE 1010)","['', '', '', '234', '', '', '']",《講授類》,"['臺灣研究學程', '法國語言、文化與社會學程', '生成式AI素養微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2207&Crsname=文化差異與倫理規範,,,False,博雅向度二,GEAE2207,0,不分班,"文化差異與倫理規範
-CULTURAL DIFFERENCE AND ETHICAL NORMS",3,期,True,50,8,47,3,游淙祺,,"['', '', '', '', '', '', '']",《講授類》,"['臺灣研究學程', '法國語言、文化與社會學程', '跨文化人文思潮與美學微學程', '國際素養微學程']",False
+CULTURAL DIFFERENCE AND ETHICAL NORMS",3,期,True,50,8,47,3,游淙祺,"一5,6,7(文LA 0001)","['567', '', '', '', '', '', '']",《講授類》,"['臺灣研究學程', '法國語言、文化與社會學程', '跨文化人文思潮與美學微學程', '國際素養微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2209&Crsname=東方哲學思想(二),,,False,博雅向度二,GEAE2209,0,不分班,"東方哲學思想(二)
-EASTERN PHILOSOPHY (2)",2,期,True,50,2,63,-13,陳立驤,,"['', '', '', '', '', '', '']",《講授類》,[],False
+EASTERN PHILOSOPHY (2)",2,期,True,50,2,63,-13,陳立驤,"一3,4(通GE 1008)","['34', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2210&Crsname=生命教育,,,False,博雅向度二,GEAE2210,0,不分班,"生命教育
-LIFE EDUCATION",2,期,True,50,1,58,-8,楊婉儀,,"['', '', '', '', '', '', '']",《講授類》,"['臺灣研究學程', '與社會交往的表演藝術微學程']",False
+LIFE EDUCATION",2,期,True,50,1,58,-8,楊婉儀,"三3,4(文LA 0001)","['', '', '34', '', '', '', '']",《講授類》,"['臺灣研究學程', '與社會交往的表演藝術微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2215&Crsname=女性主義思潮,,,False,博雅向度二,GEAE2215,0,不分班,"女性主義思潮
 FEMINISMS THOUGHTS",2,期,True,50,11,66,-16,陳美華,"二6,7(社SS 4004-2)","['', '67', '', '', '', '', '']",《講授類》,"['法國語言、文化與社會學程', '性別研究學程', '性別與社會微學程', '性別與管理微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAE2219&Crsname=生命倫理的探索,,,False,博雅向度二,GEAE2219,0,不分班,"生命倫理的探索
@@ -3871,46 +3871,46 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=CHEM631
 CHEMISTRY, PHYSICS, AND MATERIALS OF SEMICONDUCTORS",3,期,False,60,5,69,-9,"李志聰,謝建台","五5,6,7(理SC 1005)","['', '', '', '', '567', '', '']","《講授類》
 本課程不列入化學碩、博班9學分必選課程。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PH60001&Crsname=機器學習量子材料物理專題研討（一）,,,False,物理碩,PH60001,2,不分班,"機器學習量子材料物理專題研討（一）
-SEMINAR IN MACHINE LEARNING QUANTUM MATERIALS PHYSICS (I)",3,期,False,50,0,6,44,莊豐權,,"['', '', '', '', '', '', '']",《研討類》,[],True
+SEMINAR IN MACHINE LEARNING QUANTUM MATERIALS PHYSICS (I)",3,期,False,50,0,6,44,莊豐權,"四A,1,B(理PH 4007)","['', '', '', 'A1B', '', '', '']",《研討類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PH60003&Crsname=機器學習物理應用專題（一）,,,False,物理碩,PH60003,2,不分班,"機器學習物理應用專題（一）
-INDEPENDENT STUDIES IN MACHINE LEARNING APPLICATIONS IN PHYSICS (I)",3,期,False,50,0,1,49,狄米契,,"['', '', '', '', '', '', '']",《獨立研究》,[],True
+INDEPENDENT STUDIES IN MACHINE LEARNING APPLICATIONS IN PHYSICS (I)",3,期,False,50,0,1,49,狄米契,"四3,4,B(理PH 6005)","['', '', '', '34B', '', '', '']",《獨立研究》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PH60007&Crsname=生醫光電與微流體系統專題（一）,,,False,物理碩,PH60007,2,不分班,"生醫光電與微流體系統專題（一）
-INDEPENDENT STUDIES IN BIOMEDICAL PHOTONICS AND MICROFLUIDICS SYSTEM (I)",3,期,False,50,0,1,49,洪昇廷,,"['', '', '', '', '', '', '']",《獨立研究》,[],True
+INDEPENDENT STUDIES IN BIOMEDICAL PHOTONICS AND MICROFLUIDICS SYSTEM (I)",3,期,False,50,0,1,49,洪昇廷,"一A,1,B(理PH 6008)","['A1B', '', '', '', '', '', '']",《獨立研究》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PH60013&Crsname=太赫茲時域光譜和單像素相機專題(一),,,False,物理碩,PH60013,2,不分班,"太赫茲時域光譜和單像素相機專題(一)
-INDEPENDENT STUDIES IN TIME-DOMAIN TERAHERTZ SPECTROSCOPY AND SINGLE-PIXEL CAMERAS (I)",3,期,False,50,0,2,48,史丹哲夫,,"['', '', '', '', '', '', '']","《獨立研究》
+INDEPENDENT STUDIES IN TIME-DOMAIN TERAHERTZ SPECTROSCOPY AND SINGLE-PIXEL CAMERAS (I)",3,期,False,50,0,2,48,史丹哲夫,"四A,1,B(理PH 3008)","['', '', '', 'A1B', '', '', '']","《獨立研究》
 As a prerequisite you need to have studied Maxwell’s equations and have some understanding about the propagation of electromagnetic waves in 1-dimension. Further, must be able to do basic programming in Matlab, Python or Julia (either programming lan",[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PH60015&Crsname=電波天文與星際介質專題(一),,,False,物理碩,PH60015,2,不分班,"電波天文與星際介質專題(一)
-INDEPENDENT STUDIES IN RADIO INTERFEROMETRY AND INSTERSTELLAR MEDIUM (I)",3,期,False,50,0,1,49,呂浩宇,,"['', '', '', '', '', '', '']","《獨立研究》
+INDEPENDENT STUDIES IN RADIO INTERFEROMETRY AND INSTERSTELLAR MEDIUM (I)",3,期,False,50,0,1,49,呂浩宇,"五A,1,B(理SC 2006-3)","['', '', '', '', 'A1B', '', '']","《獨立研究》
 選課需經老師同意",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PH60019&Crsname=低維材料表徵和物理設備專題(一),,,False,物理碩,PH60019,2,不分班,"低維材料表徵和物理設備專題(一)
-INDEPENDENT STUDIES IN LOW-DIMENSIONAL MATERIALS CHARACTERIZATIONS AND PHYSICS DEVICES (I)",3,期,False,50,0,1,49,范越芳,,"['', '', '', '', '', '', '']",《獨立研究》,[],True
+INDEPENDENT STUDIES IN LOW-DIMENSIONAL MATERIALS CHARACTERIZATIONS AND PHYSICS DEVICES (I)",3,期,False,50,0,1,49,范越芳,"四A,1,B(理PH 7011)","['', '', '', 'A1B', '', '', '']",《獨立研究》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PH60023&Crsname=量子磁性材料專題（一）,,,False,物理碩,PH60023,2,不分班,"量子磁性材料專題（一）
-INDEPENDENT STUDIES IN  QUANTUM MAGNETIC MATERIALS (I)",3,期,False,50,0,3,47,吳紘丞,,"['', '', '', '', '', '', '']",《獨立研究》,[],True
+INDEPENDENT STUDIES IN  QUANTUM MAGNETIC MATERIALS (I)",3,期,False,50,0,3,47,吳紘丞,"四A,1,B(理PH 3006)","['', '', '', 'A1B', '', '', '']",《獨立研究》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS501&Crsname=量子力學,,,False,物理碩,PHYS501,1,不分班,"量子力學
-QUANTUM MECHANICS",3,期,False,50,1,39,11,林德鴻,,"['', '', '', '', '', '', '']",《講授類》,"['量子材料微學程', '半導體製程模組學程', '矽光子暨半導體學程', '半導體元件學程']",True
+QUANTUM MECHANICS",3,期,False,50,1,39,11,林德鴻,"四2,3,4(理PH 1009)","['', '', '', '234', '', '', '']",《講授類》,"['量子材料微學程', '半導體製程模組學程', '矽光子暨半導體學程', '半導體元件學程']",True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS503&Crsname=書報討論（一）,,,False,物理碩,PHYS503,1,不分班,"書報討論（一）
-SEMINAR (I)",1,期,True,50,0,36,14,史丹哲夫,,"['', '', '', '', '', '', '']",《演講/參訪》,[],True
+SEMINAR (I)",1,期,True,50,0,36,14,史丹哲夫,四6(理PH 2006),"['', '', '', '6', '', '', '']",《演講/參訪》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS505&Crsname=古典力學,,,False,物理碩,PHYS505,1,不分班,"古典力學
-CLASSICAL MECHANICS",3,期,False,50,0,13,37,黃信銘,,"['', '', '', '', '', '', '']",《講授類》,[],True
+CLASSICAL MECHANICS",3,期,False,50,0,13,37,黃信銘,"二2,3,4(理PH 5008)","['', '234', '', '', '', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS506&Crsname=電動力學導論,,,False,物理碩,PHYS506,1,不分班,"電動力學導論
-INTRODUCTION TO ELECTRODYNAMICS",3,期,False,50,1,43,7,狄米契,,"['', '', '', '', '', '', '']",《講授類》,[],True
+INTRODUCTION TO ELECTRODYNAMICS",3,期,False,50,1,43,7,狄米契,"五2,3,4(理PH 5008)","['', '', '', '', '234', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS525&Crsname=半導體材料與物理,,,False,物理碩,PHYS525,1,不分班,"半導體材料與物理
-SEMICONDUCTOR MATERIALS AND PHYSICS",3,期,False,50,0,36,14,余健文,,"['', '', '', '', '', '', '']",《講授類》,[],True
+SEMICONDUCTOR MATERIALS AND PHYSICS",3,期,False,50,0,36,14,余健文,"二8,6,7(理PH 1009)","['', '678', '', '', '', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS601&Crsname=凝體物理（一）,,,False,物理碩,PHYS601,2,不分班,"凝體物理（一）
-CONDENSED MATTERPHYSIS (I)",3,期,False,50,2,37,13,余健文,,"['', '', '', '', '', '', '']",《講授類》,['量子材料微學程'],True
+CONDENSED MATTERPHYSIS (I)",3,期,False,50,2,37,13,余健文,"三2,3,4(理PH 2006)","['', '', '234', '', '', '', '']",《講授類》,['量子材料微學程'],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS611&Crsname=書報討論（三）,,,False,物理碩,PHYS611,2,不分班,"書報討論（三）
-SEMINAR (III)",1,期,False,50,0,6,44,史丹哲夫,,"['', '', '', '', '', '', '']","《演講/參訪》
+SEMINAR (III)",1,期,False,50,0,6,44,史丹哲夫,四7(理PH 2006),"['', '', '', '7', '', '', '']","《演講/參訪》
 需先修習書報討論(一)",[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS650&Crsname=磁物理,,,False,物理碩,PHYS650,2,不分班,"磁物理
-PHYSICS OF MAGNETISM",3,期,False,50,1,19,31,周雄,,"['', '', '', '', '', '', '']",《講授類》,[],True
+PHYSICS OF MAGNETISM",3,期,False,50,1,19,31,周雄,"三5,6,7(理PH 5008)","['', '', '567', '', '', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS679&Crsname=相對論量子自旋專題（一）,,,False,物理碩,PHYS679,2,不分班,"相對論量子自旋專題（一）
-INDEPENDENT STUDIES IN RELATIVISTIC QUANTUM SPIN (I)",3,期,False,50,0,1,49,陳宗緯,,"['', '', '', '', '', '', '']",《獨立研究》,[],True
+INDEPENDENT STUDIES IN RELATIVISTIC QUANTUM SPIN (I)",3,期,False,50,0,1,49,陳宗緯,"三A,1,B(理PH 7006)","['', '', 'A1B', '', '', '', '']",《獨立研究》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS681&Crsname=非區域自旋閥專題研究(一),新增,8/17,False,物理碩,PHYS681,2,不分班,"非區域自旋閥專題研究(一)
-INDEPENDENT STUDIES IN NON-LOCAL SPIN VALVE (I)",3,期,False,50,0,3,47,黃旭明,,"['', '', '', '', '', '', '']",《獨立研究》,[],True
+INDEPENDENT STUDIES IN NON-LOCAL SPIN VALVE (I)",3,期,False,50,0,3,47,黃旭明,"一A,1,B(理PH 2008)","['A1B', '', '', '', '', '', '']",《獨立研究》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS687&Crsname=科學寫作（一）,,,False,物理碩,PHYS687,2,不分班,"科學寫作（一）
-SCIENTIFIC WRITING（I）",3,期,False,50,0,17,33,呂浩宇,,"['', '', '', '', '', '', '']",《講授類》,[],False
+SCIENTIFIC WRITING（I）",3,期,False,50,0,17,33,呂浩宇,"五5,6,7(理PH 5008)","['', '', '', '', '567', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS690&Crsname=低維度光電材料專題研究（一）,,,False,物理碩,PHYS690,2,不分班,"低維度光電材料專題研究（一）
-INDEPENDENT STUDIES IN LOW-DIMENSIONAL OPTOELECTRONIC MATERIALS （I）",3,期,False,50,0,2,48,盧怡穎,,"['', '', '', '', '', '', '']",《獨立研究》,[],True
+INDEPENDENT STUDIES IN LOW-DIMENSIONAL OPTOELECTRONIC MATERIALS （I）",3,期,False,50,0,2,48,盧怡穎,"五A,1,B(理PH 6009)","['', '', '', '', 'A1B', '', '']",《獨立研究》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS692&Crsname=隱形科學專題（一）,,,False,物理碩,PHYS692,2,不分班,"隱形科學專題（一）
 INDEPENDENT STUDIES IN SCIENCE OF INVISIBILITY (I)",3,期,False,50,0,1,49,林德鴻,"三A,1,B(理PH 7001)","['', '', 'A1B', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PHYS694&Crsname=拓樸物理專題研究（一）,,,False,物理碩,PHYS694,2,不分班,"拓樸物理專題研究（一）
@@ -5960,31 +5960,31 @@ WEB TECHNOLOGY STRATEGY APPLICATION",1.5,期,True,80,0,71,9,"張榮華,李家瑩
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA922B&Crsname=網路科技策略運用,,,True,EMBA碩專,EMBA922B,2,不分班,"網路科技策略運用
 WEB TECHNOLOGY STRATEGY APPLICATION",1.5,期,True,50,0,27,23,"張榮華,李家瑩,李雅靖","五E,F(台北)","['', '', '', '', 'EF', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA927&Crsname=策略行銷管理,,,True,EMBA碩專,EMBA927,1,不分班,"策略行銷管理
-STRATEGIC MARKETING MANAGEMENT",3,期,True,80,0,72,8,"張純端,黃明新","五A,1,2(圖資中信廳)","['', '', '', '', 'A12', '', '']",《講授類》,[],False
+STRATEGIC MARKETING MANAGEMENT",3,期,True,80,0,72,8,"張純端,黃明新",,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA934&Crsname=管理經濟學,,,True,EMBA碩專,EMBA934,1,不分班,"管理經濟學
-MANAGERIAL ECONOMICS",3,期,True,80,0,72,8,吳基逞,"五D,E,F(圖資中信廳)","['', '', '', '', 'DEF', '', '']",《講授類》,[],False
+MANAGERIAL ECONOMICS",3,期,True,80,0,72,8,吳基逞,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA934B&Crsname=管理經濟學,,,True,EMBA碩專,EMBA934B,2,不分班,"管理經濟學
-MANAGERIAL ECONOMICS",2,期,True,50,0,27,23,吳基逞,"六5,6(台北)","['', '', '', '', '', '56', '']",《講授類》,[],False
+MANAGERIAL ECONOMICS",2,期,True,50,0,27,23,吳基逞,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA940A&Crsname=管理會計與財報分析,,,True,EMBA碩專,EMBA940A,1,不分班,"管理會計與財報分析
-MANAGEMENT ACCOUNTING AND FINANCIAL STATEMENT ANALYSIS",2,期,True,50,0,16,34,陳安琳,"六A,1(台北)","['', '', '', '', '', 'A1', '']",《講授類》,[],False
+MANAGEMENT ACCOUNTING AND FINANCIAL STATEMENT ANALYSIS",2,期,True,50,0,16,34,陳安琳,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA947&Crsname=企業家精神與社會責任,,,True,EMBA碩專,EMBA947,2,不分班,"企業家精神與社會責任
-ENTERPRENEURSHIP AND SOCIAL RESPONSIBILITIES",2,期,True,50,0,27,23,蔡佳芬,"四E,F(台北)","['', '', '', 'EF', '', '', '']",《講授類》,[],False
+ENTERPRENEURSHIP AND SOCIAL RESPONSIBILITIES",2,期,True,50,0,27,23,蔡佳芬,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA974&Crsname=企業研究方法,,,True,EMBA碩專,EMBA974,2,不分班,"企業研究方法
-BUSINESS RESEARCH METHODS",2,期,True,80,0,71,9,"王致遠,葉淑娟,鄭安授","三E,F(圖資博士廳)","['', '', 'EF', '', '', '', '']",《講授類》,[],False
+BUSINESS RESEARCH METHODS",2,期,True,80,0,71,9,"王致遠,葉淑娟,鄭安授",,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA975&Crsname=金融機構與資本市場,,,True,EMBA碩專,EMBA975,2,不分班,"金融機構與資本市場
-FINANCIAL INSTITUTIONS AND CAPITAL MARKETS",1.5,期,True,80,0,72,8,王昭文,"二A,1(圖資博士廳)","['', 'A1', '', '', '', '', '']",《講授類》,[],False
+FINANCIAL INSTITUTIONS AND CAPITAL MARKETS",1.5,期,True,80,0,72,8,王昭文,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA980B&Crsname=企業經營策略,,,True,EMBA碩專,EMBA980B,1,不分班,"企業經營策略
-BUSINESS POLICY AND STRATEGY",3,期,True,50,0,16,34,林豪傑,"五D,E,F(台北)","['', '', '', '', 'DEF', '', '']",《講授類》,[],False
+BUSINESS POLICY AND STRATEGY",3,期,True,50,0,16,34,林豪傑,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA981B&Crsname=策略行銷管理,,,True,EMBA碩專,EMBA981B,1,不分班,"策略行銷管理
-STRATEGIC MARKETING MANAGEMENT",3,期,True,50,0,16,34,"張榮華,張純端,黃明新","日2,3,4(台北)","['', '', '', '', '', '', '234']",《講授類》,[],False
+STRATEGIC MARKETING MANAGEMENT",3,期,True,50,0,16,34,"張榮華,張純端,黃明新",,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA984A&Crsname=企業倫理與公司治理,,,True,EMBA碩專,EMBA984A,2,不分班,"企業倫理與公司治理
-BUSINESS ETHICS AND CORPORATE GOVERNANCE",2,期,True,80,0,72,8,蔡佳芬,"四C,D(圖資博士廳)","['', '', '', 'CD', '', '', '']",《講授類》,[],False
+BUSINESS ETHICS AND CORPORATE GOVERNANCE",2,期,True,80,0,72,8,蔡佳芬,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA992&Crsname=企業法律與公共事務,異動,更換時間8/17,True,EMBA碩專,EMBA992,2,不分班,"企業法律與公共事務
-BUSINESS LAW AND PUBLIC POLICY",2,期,True,80,0,72,8,"彭渰雯,盧憶","六E,F(圖資博士廳)","['', '', '', '', '', 'EF', '']",《講授類》,[],False
+BUSINESS LAW AND PUBLIC POLICY",2,期,True,80,0,72,8,"彭渰雯,盧憶",,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA996&Crsname=管理會計與財報分析,,,True,EMBA碩專,EMBA996,1,不分班,"管理會計與財報分析
-MANAGEMENT ACCOUNTING AND FINANCIAL STATEMENT ANALYSIS",2,期,True,80,0,72,8,陳安琳,"六8,9(圖資中信廳)","['', '', '', '', '', '89', '']",《講授類》,[],False
+MANAGEMENT ACCOUNTING AND FINANCIAL STATEMENT ANALYSIS",2,期,True,80,0,72,8,陳安琳,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMBA997&Crsname=全球經貿環境分析,,,True,EMBA碩專,EMBA997,2,不分班,"全球經貿環境分析
-ANALYSIS IN GLOBAL ECONOMY AND TRADE",1.5,期,True,50,0,27,23,陳旻男,"一E,F(台北)","['EF', '', '', '', '', '', '']",《講授類》,[],False
+ANALYSIS IN GLOBAL ECONOMY AND TRADE",1.5,期,True,50,0,27,23,陳旻男,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=CS904&Crsname=碩士論文,異動,確認時間及教室9/10,True,中山同濟EMBA,CS904,2,不分班,"碩士論文
 MASTER THESIS",3,期,True,50,0,10,40,指導教授,"一8,9,7(管CM 4055)","['789', '', '', '', '', '', '']","《講授類》
 限CSEMBA",[],False
