@@ -1,8 +1,0 @@
-Value of root[1365]['selected'] changed from 18 to 17.
-Value of root[1365]['remaining'] changed from 32 to 33.
-Value of root[1366]['selected'] changed from 3 to 2.
-Value of root[1366]['remaining'] changed from 47 to 48.
-Value of root[1389]['selected'] changed from 19 to 18.
-Value of root[1389]['remaining'] changed from 31 to 32.
-Value of root[1390]['selected'] changed from 9 to 8.
-Value of root[1390]['remaining'] changed from 41 to 42.
