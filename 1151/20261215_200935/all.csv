@@ -1201,7 +1201,7 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAP207
 ENGLISH WRITING: DATA VISUALIZATION AND DESCRIPTION (HIGH-INTERMEDIATE LEVEL)",3,期,False,35,1,40,-5,陳瑞華,"四2,3,4(通GE 3011)","['', '', '', '234', '', '', '']","《講授類》
 限非外文系。建議英文程度『中高級』以上程度學生修習選課。",[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAIE610&Crsname=賞析音樂學英語（中級）,,,False,跨院ESP,GEAIE610,0,不分班,"賞析音樂學英語（中級）
-LEARNING ENGLISH THROUGH MUSIC APPRECIATION（INTERMEDIATE LEVEL）",3,期,False,50,3,50,0,王品惠,"一2,3,4(通GE 4016)","['234', '', '', '', '', '', '']","《講授類》
+LEARNING ENGLISH THROUGH MUSIC APPRECIATION（INTERMEDIATE LEVEL）",3,期,False,50,4,49,1,王品惠,"一2,3,4(通GE 4016)","['234', '', '', '', '', '', '']","《講授類》
 限非外文系。建議英文程度『中級』以上程度學生修習選課。",['實用英語跨域學程'],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=GEAIE700&Crsname=從英語課程學習多元文化（中高級）,,,False,跨院ESP,GEAIE700,0,不分班,"從英語課程學習多元文化（中高級）
 DEVELOPING MULTICULTURAL AWARENESS IN ENGLISH CLASSROOM(HIGH-INTERMEDIATE LEVEL)",3,期,False,50,4,51,-1,紀博善,"一5,6,7(社SS 2006)","['567', '', '', '', '', '', '']","《講授類》
@@ -2240,7 +2240,7 @@ APPLIED MECHANICS (I)",3,期,True,50,0,50,0,吳美玲,"四5,6,7(工EN 4055-1)","
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME105B&Crsname=應用力學（一）,,,False,機電系,MEME105B,1,全英班,"應用力學（一）
 APPLIED MECHANICS (I)",3,期,True,50,0,51,-1,盧威廷,"三5,6,7(工EN 3021)","['', '', '567', '', '', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME111&Crsname=Python程式語言,,,False,機電系,MEME111,1,不分班,"Python程式語言
-PYTHON PROGRAMMING LANGUAGE",3,期,False,50,4,48,2,楊政融,"五2,3,4(工EN 4055-2)","['', '', '', '', '234', '', '']",《講授類》,[],True
+PYTHON PROGRAMMING LANGUAGE",3,期,False,50,4,47,3,楊政融,"五2,3,4(工EN 4055-2)","['', '', '', '', '234', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME201&Crsname=工程數學（一）,,,False,機電系,MEME201,2,甲班,"工程數學（一）
 ENGINEERING MATHEMATICS(I)",3,期,True,50,0,45,5,劉耿豪,"三5,6,7(工EN 4055-1)","['', '', '567', '', '', '', '']","《講授類》
 二甲、二乙併班上課",['金融工程學程'],False
@@ -2256,7 +2256,7 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME203
 THERMODYNAMICS",3,期,True,75,0,37,38,郭振坤,"一5,6,7(工EN 4055-1)","['567', '', '', '', '', '', '']","《講授類》
 二甲、二乙併班上課","['南星產業樞紐學程', '半導體製程模組學程', '半導體設備工程學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME203B&Crsname=熱力學,異動,確認教師8/10,False,機電系,MEME203B,2,全英班,"熱力學
-THERMODYNAMICS",3,期,True,50,0,54,-4,廖俊忠,"一5,6,7(工EC 2003)","['567', '', '', '', '', '', '']",《講授類》,"['南星產業樞紐學程', '半導體製程模組學程', '半導體設備工程學程']",True
+THERMODYNAMICS",3,期,True,50,0,53,-3,廖俊忠,"一5,6,7(工EC 2003)","['567', '', '', '', '', '', '']",《講授類》,"['南星產業樞紐學程', '半導體製程模組學程', '半導體設備工程學程']",True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME204&Crsname=電路學,,,False,機電系,MEME204,2,甲班,"電路學
 ELECTRIC CIRCUIT THEORY",3,期,True,50,0,52,-2,許煜亮,"二2,3,4(工EN 4055-1)","['', '234', '', '', '', '', '']","《講授類》
 二甲、二乙併班","['南星產業樞紐學程', '半導體製程模組學程', '半導體設備工程學程', '半導體元件學程', '類比射頻IC設計學程', '太空科技微學程']",False
@@ -2264,7 +2264,7 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME204
 ELECTRIC CIRCUIT THEORY",3,期,True,50,0,45,5,許煜亮,"二2,3,4(工EN 4055-1)","['', '234', '', '', '', '', '']","《講授類》
 二甲、二乙併班上課","['南星產業樞紐學程', '半導體製程模組學程', '半導體設備工程學程', '半導體元件學程', '類比射頻IC設計學程', '太空科技微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME204B&Crsname=電路學,,,False,機電系,MEME204B,2,全英班,"電路學
-ELECTRIC CIRCUIT THEORY",3,期,True,50,1,63,-13,程啓正,"三2,3,4(工EC 2006)","['', '', '234', '', '', '', '']",《講授類》,"['南星產業樞紐學程', '半導體製程模組學程', '半導體設備工程學程', '半導體元件學程', '類比射頻IC設計學程', '太空科技微學程']",True
+ELECTRIC CIRCUIT THEORY",3,期,True,50,1,62,-12,程啓正,"三2,3,4(工EC 2006)","['', '', '234', '', '', '', '']",《講授類》,"['南星產業樞紐學程', '半導體製程模組學程', '半導體設備工程學程', '半導體元件學程', '類比射頻IC設計學程', '太空科技微學程']",True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME205&Crsname=精密機械製造,,,False,機電系,MEME205,2,甲班,"精密機械製造
 PRECISION MANUFACTURING PROCESS",3,期,True,50,0,42,8,楊政融,"一2,3,4(工EN 4055-1)","['234', '', '', '', '', '', '']","《講授類》
 二甲、二乙併班","['跨領域智慧製造學程', '半導體設備工程學程', '智慧製造聯網微學程', '製造與大數據分析微學程', '碳流資訊盤查與低碳設計微學程']",False
@@ -2284,7 +2284,7 @@ PRINCIPLES OF MACHINE DESIGN(I)",3,期,True,50,0,29,21,蔡尚南,"一8,6,7(工EC
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME301A&Crsname=機械設計原理（一）,,,False,機電系,MEME301A,3,乙班,"機械設計原理（一）
 PRINCIPLES OF MACHINE DESIGN(I)",3,期,True,50,0,51,-1,郭清德,"一5,6,7(工EC 3002)","['567', '', '', '', '', '', '']",《講授類》,"['南星產業樞紐學程', '半導體設備工程學程', '無人載具學程', '碳流資訊盤查與低碳設計微學程', '太空科技微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME301B&Crsname=機械設計原理（一）,,,False,機電系,MEME301B,3,全英班,"機械設計原理（一）
-PRINCIPLES OF MACHINE DESIGN(I)",3,期,True,50,1,52,-2,胡龍豪,"三5,6,7(工EC 3003)","['', '', '567', '', '', '', '']",《講授類》,"['南星產業樞紐學程', '半導體設備工程學程', '無人載具學程', '碳流資訊盤查與低碳設計微學程', '太空科技微學程']",True
+PRINCIPLES OF MACHINE DESIGN(I)",3,期,True,50,1,51,-1,胡龍豪,"三5,6,7(工EC 3003)","['', '', '567', '', '', '', '']",《講授類》,"['南星產業樞紐學程', '半導體設備工程學程', '無人載具學程', '碳流資訊盤查與低碳設計微學程', '太空科技微學程']",True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME303&Crsname=自動控制,異動,確認教師8/10,False,機電系,MEME303,3,甲班,"自動控制
 AUTOMATIC CONTROL",3,期,True,50,0,38,12,李明展,"五2,3,4(工EN 4055-1)","['', '', '', '', '234', '', '']","《講授類》
 三甲、三乙併班上課","['南星產業樞紐學程', '半導體設備工程學程', '類比射頻IC設計學程']",False
@@ -2292,7 +2292,7 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME303
 AUTOMATIC CONTROL",3,期,True,50,0,33,17,李明展,"五2,3,4(工EN 4055-1)","['', '', '', '', '234', '', '']","《講授類》
 三甲、三乙併班上課","['南星產業樞紐學程', '半導體設備工程學程', '類比射頻IC設計學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME303B&Crsname=自動控制,異動,更換時間7/27,False,機電系,MEME303B,3,全英班,"自動控制
-AUTOMATIC CONTROL",3,期,True,75,0,41,34,嚴成文,"四5,6,7(工EC 3001)","['', '', '', '567', '', '', '']",《講授類》,"['南星產業樞紐學程', '半導體設備工程學程', '類比射頻IC設計學程']",True
+AUTOMATIC CONTROL",3,期,True,75,0,40,35,嚴成文,"四5,6,7(工EC 3001)","['', '', '', '567', '', '', '']",《講授類》,"['南星產業樞紐學程', '半導體設備工程學程', '類比射頻IC設計學程']",True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME304&Crsname=電子電路實驗,,,False,機電系,MEME304,3,甲班,"電子電路實驗
 ELECTRONICS LABORATORY",1,期,True,75,0,30,45,許煜亮,"一2,3,4(工EC 3003)(實驗)","['234', '', '', '', '', '', '']","《實驗類》
 實驗室在工EV 2008",['太空科技微學程'],False
@@ -2300,7 +2300,7 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME304
 ELECTRONICS LABORATORY",1,期,True,75,0,41,34,許煜亮,"二5,6,7(工EC 3003)(實驗)","['', '567', '', '', '', '', '']","《實驗類》
 三乙、三英併班上課，實驗室在工EV 2008",['太空科技微學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME304B&Crsname=電子電路實驗,,,False,機電系,MEME304B,3,全英班,"電子電路實驗
-ELECTRONICS LABORATORY",1,期,True,75,0,34,41,許煜亮,"二5,6,7(工EC 3003)(實驗)","['', '567', '', '', '', '', '']","《實驗類》
+ELECTRONICS LABORATORY",1,期,True,75,0,33,42,許煜亮,"二5,6,7(工EC 3003)(實驗)","['', '567', '', '', '', '', '']","《實驗類》
 三乙、三英併班上課，實驗室在工EV 2008",['太空科技微學程'],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME305&Crsname=機械製造實驗,,,False,機電系,MEME305,3,甲班,"機械製造實驗
 MECHANICAL MANUFACTURE LABORATORY",1,期,True,60,0,22,38,李伯軒,"二5,6,7(工EC 3002)(實驗)","['', '567', '', '', '', '', '']","《實驗類》
@@ -2309,7 +2309,7 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME305
 MECHANICAL MANUFACTURE LABORATORY",1,期,True,60,0,46,14,李伯軒,"三5,6,7(工EC 3002)(實驗)","['', '', '567', '', '', '', '']","《實驗類》
 實驗室在工EC1030",['太空科技微學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME305B&Crsname=機械製造實驗,,,False,機電系,MEME305B,3,全英班,"機械製造實驗
-MECHANICAL MANUFACTURE LABORATORY",1,期,True,60,0,40,20,李伯軒,"二2,3,4(工EC 3002)(實驗)","['', '234', '', '', '', '', '']","《實驗類》
+MECHANICAL MANUFACTURE LABORATORY",1,期,True,60,0,39,21,李伯軒,"二2,3,4(工EC 3002)(實驗)","['', '234', '', '', '', '', '']","《實驗類》
 實驗室在工EC1030",['太空科技微學程'],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME307&Crsname=熱傳學,,,False,機電系,MEME307,3,甲班,"熱傳學
 HEAT TRANSFER",3,期,True,70,0,62,8,許聖彥,"四2,3,4(工EN 4055-1)","['', '', '', '234', '', '', '']","《講授類》
@@ -2318,7 +2318,7 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME307
 HEAT TRANSFER",3,期,True,70,0,59,11,許聖彥,"四2,3,4(工EN 4055-1)","['', '', '', '234', '', '', '']","《講授類》
 『本課程之限修，於加退選2階段開放選修』。三甲、三乙班併班上課","['南星產業樞紐學程', '半導體設備工程學程', '半導體設備工程學程', '太空科技微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME307B&Crsname=熱傳學,異動,調整名額7/8,False,機電系,MEME307B,3,全英班,"熱傳學
-HEAT TRANSFER",3,期,True,60,0,42,18,鄭威利,"四2,3,4(工EC 3003)","['', '', '', '234', '', '', '']","《講授類》
+HEAT TRANSFER",3,期,True,60,0,41,19,鄭威利,"四2,3,4(工EC 3003)","['', '', '', '234', '', '', '']","《講授類》
 『本課程之限修，於加退選2階段開放選修』。限全英班學生加選","['南星產業樞紐學程', '半導體設備工程學程', '半導體設備工程學程', '太空科技微學程']",True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MEME310&Crsname=機電實作專題研討（一）,異動,確認教師8/11,False,機電系,MEME310,3,不分班,"機電實作專題研討（一）
 SPECIAL TOPICS IN MECHANICAL AND ELECTRO-MECHANICAL ENGINEERING (I)",3,期,False,120,0,108,12,"劉耿豪,嚴成文,李伯軒,林哲信,楊政融,汪正祺,盧威廷,許煜亮,許聖彥,郭振坤,郭清德,鄭威利","四A(工EN 4055-1) 五A,1(工EN 4055-1)","['', '', '', 'A', 'A1', '', '']",《研討類》,[],False
@@ -3059,54 +3059,54 @@ INDEPENDENT STUDIES IN POLITICAL ECONOMIC（II）",3,期,True,50,0,6,44,張其�
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PE404C&Crsname=政經實作專題（二）,,,True,政經系,PE404C,4,不分班,"政經實作專題（二）
 INDEPENDENT STUDIES IN POLITICAL ECONOMIC（II）",3,期,True,50,0,4,46,吳世傑,"三A,1,B(社SS 1006)","['', '', 'A1B', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PE404D&Crsname=政經實作專題（二）,,,True,政經系,PE404D,4,不分班,"政經實作專題（二）
-INDEPENDENT STUDIES IN POLITICAL ECONOMIC（II）",3,期,True,50,0,14,36,李予綱,"五A,1,B(社SS 1005)","['', '', '', '', 'A1B', '', '']",《獨立研究》,[],False
+INDEPENDENT STUDIES IN POLITICAL ECONOMIC（II）",3,期,True,50,0,14,36,李予綱,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PE404E&Crsname=政經實作專題（二）,,,True,政經系,PE404E,4,不分班,"政經實作專題（二）
-INDEPENDENT STUDIES IN POLITICAL ECONOMIC（II）",3,期,True,50,0,4,46,李明軒,"二A,1,B(社SS 3001)","['', 'A1B', '', '', '', '', '']",《獨立研究》,[],False
+INDEPENDENT STUDIES IN POLITICAL ECONOMIC（II）",3,期,True,50,0,4,46,李明軒,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PE404F&Crsname=政經實作專題（二）,,,True,政經系,PE404F,4,不分班,"政經實作專題（二）
-INDEPENDENT STUDIES IN POLITICAL ECONOMIC（II）",3,期,True,50,0,9,41,張光亮,"四A,1,B(社SS 1005)","['', '', '', 'A1B', '', '', '']",《獨立研究》,[],False
+INDEPENDENT STUDIES IN POLITICAL ECONOMIC（II）",3,期,True,50,0,9,41,張光亮,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PE404G&Crsname=政經實作專題（二）,,,True,政經系,PE404G,4,不分班,"政經實作專題（二）
-INDEPENDENT STUDIES IN POLITICAL ECONOMIC（II）",3,期,True,50,0,6,44,陳若蘭,"二A,1,B(社SS 1006)","['', 'A1B', '', '', '', '', '']",《獨立研究》,[],False
+INDEPENDENT STUDIES IN POLITICAL ECONOMIC（II）",3,期,True,50,0,6,44,陳若蘭,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC101&Crsname=社會學（一）,,,False,社會系,SOC101,1,不分班,"社會學（一）
-SOCIOLOGY",3,期,True,50,0,49,1,李宛儒,"四8,6,7(社SS 4001)","['', '', '', '678', '', '', '']","《講授類》
+SOCIOLOGY",3,期,True,50,0,49,1,李宛儒,,"['', '', '', '', '', '', '']","《講授類》
 點選本課請同時點選《社會學實習（一）》",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC105&Crsname=社會學實習（一）,,,False,社會系,SOC105,1,不分班,"社會學實習（一）
-SOCIOLOGY PRACTICE ( I )",1,期,True,50,0,51,-1,李宛儒,"三D,E(社SS 1003)(實驗)","['', '', 'DE', '', '', '', '']","《實習類》
+SOCIOLOGY PRACTICE ( I )",1,期,True,50,0,51,-1,李宛儒,,"['', '', '', '', '', '', '']","《實習類》
 本課程限選修本系《社會學（一）》之學生。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC130&Crsname=閱讀與寫作,,,False,社會系,SOC130,1,不分班,"閱讀與寫作
-READING AND WRITING",3,期,True,50,0,51,-1,楊又欣,"一8,6,7(社SS 4004-2)","['678', '', '', '', '', '', '']",《講授類》,['中文創意跨域應用整合學程'],False
+READING AND WRITING",3,期,True,50,0,51,-1,楊又欣,,"['', '', '', '', '', '', '']",《講授類》,['中文創意跨域應用整合學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC201&Crsname=社會統計（一）,,,False,社會系,SOC201,2,不分班,"社會統計（一）
-SOCIAL STATISTICS (I)",3,期,True,50,0,47,3,戴昀,"二2,3,4(圖IL PC02)","['', '234', '', '', '', '', '']","《講授類》
+SOCIAL STATISTICS (I)",3,期,True,50,0,47,3,戴昀,,"['', '', '', '', '', '', '']","《講授類》
 點選本課請同時點選《社會統計實習（一）》",['金融工程學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC202&Crsname=南方社會學,,,False,社會系,SOC202,3,不分班,"南方社會學
-SOUTHERN SOCIOLOGY",3,期,True,50,0,38,12,"林傳凱,王梅香","三2,3,4(社SS 4001)","['', '', '234', '', '', '', '']","《講授類》
+SOUTHERN SOCIOLOGY",3,期,True,50,0,38,12,"林傳凱,王梅香",,"['', '', '', '', '', '', '']","《講授類》
 限修過本系或跨院選修之社會學(一)(二)且及格",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC205&Crsname=觀光與社會,,,False,社會系,SOC205,2,不分班,"觀光與社會
-TOURISM AND SOCIOLOGY",3,期,False,50,3,49,1,楊又欣,"五2,3,4(社SS 4004-2)","['', '', '', '', '234', '', '']",《講授類》,[],True
+TOURISM AND SOCIOLOGY",3,期,False,50,3,49,1,楊又欣,,"['', '', '', '', '', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC220&Crsname=社會統計實習（一）,,,False,社會系,SOC220,2,不分班,"社會統計實習（一）
-SOCIAL STATISTICS PRACTICE ( I )",1,期,True,50,0,47,3,戴昀,"四C,D(圖IL PC02)(實驗)","['', '', '', 'CD', '', '', '']","《實習類》
+SOCIAL STATISTICS PRACTICE ( I )",1,期,True,50,0,47,3,戴昀,,"['', '', '', '', '', '', '']","《實習類》
 本課程限選修本系《社會統計（一）》之學生",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC257&Crsname=全球政治,,,False,社會系,SOC257,3,不分班,"全球政治
-GLOBAL POLITICS",3,期,False,20,4,27,-7,方志恒,"二8,6,7(社SS 4001)","['', '678', '', '', '', '', '']",《講授類》,"['地方發展與永續農業微學程', '全球研究學分學程']",True
+GLOBAL POLITICS",3,期,False,20,4,27,-7,方志恒,,"['', '', '', '', '', '', '']",《講授類》,"['地方發展與永續農業微學程', '全球研究學分學程']",True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC258&Crsname=原民的環境、經濟與社會,,,False,社會系,SOC258,2,不分班,"原民的環境、經濟與社會
-INDIGENOUS ENVIRONMENT, ECONOMY AND SOCIETY",3,期,False,50,0,3,47,"李育諭,李馨慈",,"['123456789', '123456789', '1234567DE', '123456789', '', '123456789', '123456789']","《講授類》
+INDIGENOUS ENVIRONMENT, ECONOMY AND SOCIETY",3,期,False,50,0,3,47,"李育諭,李馨慈",,"['', '', '', '', '', '', '']","《講授類》
 暑假密集式授課8/8-8/13，限有修課同學選修",[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC263&Crsname=人口變遷與社會變遷,,,False,社會系,SOC263,2,不分班,"人口變遷與社會變遷
-POPULATION AND SOCIAL CHANGES",3,期,False,50,1,36,14,楊靜利,"四8,6,7(社SS 4004-2)","['', '', '', '678', '', '', '']",《講授類》,[],False
+POPULATION AND SOCIAL CHANGES",3,期,False,50,1,36,14,楊靜利,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC301&Crsname=社會學質性研究方法（一）,異動,更換教室9/8,False,社會系,SOC301,3,不分班,"社會學質性研究方法（一）
-QUALITATIVE RESEARCH METHODS IN SOCIOLOGY (I)",3,期,True,50,0,37,13,"王梅香,邱花妹","一2,3,4(社SS 4004-2)","['234', '', '', '', '', '', '']","《講授類》
+QUALITATIVE RESEARCH METHODS IN SOCIOLOGY (I)",3,期,True,50,0,37,13,"王梅香,邱花妹",,"['', '', '', '', '', '', '']","《講授類》
 限修過本系或跨院選修之社會學(一)(二)且及格",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC302&Crsname=社會理論（一）,,,False,社會系,SOC302,2,不分班,"社會理論（一）
-SOCIAL THEORIES (I)",3,期,True,50,0,51,-1,萬毓澤,"二8,6,7(管CM 3019)","['', '678', '', '', '', '', '']","《講授類》
+SOCIAL THEORIES (I)",3,期,True,50,0,51,-1,萬毓澤,,"['', '', '', '', '', '', '']","《講授類》
 限修過本系或跨院選修之社會學(一)(二) 且及格",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC323&Crsname=社會政策,,,False,社會系,SOC323,3,不分班,"社會政策
-SOCIAL POLICY",3,期,False,50,0,10,40,楊靜利,"三2,3,4(社SS 4004-2)","['', '', '234', '', '', '', '']",《講授類》,[],False
+SOCIAL POLICY",3,期,False,50,0,10,40,楊靜利,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC352&Crsname=書寫高雄：地方政治與公共轉譯（一）,,,False,社會系,SOC352,3,不分班,"書寫高雄：地方政治與公共轉譯（一）
-CHRONICLING KAOHSIUNG: LOCAL POLITICS AND PUBLIC KNOWLEDGE TRANSLATION (I)",3,期,False,50,0,10,40,"林傳凱,王梅香",,"['', '123456789CD', 'A1234567DEF', '123456789CD', '123456789CD', '123456789C', '']","《講授類》
+CHRONICLING KAOHSIUNG: LOCAL POLITICS AND PUBLIC KNOWLEDGE TRANSLATION (I)",3,期,False,50,0,10,40,"林傳凱,王梅香",,"['', '', '', '', '', '', '']","《講授類》
 暑假密集式授課9/1-9/5，限有修課同學選修",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SOC353&Crsname=解殖社會與政治理論,,,False,社會系,SOC353,3,不分班,"解殖社會與政治理論
-DECOLONIZING SOCIAL AND POLITICAL THEORY",3,期,False,50,0,30,20,萬毓澤,"四2,3,4(社SS 1003)","['', '', '', '234', '', '', '']",《講授類》,[],False
+DECOLONIZING SOCIAL AND POLITICAL THEORY",3,期,False,50,0,30,20,萬毓澤,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=CSS101&Crsname=心理學,,,False,社科院,CSS101,0,不分班,"心理學
-INTRODUCTION TO PSYCHOLOGY",3,期,False,20,2,21,-1,"邱文彬,鄭雯","一5,6,7(社SS 2001)","['567', '', '', '', '', '', '']",《講授類》,['人力資源管理學程'],False
+INTRODUCTION TO PSYCHOLOGY",3,期,False,20,2,21,-1,"邱文彬,鄭雯",,"['', '', '', '', '', '', '']",《講授類》,['人力資源管理學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=CSS106&Crsname=經濟學,,,False,社科院,CSS106,0,不分班,"經濟學
 ECONOMICS",3,期,False,20,0,18,2,鄭子長,"五8,6,7(社SS 4001)","['', '', '', '', '678', '', '']",《講授類》,"['金融工程學程', '國際素養微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=CSS120&Crsname=剖析都市：數據分析方法與應用,,,False,社科院,CSS120,0,不分班,"剖析都市：數據分析方法與應用
@@ -3565,7 +3565,7 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DFLL501
 ACADEMIC WRITING AND BIBLIOGRAPHY",3,期,True,50,0,7,43,黃心雅,"二2,3,4(文LA 3018)","['', '234', '', '', '', '', '']","《講授類》
 碩士班甲組",[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DFLL504&Crsname=研究方法與學術寫作,,,True,外文碩,DFLL504,1,不分班,"研究方法與學術寫作
-RESEARCH METHODS AND ACADEMIC WRITING",3,期,True,50,0,9,41,曾銘裕,"一2,3,4(文LA 3017)","['234', '', '', '', '', '', '']","《講授類》
+RESEARCH METHODS AND ACADEMIC WRITING",3,期,True,50,0,8,42,曾銘裕,"一2,3,4(文LA 3017)","['234', '', '', '', '', '', '']","《講授類》
 碩士班乙組",[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DFLL610&Crsname=浪漫時期詩歌（一）,,,False,外文碩,DFLL610,0,不分班,"浪漫時期詩歌（一）
 ROMANTIC POETRY (I)",3,期,False,50,0,9,41,李佳容,"三5,6,7(文LA 3018)","['', '', '567', '', '', '', '']",《講授類》,[],True
@@ -3576,9 +3576,9 @@ LACANIAN PSYCHOANALYSIS",3,期,False,50,1,4,46,陳福仁,"三2,3,4(文LA 3018)",
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DFLL647&Crsname=記憶與文學,,,False,外文碩,DFLL647,0,不分班,"記憶與文學
 MEMORY AND LITERATURE",3,期,False,50,0,7,43,沈尚玉,"二5,6,7(文LA 3018)","['', '567', '', '', '', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DFLL652&Crsname=語用學,新增,7/2,False,外文碩,DFLL652,0,不分班,"語用學
-PRAGMATICS",3,期,False,50,0,14,36,曾銘裕,"三2,3,4(文LA 3017)","['', '', '234', '', '', '', '']",《講授類》,[],True
+PRAGMATICS",3,期,False,50,0,13,37,曾銘裕,"三2,3,4(文LA 3017)","['', '', '234', '', '', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DFLL665&Crsname=英語教學研究,異動,更換教室9/2,False,外文碩,DFLL665,0,不分班,"英語教學研究
-STUDIES IN ENGLISH LANGUAGE TEACHING",3,期,False,50,0,16,34,楊郁芬,"五2,3,4(文LA 3004)","['', '', '', '', '234', '', '']",《講授類》,[],True
+STUDIES IN ENGLISH LANGUAGE TEACHING",3,期,False,50,0,15,35,楊郁芬,"五2,3,4(文LA 3004)","['', '', '', '', '234', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DFLL680&Crsname=專題研究,異動,更換時間7/2,True,外文碩,DFLL680,2,不分班,"專題研究
 INDEPENDENT STUDIES",3,期,True,50,0,2,48,白士禮,"二5,6,7()","['', '567', '', '', '', '', '']",《獨立研究》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DFLL680A&Crsname=專題研究,,,True,外文碩,DFLL680A,2,不分班,"專題研究
@@ -5410,45 +5410,45 @@ INDEPENDENT STUDIES IN SOCIAL INNOVATION（I）",3,期,True,10,0,2,8,陳德容,"
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=ISI623D&Crsname=社會創新專題研究（一）,,,False,社會創新所,ISI623D,2,不分班,"社會創新專題研究（一）
 INDEPENDENT STUDIES IN SOCIAL INNOVATION（I）",3,期,True,10,0,3,7,洪世謙,"二2,3,4(西SW 1004)","['', '234', '', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS501&Crsname=創意生物醫學研究方法,,,False,生醫碩,IBMS501,1,不分班,"創意生物醫學研究方法
-INNOVATIVE METHODS IN BIOMEDICINE RESEARCH",2,期,True,20,0,8,12,"張玉泉,戴明泓,楊仁豪,許晉銓,鄭光宏",,"['', '', '', '', '', '', '']",《講授類》,['生物技術學程'],False
+INNOVATIVE METHODS IN BIOMEDICINE RESEARCH",2,期,True,20,0,8,12,"張玉泉,戴明泓,楊仁豪,許晉銓,鄭光宏","一3,4(國IR 5001)","['34', '', '', '', '', '', '']",《講授類》,['生物技術學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS503&Crsname=細胞生物與轉譯醫學,,,False,生醫碩,IBMS503,0,不分班,"細胞生物與轉譯醫學
-CELL BIOLOGY IN TRANSLATION MEDICINE",3,期,False,20,1,8,12,許晉銓,,"['', '', '', '', '', '', '']",《講授類》,[],False
+CELL BIOLOGY IN TRANSLATION MEDICINE",3,期,False,20,1,8,12,許晉銓,"四2,3,4(國IR 5005)","['', '', '', '234', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS508&Crsname=幹細胞生物學,,,False,生醫碩,IBMS508,0,不分班,"幹細胞生物學
-STEM CELL BIOLOGY",3,期,False,20,0,11,9,鄭光宏,,"['', '', '', '', '', '', '']",《講授類》,['生物技術學程'],True
+STEM CELL BIOLOGY",3,期,False,20,0,11,9,鄭光宏,"二2,3,4(國IR 5001)","['', '234', '', '', '', '', '']",《講授類》,['生物技術學程'],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS509&Crsname=書報討論（一）,,,False,生醫碩,IBMS509,1,不分班,"書報討論（一）
-SEMINAR(I)",1,期,True,20,0,8,12,鄭光宏,,"['', '', '', '', '', '', '']",《講授類》,[],True
+SEMINAR(I)",1,期,True,20,0,8,12,鄭光宏,一5(國IR 5001),"['5', '', '', '', '', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS510&Crsname=書報討論（三）,,,False,生醫碩,IBMS510,2,不分班,"書報討論（三）
-SEMINAR (III)",1,期,True,20,0,8,12,楊仁豪,,"['', '', '', '', '', '', '']",《講授類》,[],True
+SEMINAR (III)",1,期,True,20,0,8,12,楊仁豪,一5(國IR 5004),"['5', '', '', '', '', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS512&Crsname=抗癌藥物研發專題研究（一）,,,False,生醫碩,IBMS512,0,不分班,"抗癌藥物研發專題研究（一）
-INDEPENDENT STUDIES IN ANTI-CANCER DRUG DEVELOPMENT(I)",3,期,False,10,0,4,6,許晉銓,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
+INDEPENDENT STUDIES IN ANTI-CANCER DRUG DEVELOPMENT(I)",3,期,False,10,0,4,6,許晉銓,"二5,6,7(國IR 5004)","['', '567', '', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS513&Crsname=新陳代謝專題研究（一）,,,False,生醫碩,IBMS513,0,不分班,"新陳代謝專題研究（一）
-SPECIAL TOPICS ON METABOLISM(I)",3,期,False,10,0,2,8,戴明泓,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
+SPECIAL TOPICS ON METABOLISM(I)",3,期,False,10,0,2,8,戴明泓,"五5,6,7(國IR 6017-1)","['', '', '', '', '567', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS515&Crsname=癌症專題研究（一）,,,False,生醫碩,IBMS515,0,不分班,"癌症專題研究（一）
-INDEPENDENT STUDIES IN CANCER (I)",3,期,False,10,0,1,9,張玉泉,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
+INDEPENDENT STUDIES IN CANCER (I)",3,期,False,10,0,1,9,張玉泉,"一8,9,7(國IR 5004)","['789', '', '', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS516&Crsname=基因專題研究（一）,,,False,生醫碩,IBMS516,0,不分班,"基因專題研究（一）
-INDEPENDENT STUDIES IN GENES(I)",3,期,False,10,0,2,8,楊仁豪,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
+INDEPENDENT STUDIES IN GENES(I)",3,期,False,10,0,2,8,楊仁豪,"五8,6,7(國IR 5005)","['', '', '', '', '678', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS517&Crsname=癌症幹細胞生物學專題研究（一）,,,False,生醫碩,IBMS517,0,不分班,"癌症幹細胞生物學專題研究（一）
-SPECIAL TOPICS IN CANCER AND STEM CELL(I)",3,期,False,20,0,1,19,鄭光宏,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
+SPECIAL TOPICS IN CANCER AND STEM CELL(I)",3,期,False,20,0,1,19,鄭光宏,"五8,6,7(國IR 5001)","['', '', '', '', '678', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS535&Crsname=基因工程,,,False,生醫碩,IBMS535,0,不分班,"基因工程
-GENE ENGINEERING",3,期,False,25,0,8,17,戴明泓,,"['', '', '', '', '', '', '']",《講授類》,['生物技術學程'],False
+GENE ENGINEERING",3,期,False,25,0,8,17,戴明泓,"三2,3,4(國IR 5005)","['', '', '234', '', '', '', '']",《講授類》,['生物技術學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS628&Crsname=細胞遷移與疾病,,,False,生醫碩,IBMS628,0,不分班,"細胞遷移與疾病
-CELL MIGRATION AND DISEASES",3,期,False,20,0,2,18,張玉泉,,"['', '', '', '', '', '', '']",《講授類》,[],False
+CELL MIGRATION AND DISEASES",3,期,False,20,0,2,18,張玉泉,"五2,3,4(國IR 5001)","['', '', '', '', '234', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IBMS629&Crsname=RNA分子生物學及RNA技術應用,,,False,生醫碩,IBMS629,0,不分班,"RNA分子生物學及RNA技術應用
-RNA MOLECULAR BIOLOGY, METHODOLOGIES, AND APPLICATIONS",3,期,False,20,0,5,15,楊仁豪,,"['', '', '', '', '', '', '']",《講授類》,[],True
+RNA MOLECULAR BIOLOGY, METHODOLOGIES, AND APPLICATIONS",3,期,False,20,0,5,15,楊仁豪,"五2,3,4(國IR 5004)","['', '', '', '', '234', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IMST501&Crsname=書報討論（一）,,,False,醫科碩,IMST501,1,不分班,"書報討論（一）
-SEMINAR（I）",1,期,True,20,0,12,8,莊承鑫,,"['', '', '', '', '', '', '']",《研討類》,[],False
+SEMINAR（I）",1,期,True,20,0,12,8,莊承鑫,三6(國IR 5002),"['', '', '6', '', '', '', '']",《研討類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IMST505&Crsname=細胞分子生物學,,,False,醫科碩,IMST505,1,不分班,"細胞分子生物學
-CELL MOLECULAR BIOLOGY",3,期,True,20,0,2,18,廖子嫻,,"['', '', '', '', '', '', '']",《講授類》,[],False
+CELL MOLECULAR BIOLOGY",3,期,True,20,0,2,18,廖子嫻,"二2,3,4(國IR 1006-1)","['', '234', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IMST512&Crsname=醫療法規與倫理特論,,,False,醫科碩,IMST512,0,不分班,"醫療法規與倫理特論
-SPECIAL TOPICS IN MEDICAL LAWS AND MEDICAL ETHICS",3,期,False,15,0,2,13,廖子嫻,,"['', '', '', '', '', '', '']",《講授類》,[],False
+SPECIAL TOPICS IN MEDICAL LAWS AND MEDICAL ETHICS",3,期,False,15,0,2,13,廖子嫻,"二B,5,6(國IR 1006-1)","['', 'B56', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IMST518&Crsname=生物資訊學,,,False,醫科碩,IMST518,0,不分班,"生物資訊學
-BIOINFORMATICS",3,期,False,15,0,5,10,陳志杰,,"['', '', '', '', '', '', '']",《講授類》,"['生物技術學程', '醫師科學家微學程', '醫師工程師微學程']",False
+BIOINFORMATICS",3,期,False,15,0,5,10,陳志杰,"一2,3,4(國IR 1006-1)","['234', '', '', '', '', '', '']",《講授類》,"['生物技術學程', '醫師科學家微學程', '醫師工程師微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IMST522&Crsname=奈米材料專題研究（一）,,,False,醫科碩,IMST522,0,不分班,"奈米材料專題研究（一）
-INDEPENDENT STUDIES IN NANOMATERIALS （I）",3,期,False,10,0,2,8,廖子嫻,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
+INDEPENDENT STUDIES IN NANOMATERIALS （I）",3,期,False,10,0,2,8,廖子嫻,"一5,6,7(國IR 1006-1)","['567', '', '', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IMST526&Crsname=計算生物專題研究（一）,,,False,醫科碩,IMST526,0,不分班,"計算生物專題研究（一）
-INDEPENDENT STUDIES IN COMPUTATIONAL BIOLOGY （I）",3,期,False,10,0,2,8,陳志杰,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
+INDEPENDENT STUDIES IN COMPUTATIONAL BIOLOGY （I）",3,期,False,10,0,2,8,陳志杰,"五8,6,7(國IR 1006-1)","['', '', '', '', '678', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IMST535&Crsname=神經人因工程專題研究（一）,,,False,醫科碩,IMST535,0,不分班,"神經人因工程專題研究（一）
-INDEPENDENT STUDIES IN NEUROERGONOMICS （I）",3,期,False,20,0,4,16,林遠彬,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
+INDEPENDENT STUDIES IN NEUROERGONOMICS （I）",3,期,False,20,0,4,16,林遠彬,"一5,6,7(國IR 5002)","['567', '', '', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IMST538&Crsname=腦機介面理論及實務,,,False,醫科碩,IMST538,1,不分班,"腦機介面理論及實務
 BRAIN-COMPUTER INTERFACE : PRINCIPLES AND PRACTICE",3,期,True,30,0,14,16,林遠彬,"五2,3,4(國IR 5002)","['', '', '', '', '234', '', '']",《講授類》,['醫師工程師微學程'],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IMST539&Crsname=臨床毒理學專題研究（一）,,,False,醫科碩,IMST539,0,不分班,"臨床毒理學專題研究（一）
@@ -5560,13 +5560,13 @@ INDEPENDENT STUDIES IN CLINICAL PRECISION MEDICINE (I)",3,期,False,50,0,2,48,"�
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=IPM601&Crsname=書報討論（三）,,,False,精準醫學碩,IPM601,2,不分班,"書報討論（三）
 SEMINAR(III)",1,期,True,50,0,14,36,"李佶珉,馮已榕",三6(國IR 5001),"['', '', '6', '', '', '', '']",《講授類》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=ASPT510&Crsname=應用力學與材料力學,,,False,半導體封測所,ASPT510,1,不分班,"應用力學與材料力學
-APPLIED MECHANICS AND MECHANICS OF MATERIALS",3,期,False,32,3,28,4,潘正堂,"一5,6,7(工EN 3021)","['567', '', '', '', '', '', '']","《講授類》
+APPLIED MECHANICS AND MECHANICS OF MATERIALS",3,期,False,32,3,27,5,潘正堂,"一5,6,7(工EN 3021)","['567', '', '', '', '', '', '']","《講授類》
 網路選課期間先以先進半導體封測所學生修課為優先，外院、電子零組件所及半導體製造所的學生於選課異常處理期間進行紙本加簽選修。",['半導體製程模組學程'],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=ASPT520&Crsname=材料科學,,,False,半導體封測所,ASPT520,1,不分班,"材料科學
 MATERIALS SCIENCE",3,期,False,5,1,7,-2,林瑞欽,"五2,3,4(國IR 6002K)","['', '', '', '', '234', '', '']","《講授類》
 網路選課期間先以先進半導體封測所學生修課為優先，外院、電子零組件所及半導體製造所的學生於選課異常處理期間進行紙本加簽選修。","['半導體製程模組學程', '半導體設備工程學程', '半導體元件學程']",True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=ASPT530A&Crsname=高分子材料,,,False,半導體封測所,ASPT530A,1,不分班,"高分子材料
-POLYMER MATERIALS",3,期,False,32,1,32,0,郭紹偉,"二2,3,4(國IR 4002)","['', '234', '', '', '', '', '']","《講授類》
+POLYMER MATERIALS",3,期,False,32,1,31,1,郭紹偉,"二2,3,4(國IR 4002)","['', '234', '', '', '', '', '']","《講授類》
 網路選課期間先以先進半導體封測所學生修課為優先，外院、電子零組件所及半導體製造所的學生於選課異常處理期間進行紙本加簽選修。",['半導體製程模組學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=ASPT535&Crsname=先進封裝製程與異質整合封裝技術,,,False,半導體封測所,ASPT535,1,不分班,"先進封裝製程與異質整合封裝技術
 ADVANCED PACKAGING PROCESS AND HETEROGENEOUS INTEGRATION PACKAGING TECHNOLOGY",3,期,False,32,6,40,-8,蔡潤波,"四2,3,4(國IR 4002)","['', '', '', '234', '', '', '']","《講授類》
@@ -5581,7 +5581,7 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=ASPT567
 APPLICATION OF LASER MICRO-MICROMACHINING IN ELECTRONIC PACKAGING",3,期,False,32,1,27,5,黃仲平,"一5,6,7(國IR 6002K)","['567', '', '', '', '', '', '']","《講授類》
 網路選課期間先以先進半導體封測所學生修課為優先，外院、電子零組件所及半導體製造所的學生於選課異常處理期間進行紙本加簽選修。","['半導體製程模組學程', '半導體元件學程']",True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=ASPT569&Crsname=半導體封裝工程,,,True,半導體封測所,ASPT569,1,不分班,"半導體封裝工程
-SEMICONDUCTOR PACKAGING ENGINEERING",3,期,True,45,9,46,-1,陳信助,"五2,3,4(國IR 1001)","['', '', '', '', '234', '', '']","《講授類》
+SEMICONDUCTOR PACKAGING ENGINEERING",3,期,True,45,10,45,0,陳信助,"五2,3,4(國IR 1001)","['', '', '', '', '234', '', '']","《講授類》
 網路選課期間先以先進半導體封測所學生修課為優先，外院、電子零組件所及半導體製造所的學生於選課異常處理期間進行紙本加簽選修。",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=ASPT575&Crsname=電子封裝結構設計與製程技術,,,True,半導體封測所,ASPT575,1,不分班,"電子封裝結構設計與製程技術
 STRUCTURAL DESIGN AND PROCESS OF ELECTRONIC PACKAGING TECHNOLOGY",3,期,True,45,5,42,3,林勇志,"二5,6,7(國IR 1001)","['', '567', '', '', '', '', '']","《講授類》
@@ -5593,7 +5593,7 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=ASPT579
 SEMICONDUCTOR WAFER BONDING TECHNOLOGY AND APPLICATION",3,期,False,32,3,32,0,林勇志,"四5,6,7(國IR 6002K)","['', '', '', '567', '', '', '']","《講授類》
 網路選課期間先以先進半導體封測所學生修課為優先，外院、電子零組件所及半導體製造所的學生於選課異常處理期間進行紙本加簽選修。",[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=ASPT580&Crsname=智慧製造與控制實務,,,False,半導體封測所,ASPT580,1,不分班,"智慧製造與控制實務
-INTELLIGENT MANUFACTURING AND CONTROL PRACTICES",3,期,False,32,5,34,-2,"汪正祺,王郁仁","一2,3,4(工EC 3006)","['234', '', '', '', '', '', '']","《講授類》
+INTELLIGENT MANUFACTURING AND CONTROL PRACTICES",3,期,False,32,6,33,-1,"汪正祺,王郁仁","一2,3,4(工EC 3006)","['234', '', '', '', '', '', '']","《講授類》
 網路選課期間先以先進半導體封測所學生修課為優先，外院、電子零組件所及半導體製造所的學生於選課異常處理期間進行紙本加簽選修。","['跨領域智慧製造學程', '半導體設備工程學程', '智慧製造聯網微學程', '製造與大數據分析微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=ASPT585&Crsname=統計製程管制概論,,,True,半導體封測所,ASPT585,2,不分班,"統計製程管制概論
 INTRODUCTION TO STATISTICAL PROCESS CONTROL",3,期,True,85,0,71,14,林裕修,"四1,2,3,4(日月光廠區)(實驗)","['', '', '', '1234', '', '', '']","《企業實習》
@@ -5725,10 +5725,10 @@ https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMM692&
 INTERNSHIP IN ANALYSIS OF MICROSTRUCTURE AND DEFECTS OF MULTI-LAYER CERAMIC CAPACITORS",3,期,True,5,0,4,1,楊凱勛,"三2,3,4(國巨廠區)(實驗)","['', '', '234', '', '', '', '']","《企業實習》
 限電子材料與機電整合研究所-甲組學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMM696&Crsname=專題技術報告（一）,,,False,材料機電所,EMM696,2,不分班,"專題技術報告（一）
-SEMMIAL TOPICS & TECHNICAL REPORTS IN PRECISION ELECTRONIC COMPONENTS (I)",0,期,True,10,0,10,0,"林瑞欽,鍾秀瑩","五5,6,7(國IR 6002J、教授研究室)","['', '', '', '', '567', '', '']","《獨立研究》
+SPECIAL TOPICS & TECHNICAL REPORTS IN PRECISION ELECTRONIC COMPONENTS (I)",0,期,True,10,0,10,0,"林瑞欽,鍾秀瑩","五5,6,7(國IR 6002J、教授研究室)","['', '', '', '', '567', '', '']","《獨立研究》
 限電子材料與機電整合研究所學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=EMM698&Crsname=專題技術報告（三）,,,False,材料機電所,EMM698,3,不分班,"專題技術報告（三）
-SEMMIAL TOPICS & TECHNICAL REPORTS IN PRECISION ELECTRONIC COMPONENTS (III)",0,期,True,15,0,12,3,"李英杰,林瑞欽,林震,楊凱勛,蔡崇煒,蔡潤波,謝明哲,鍾秀瑩","六2,3,4(教授研究室)","['', '', '', '', '', '234', '']","《獨立研究》
+SPECIAL TOPICS & TECHNICAL REPORTS IN PRECISION ELECTRONIC COMPONENTS (III)",0,期,True,15,0,12,3,"李英杰,林瑞欽,林震,楊凱勛,蔡崇煒,蔡潤波,謝明哲,鍾秀瑩","六2,3,4(教授研究室)","['', '', '', '', '', '234', '']","《獨立研究》
 限電子材料與機電整合研究所學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=SBF501&Crsname=量化投資與演算法,,,True,國際資產所,SBF501,1,不分班,"量化投資與演算法
 QUANTITATIVE INVESTMENT & ALGORITHM",3,期,True,70,2,37,33,彭聰敏,,"['', '', '', '567', '', '', '']","《講授類》
