@@ -1,0 +1,185 @@
+Item root[820]['classTime'][2] added to iterable.
+Item root[821]['classTime'][2] added to iterable.
+Item root[822]['classTime'][1] added to iterable.
+Item root[823]['classTime'][0] added to iterable.
+Item root[824]['classTime'][0] added to iterable.
+Item root[825]['classTime'][0] added to iterable.
+Item root[826]['classTime'][1] added to iterable.
+Item root[827]['classTime'][1] added to iterable.
+Item root[828]['classTime'][2] added to iterable.
+Item root[829]['classTime'][0] added to iterable.
+Item root[830]['classTime'][0] added to iterable.
+Item root[831]['classTime'][3] added to iterable.
+Item root[832]['classTime'][3] added to iterable.
+Item root[832]['classTime'][4] added to iterable.
+Item root[833]['classTime'][2] added to iterable.
+Item root[834]['classTime'][1] added to iterable.
+Item root[835]['classTime'][0] added to iterable.
+Item root[836]['classTime'][0] added to iterable.
+Item root[837]['classTime'][2] added to iterable.
+Item root[838]['classTime'][4] added to iterable.
+Item root[839]['classTime'][4] added to iterable.
+Item root[1500]['classTime'][2] added to iterable.
+Item root[1501]['classTime'][1] added to iterable.
+Item root[1502]['classTime'][0] added to iterable.
+Item root[1503]['classTime'][1] added to iterable.
+Item root[1504]['classTime'][0] added to iterable.
+Item root[1505]['classTime'][2] added to iterable.
+Item root[1505]['classTime'][4] added to iterable.
+Item root[1506]['classTime'][0] added to iterable.
+Item root[1507]['classTime'][1] added to iterable.
+Item root[1508]['classTime'][1] added to iterable.
+Item root[1509]['classTime'][3] added to iterable.
+Item root[1510]['classTime'][0] added to iterable.
+Item root[1510]['classTime'][3] added to iterable.
+Item root[1511]['classTime'][2] added to iterable.
+Item root[1511]['classTime'][3] added to iterable.
+Item root[1512]['classTime'][1] added to iterable.
+Item root[1512]['classTime'][3] added to iterable.
+Item root[1513]['classTime'][0] added to iterable.
+Item root[1514]['classTime'][3] added to iterable.
+Item root[1515]['classTime'][4] added to iterable.
+Item root[1516]['classTime'][2] added to iterable.
+Item root[1517]['classTime'][4] added to iterable.
+Item root[1518]['classTime'][3] added to iterable.
+Item root[1519]['classTime'][2] added to iterable.
+Item root[2260]['classTime'][3] removed from iterable.
+Item root[2261]['classTime'][3] removed from iterable.
+Item root[2262]['classTime'][1] removed from iterable.
+Item root[2263]['classTime'][1] removed from iterable.
+Item root[2264]['classTime'][3] removed from iterable.
+Item root[2265]['classTime'][4] removed from iterable.
+Item root[2266]['classTime'][2] removed from iterable.
+Item root[2267]['classTime'][0] removed from iterable.
+Item root[2268]['classTime'][3] removed from iterable.
+Item root[2269]['classTime'][0] removed from iterable.
+Item root[2270]['classTime'][4] removed from iterable.
+Item root[2271]['classTime'][1] removed from iterable.
+Item root[2272]['classTime'][1] removed from iterable.
+Item root[2273]['classTime'][3] removed from iterable.
+Item root[2274]['classTime'][2] removed from iterable.
+Item root[2275]['classTime'][3] removed from iterable.
+Item root[2276]['classTime'][3] removed from iterable.
+Item root[2277]['classTime'][3] removed from iterable.
+Item root[2278]['classTime'][3] removed from iterable.
+Item root[2279]['classTime'][3] removed from iterable.
+Repetition change for item root[820]['classTime'][0].
+Repetition change for item root[821]['classTime'][0].
+Repetition change for item root[822]['classTime'][0].
+Repetition change for item root[823]['classTime'][0].
+Repetition change for item root[824]['classTime'][0].
+Repetition change for item root[825]['classTime'][0].
+Repetition change for item root[826]['classTime'][0].
+Repetition change for item root[827]['classTime'][0].
+Repetition change for item root[828]['classTime'][0].
+Repetition change for item root[829]['classTime'][0].
+Repetition change for item root[830]['classTime'][0].
+Repetition change for item root[831]['classTime'][0].
+Repetition change for item root[832]['classTime'][0].
+Repetition change for item root[833]['classTime'][0].
+Repetition change for item root[834]['classTime'][0].
+Repetition change for item root[835]['classTime'][0].
+Repetition change for item root[836]['classTime'][0].
+Repetition change for item root[837]['classTime'][0].
+Repetition change for item root[838]['classTime'][0].
+Repetition change for item root[839]['classTime'][0].
+Repetition change for item root[1500]['classTime'][0].
+Repetition change for item root[1501]['classTime'][0].
+Repetition change for item root[1502]['classTime'][0].
+Repetition change for item root[1503]['classTime'][0].
+Repetition change for item root[1504]['classTime'][0].
+Repetition change for item root[1505]['classTime'][0].
+Repetition change for item root[1506]['classTime'][0].
+Repetition change for item root[1507]['classTime'][0].
+Repetition change for item root[1508]['classTime'][0].
+Repetition change for item root[1509]['classTime'][0].
+Repetition change for item root[1510]['classTime'][0].
+Repetition change for item root[1511]['classTime'][0].
+Repetition change for item root[1512]['classTime'][0].
+Repetition change for item root[1513]['classTime'][0].
+Repetition change for item root[1514]['classTime'][0].
+Repetition change for item root[1515]['classTime'][0].
+Repetition change for item root[1516]['classTime'][0].
+Repetition change for item root[1517]['classTime'][0].
+Repetition change for item root[1518]['classTime'][0].
+Repetition change for item root[1519]['classTime'][0].
+Repetition change for item root[2260]['classTime'][0].
+Repetition change for item root[2261]['classTime'][0].
+Repetition change for item root[2262]['classTime'][0].
+Repetition change for item root[2263]['classTime'][0].
+Repetition change for item root[2264]['classTime'][0].
+Repetition change for item root[2265]['classTime'][0].
+Repetition change for item root[2266]['classTime'][0].
+Repetition change for item root[2267]['classTime'][1].
+Repetition change for item root[2268]['classTime'][0].
+Repetition change for item root[2269]['classTime'][1].
+Repetition change for item root[2270]['classTime'][0].
+Repetition change for item root[2271]['classTime'][0].
+Repetition change for item root[2272]['classTime'][0].
+Repetition change for item root[2273]['classTime'][0].
+Repetition change for item root[2274]['classTime'][0].
+Repetition change for item root[2275]['classTime'][0].
+Repetition change for item root[2276]['classTime'][0].
+Repetition change for item root[2277]['classTime'][0].
+Repetition change for item root[2278]['classTime'][0].
+Repetition change for item root[2279]['classTime'][0].
+Value of root[820]['room'] changed from "" to "三5,6,7(工EN 4055-1)".
+Value of root[821]['room'] changed from "" to "三5,6,7(工EN 4055-1)".
+Value of root[822]['room'] changed from "" to "二2,3,4(工EC 2006)".
+Value of root[823]['room'] changed from "" to "一5,6,7(工EN 4055-1)".
+Value of root[824]['room'] changed from "" to "一5,6,7(工EN 4055-1)".
+Value of root[825]['room'] changed from "" to "一5,6,7(工EC 2003)".
+Value of root[826]['room'] changed from "" to "二2,3,4(工EN 4055-1)".
+Value of root[827]['room'] changed from "" to "二2,3,4(工EN 4055-1)".
+Value of root[828]['room'] changed from "" to "三2,3,4(工EC 2006)".
+Value of root[829]['room'] changed from "" to "一2,3,4(工EN 4055-1)".
+Value of root[830]['room'] changed from "" to "一2,3,4(工EN 4055-1)".
+Value of root[831]['room'] changed from "" to "四5,6,7(工EN 3021)".
+Value of root[832]['room'] changed from "" to "四4(工EC 2003) 五3,4(工EC 2003)".
+Value of root[833]['room'] changed from "" to "三2,3,4(工EC 2003)".
+Value of root[834]['room'] changed from "" to "二5,6,7(工EC 2003)".
+Value of root[835]['room'] changed from "" to "一8,6,7(工EC 3003)".
+Value of root[836]['room'] changed from "" to "一5,6,7(工EC 3002)".
+Value of root[837]['room'] changed from "" to "三5,6,7(工EC 3003)".
+Value of root[838]['room'] changed from "" to "五2,3,4(工EN 4055-1)".
+Value of root[839]['room'] changed from "" to "五2,3,4(工EN 4055-1)".
+Value of root[1500]['room'] changed from "" to "三A,1,B(理PH 7001)".
+Value of root[1501]['room'] changed from "" to "二A,1,B(理PH 6001)".
+Value of root[1502]['room'] changed from "" to "一A,1,B(理PH 6010)".
+Value of root[1503]['room'] changed from "" to "二A,1,B(理PH 3007)".
+Value of root[1504]['room'] changed from "" to "一8,6,7(理SC 4009-1)".
+Value of root[1505]['room'] changed from "" to "三2(理SC 4009-1) 五3,4(理SC 4009-1)".
+Value of root[1506]['room'] changed from "" to "一2,3,4(理SC 4011)".
+Value of root[1507]['room'] changed from "" to "二2,3,4(理SC 4009-1)".
+Value of root[1508]['room'] changed from "" to "二5,6,7(理SC 4009-1)".
+Value of root[1509]['room'] changed from "" to "四2,3,4(理SC 4011)".
+Value of root[1510]['room'] changed from "" to "一3,4(理SC 4009-0) 四3(理SC 4009-0)".
+Value of root[1511]['room'] changed from "" to "三3,4(理SC 4009-0) 四4(理SC 4009-0)".
+Value of root[1512]['room'] changed from "" to "二3,4(理SC 4009-0) 四5(理SC 4011)".
+Value of root[1513]['room'] changed from "" to "一8,6,7(理SC 4013)".
+Value of root[1514]['room'] changed from "" to "四3,4,B(理SC 4013)".
+Value of root[1515]['room'] changed from "" to "五5,6,7(理SC 4009-1)".
+Value of root[1516]['room'] changed from "" to "三3,4,B(理SC 4013)".
+Value of root[1517]['room'] changed from "" to "五5,6,7(理SC 4013)".
+Value of root[1518]['room'] changed from "" to "四6(理SC 4009-1)".
+Value of root[1519]['room'] changed from "" to "三5,6,7(理SC 3002-4)".
+Value of root[2260]['room'] changed from "四8,6,7(工EC 1006)" to "".
+Value of root[2261]['room'] changed from "四2,3,4(國IR 6002J)" to "".
+Value of root[2262]['room'] changed from "二8,6,7(國IR 6002K)" to "".
+Value of root[2263]['room'] changed from "二2,3,4(工EC 4039)" to "".
+Value of root[2264]['room'] changed from "四8,6,7(國IR 6002J)" to "".
+Value of root[2265]['room'] changed from "五2,3,4(國IR 6002J)" to "".
+Value of root[2266]['room'] changed from "三2,3,4(國IR 6002J)" to "".
+Value of root[2267]['room'] changed from "一2,3,4(國IR 6002J)" to "".
+Value of root[2268]['room'] changed from "四5,6,7(國IR 6002K)" to "".
+Value of root[2269]['room'] changed from "一5,6,7(工EN 3021)" to "".
+Value of root[2270]['room'] changed from "五2,3,4(國IR 6002K)" to "".
+Value of root[2271]['room'] changed from "二8,6,7(國IR 6002J)" to "".
+Value of root[2272]['room'] changed from "二2,3,4(國IR 4002)" to "".
+Value of root[2273]['room'] changed from "四2,3,4(國IR 6002K)" to "".
+Value of root[2274]['room'] changed from "三2,3,4(國IR 6002K)" to "".
+Value of root[2275]['room'] changed from "四1,2,3,4(國巨廠區)(實驗)" to "".
+Value of root[2276]['room'] changed from "四8,5,6,7(國巨廠區)(實驗)" to "".
+Value of root[2277]['room'] changed from "四1,2,3,4(雷科廠區)(實驗)" to "".
+Value of root[2278]['room'] changed from "四1,2,3,4(穎崴廠區)(實驗)" to "".
+Value of root[2279]['room'] changed from "四1,2,3,4(台虹廠區)(實驗)" to "".
