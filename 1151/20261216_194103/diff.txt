@@ -1,3 +1,0 @@
-Item root[2259]['classTime'][0] added to iterable.
-Repetition change for item root[2259]['classTime'][0].
-Value of root[2259]['room'] changed from "" to "一8,6,7(工EC 3006)".
