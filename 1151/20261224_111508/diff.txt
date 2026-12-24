@@ -1,0 +1,30 @@
+Item root[1910]['classTime'][2] added to iterable.
+Item root[1911]['classTime'][0] added to iterable.
+Item root[1912]['classTime'][2] added to iterable.
+Item root[1913]['classTime'][4] added to iterable.
+Item root[1914]['classTime'][3] added to iterable.
+Item root[1915]['classTime'][1] added to iterable.
+Item root[1916]['classTime'][1] added to iterable.
+Item root[1917]['classTime'][3] added to iterable.
+Item root[1918]['classTime'][1] added to iterable.
+Item root[1919]['classTime'][1] added to iterable.
+Repetition change for item root[1910]['classTime'][0].
+Repetition change for item root[1911]['classTime'][0].
+Repetition change for item root[1912]['classTime'][0].
+Repetition change for item root[1913]['classTime'][0].
+Repetition change for item root[1914]['classTime'][0].
+Repetition change for item root[1915]['classTime'][0].
+Repetition change for item root[1916]['classTime'][0].
+Repetition change for item root[1917]['classTime'][0].
+Repetition change for item root[1918]['classTime'][0].
+Repetition change for item root[1919]['classTime'][0].
+Value of root[1910]['room'] changed from "" to "三5,6,7(管CM 3035)".
+Value of root[1911]['room'] changed from "" to "一C,D,E(管CM 3035)".
+Value of root[1912]['room'] changed from "" to "三D,E,F(管CM 3035)".
+Value of root[1913]['room'] changed from "" to "五5,6,7(管CM 3035)".
+Value of root[1914]['room'] changed from "" to "四5,6,7(管CM 3035)".
+Value of root[1915]['room'] changed from "" to "二C,D,E(CM 3035)".
+Value of root[1916]['room'] changed from "" to "二2,3,4(管CM 3035)".
+Value of root[1917]['room'] changed from "" to "四C,D,E(管CM 3035)".
+Value of root[1918]['room'] changed from "" to "二5,6,7(管CM 3035)".
+Value of root[1919]['room'] changed from "" to "二8,6,7(圖IL PC03)".
