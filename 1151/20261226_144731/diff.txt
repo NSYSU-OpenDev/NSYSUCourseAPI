@@ -1,0 +1,11 @@
+Item root[1196]['classTime'][1] added to iterable.
+Item root[1197]['classTime'][3] added to iterable.
+Item root[1198]['classTime'][5] added to iterable.
+Item root[1199]['classTime'][3] added to iterable.
+Repetition change for item root[1196]['classTime'][0].
+Repetition change for item root[1197]['classTime'][0].
+Repetition change for item root[1198]['classTime'][0].
+Repetition change for item root[1199]['classTime'][0].
+Value of root[1196]['room'] changed from "" to "二5,6,7(西SW 1007)".
+Value of root[1197]['room'] changed from "" to "四3,4(文LA 1012)".
+Value of root[1199]['room'] changed from "" to "四5,6,7(西SW 1005)".
