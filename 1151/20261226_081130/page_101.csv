@@ -1,6 +1,6 @@
 url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MA668&Crsname=永續海洋與漁業專題研究（一）,異動,更換教師9/8,False,海事碩,MA668,0,不分班,"永續海洋與漁業專題研究（一）
-INDEPENDENT STUDIES ON SUSTAINABLE OCEANS AND FISHERIES(Ⅰ)",2,期,False,50,0,1,49,林裕䕒,,"['', '', '', '', '', '', '']",《獨立研究》,[],False
+INDEPENDENT STUDIES ON SUSTAINABLE OCEANS AND FISHERIES(Ⅰ)",2,期,False,50,0,1,49,林裕䕒,"二1,2(教師研究室)","['', '12', '', '', '', '', '']",《獨立研究》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DO501&Crsname=海洋學導論,異動,確認授課教師8/7,False,海科碩,DO501,0,不分班,"海洋學導論
 INTRODUCTION TO OCEANOGRAPHY",3,期,False,50,0,13,37,"張景淳,張詠斌,李逸環,雷漢杰","一2,3,4(海MA 2009)","['234', '', '', '', '', '', '']",《講授類》,['環境教育學程'],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DO502&Crsname=海上實習,,,False,海科碩,DO502,1,不分班,"海上實習

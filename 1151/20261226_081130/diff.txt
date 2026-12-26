@@ -1,0 +1,70 @@
+Item root[1860]['classTime'][3] added to iterable.
+Item root[1861]['classTime'][4] added to iterable.
+Item root[1862]['classTime'][1] added to iterable.
+Item root[1863]['classTime'][5] added to iterable.
+Item root[1864]['classTime'][2] added to iterable.
+Item root[1865]['classTime'][0] added to iterable.
+Item root[1866]['classTime'][4] added to iterable.
+Item root[1867]['classTime'][3] added to iterable.
+Item root[1868]['classTime'][4] added to iterable.
+Item root[1869]['classTime'][1] added to iterable.
+Item root[1870]['classTime'][2] added to iterable.
+Item root[1871]['classTime'][3] added to iterable.
+Item root[1872]['classTime'][4] added to iterable.
+Item root[1873]['classTime'][2] added to iterable.
+Item root[1874]['classTime'][3] added to iterable.
+Item root[1875]['classTime'][3] added to iterable.
+Item root[1876]['classTime'][2] added to iterable.
+Item root[1877]['classTime'][4] added to iterable.
+Item root[1878]['classTime'][0] added to iterable.
+Item root[1879]['classTime'][0] added to iterable.
+Item root[1196]['classTime'][1] removed from iterable.
+Item root[1197]['classTime'][3] removed from iterable.
+Item root[1198]['classTime'][5] removed from iterable.
+Item root[1199]['classTime'][3] removed from iterable.
+Repetition change for item root[1196]['classTime'][0].
+Repetition change for item root[1197]['classTime'][0].
+Repetition change for item root[1198]['classTime'][0].
+Repetition change for item root[1199]['classTime'][0].
+Repetition change for item root[1860]['classTime'][0].
+Repetition change for item root[1861]['classTime'][0].
+Repetition change for item root[1862]['classTime'][0].
+Repetition change for item root[1863]['classTime'][0].
+Repetition change for item root[1864]['classTime'][0].
+Repetition change for item root[1865]['classTime'][0].
+Repetition change for item root[1866]['classTime'][0].
+Repetition change for item root[1867]['classTime'][0].
+Repetition change for item root[1868]['classTime'][0].
+Repetition change for item root[1869]['classTime'][0].
+Repetition change for item root[1870]['classTime'][0].
+Repetition change for item root[1871]['classTime'][0].
+Repetition change for item root[1872]['classTime'][0].
+Repetition change for item root[1873]['classTime'][0].
+Repetition change for item root[1874]['classTime'][0].
+Repetition change for item root[1875]['classTime'][0].
+Repetition change for item root[1876]['classTime'][0].
+Repetition change for item root[1877]['classTime'][0].
+Repetition change for item root[1878]['classTime'][0].
+Repetition change for item root[1879]['classTime'][0].
+Value of root[1196]['room'] changed from "二5,6,7(西SW 1007)" to "".
+Value of root[1197]['room'] changed from "四3,4(文LA 1012)" to "".
+Value of root[1199]['room'] changed from "四5,6,7(西SW 1005)" to "".
+Value of root[1860]['room'] changed from "" to "四2,3,4(管CM 1035)".
+Value of root[1861]['room'] changed from "" to "五3,4(管CM 1020)".
+Value of root[1862]['room'] changed from "" to "二3,4(管CM 1020)".
+Value of root[1864]['room'] changed from "" to "三5,6,7(管CM 1035)".
+Value of root[1865]['room'] changed from "" to "一8,7(管CM 1020)".
+Value of root[1866]['room'] changed from "" to "五5,6,7(管CM 1020)".
+Value of root[1867]['room'] changed from "" to "四8,6,7(管CM 4069)".
+Value of root[1868]['room'] changed from "" to "五5,6,7(管CM 1036)".
+Value of root[1869]['room'] changed from "" to "二8,6,7(管CM 1036)".
+Value of root[1870]['room'] changed from "" to "三A,1,B(管CM 3044)".
+Value of root[1871]['room'] changed from "" to "四2,3,4(管CM 1019)".
+Value of root[1872]['room'] changed from "" to "五2,3,4(管CM 1037)".
+Value of root[1873]['room'] changed from "" to "三5,6,7(管CM 1036)".
+Value of root[1874]['room'] changed from "" to "四C,D,E(管CM 2023)".
+Value of root[1875]['room'] changed from "" to "四5,6,7(管CM 2032)".
+Value of root[1876]['room'] changed from "" to "三2,3,4(管CM 4112)".
+Value of root[1877]['room'] changed from "" to "五2,3,4(管CM 2029)".
+Value of root[1878]['room'] changed from "" to "一C,D,E(管CM 2037)".
+Value of root[1879]['room'] changed from "" to "一8,6,7(管CM 2032)".
