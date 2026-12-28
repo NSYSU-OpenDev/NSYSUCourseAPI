@@ -3141,13 +3141,13 @@ INTRODUCTION TO INTELLIGENT TRANSPORTATION SYSTEMS",3,期,False,20,2,13,7,夏晧
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DIS1102&Crsname=都市環境概論,,,False,人科學系,DIS1102,1,不分班,"都市環境概論
 INTRODUCTION TO URBAN ENVIRONMENT",3,期,False,50,0,21,29,夏晧清,"二2,3,4(西SW 1005)","['', '234', '', '', '', '', '']",《講授類》,"['智慧城市與智慧運輸學程', '綠色港市微學程', '碳流資訊盤查與低碳設計微學程', '都市永續規劃與管理微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PIS1006&Crsname=科學應用,,,False,人科學程,PIS1006,2,不分班,"科學應用
-SCIENTIFIC APPLICTIONAL",3,期,True,50,0,26,24,鄭南玉,,"['', '', '', '', '', '', '']",《講授類》,[],False
+SCIENTIFIC APPLICTIONAL",3,期,True,50,0,26,24,鄭南玉,"二5,6,7(西SW 1007)","['', '567', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PIS1213&Crsname=場景設計導論,,,False,人科學程,PIS1213,2,不分班,"場景設計導論
-INTRODUCTION TO SCENE DESIGN",2,期,False,50,0,17,33,李怡賡,,"['', '', '', '', '', '', '']",《講授類》,[],False
+INTRODUCTION TO SCENE DESIGN",2,期,False,50,0,17,33,李怡賡,"四3,4(文LA 1012)","['', '', '', '34', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PIS2001&Crsname=跨領域探索,,,False,人科學程,PIS2001,2,不分班,"跨領域探索
-CROSS-DISCIPLINARY EXPLORATION",1,期,True,50,0,32,18,"夏晧清,宋世祥,張淑美,鄭南玉",,"['', '', '', '', '', '', '']",《講授類》,[],False
+CROSS-DISCIPLINARY EXPLORATION",1,期,True,50,0,32,18,"夏晧清,宋世祥,張淑美,鄭南玉",,"['', '', '', '', '', '4B5', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PIS2002&Crsname=設計思考,,,False,人科學程,PIS2002,2,不分班,"設計思考
-DESIGN THINKING",3,期,True,40,1,29,11,宋世祥,,"['', '', '', '', '', '', '']",《講授類》,"['社區文創微學程', '公民參與微學程', '智慧高齡生活微學程', '生態想想微學程', 'STREAM永續發展培力微學程']",False
+DESIGN THINKING",3,期,True,40,1,29,11,宋世祥,"四5,6,7(西SW 1005)","['', '', '', '567', '', '', '']",《講授類》,"['社區文創微學程', '公民參與微學程', '智慧高齡生活微學程', '生態想想微學程', 'STREAM永續發展培力微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PIS2007&Crsname=創意街區發展與設計思考,,,False,人科學程,PIS2007,2,不分班,"創意街區發展與設計思考
 CREATIVE DISTRICT DEVELOPMENT AND DESIGN THINKING",3,期,False,25,0,2,23,宋世祥,"二5,6,7(西SW 1004)","['', '567', '', '', '', '', '']",《講授類》,"['社區文創微學程', '當代策展與藝術行政學程', '公民參與微學程', '地方創生與永續發展整合學程', '地方創生與區域治理微學程']",False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=PIS2008&Crsname=設計心理學,,,False,人科學程,PIS2008,2,不分班,"設計心理學
@@ -3596,53 +3596,53 @@ INDEPENDENT STUDIES",3,期,True,50,0,1,49,盧家達,"五2,3,4()","['', '', '', '
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=DFLL680G&Crsname=專題研究,,,True,外文碩,DFLL680G,2,不分班,"專題研究
 INDEPENDENT STUDIES",3,期,True,50,0,1,49,盧莉茹,"五2,3,4()","['', '', '', '', '234', '', '']",《獨立研究》,[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI502&Crsname=音樂理論總論,,,False,音樂碩,MUSI502,0,不分班,"音樂理論總論
-MUSIC THEORY REVIEW",3,期,False,50,0,9,41,游詠晴,"三2,3,4(文FA 6011)","['', '', '234', '', '', '', '']",《講授類》,[],False
+MUSIC THEORY REVIEW",3,期,False,50,0,9,41,游詠晴,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI504&Crsname=鋼琴室內樂(二),,,False,音樂碩,MUSI504,0,不分班,"鋼琴室內樂(二)
-PIANO CHAMBER MUSIC ( II )",1,期,False,50,0,16,34,唐佳迎,"四6,7(文FA 4031)","['', '', '', '67', '', '', '']","《音樂類》
+PIANO CHAMBER MUSIC ( II )",1,期,False,50,0,16,34,唐佳迎,,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI505&Crsname=音樂研究導論,,,False,音樂碩,MUSI505,1,不分班,"音樂研究導論
-INTRODUCTION TO MUSIC RESEARCH",2,期,True,50,0,17,33,郭瓊嬌,"四3,4(文FA 6011)","['', '', '', '34', '', '', '']",《講授類》,[],False
+INTRODUCTION TO MUSIC RESEARCH",2,期,True,50,0,17,33,郭瓊嬌,,"['', '', '', '', '', '', '']",《講授類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI515&Crsname=鍵盤（一）,,,False,音樂碩,MUSI515,0,不分班,"鍵盤（一）
-KEYBOARD (I)",2,期,False,50,0,2,48,"林雅叙,顏竹君","六1,2()","['', '', '', '', '', '12', '']","《音樂類》
+KEYBOARD (I)",2,期,False,50,0,2,48,"林雅叙,顏竹君",,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI518&Crsname=雙鋼琴（二）,,,False,音樂碩,MUSI518,0,不分班,"雙鋼琴（二）
-PIANO DUO(II)",1,期,False,50,0,6,44,林雅叙,三6(文FA 5011)(實驗) 三7(文FA 5012)(實驗),"['', '', '67', '', '', '', '']","《音樂類》
+PIANO DUO(II)",1,期,False,50,0,6,44,林雅叙,,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI535&Crsname=弦樂一（大提琴）,,,False,音樂碩,MUSI535,0,不分班,"弦樂一（大提琴）
-STRINGS I (CELLO)",2,期,False,50,0,2,48,"曾加宜,謝孟軒","六1,2()","['', '', '', '', '', '12', '']","《音樂類》
+STRINGS I (CELLO)",2,期,False,50,0,2,48,"曾加宜,謝孟軒",,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI536&Crsname=弦樂一（中、小提琴）,,,False,音樂碩,MUSI536,0,不分班,"弦樂一（中、小提琴）
-STRINGS I (VIOLA & VIOLIN)",2,期,False,50,0,3,47,"林子平,陳鈺雯","六1,2()","['', '', '', '', '', '12', '']","《音樂類》
+STRINGS I (VIOLA & VIOLIN)",2,期,False,50,0,3,47,"林子平,陳鈺雯",,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI547&Crsname=管樂一（長笛）,,,False,音樂碩,MUSI547,0,不分班,"管樂一（長笛）
-WOODWIND I (FLUTE)",2,期,False,50,0,2,48,林鴻君,"六1,2()","['', '', '', '', '', '12', '']","《音樂類》
+WOODWIND I (FLUTE)",2,期,False,50,0,2,48,林鴻君,,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI549&Crsname=管樂一（雙簧管）,,,False,音樂碩,MUSI549,0,不分班,"管樂一（雙簧管）
-WOODWIND I(OBOE)",2,期,False,50,0,1,49,張瑞芝,"六1,2()","['', '', '', '', '', '12', '']","《音樂類》
+WOODWIND I(OBOE)",2,期,False,50,0,1,49,張瑞芝,,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI564&Crsname=擊樂 (一),,,False,音樂碩,MUSI564,0,不分班,"擊樂 (一)
-PERCUSSION (I)",2,期,False,50,0,1,49,陸淯姿,"六1,2()","['', '', '', '', '', '12', '']","《音樂類》
+PERCUSSION (I)",2,期,False,50,0,1,49,陸淯姿,,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI589&Crsname=作曲（一）,,,False,音樂碩,MUSI589,0,不分班,"作曲（一）
-COMPOSITION(I)",2,期,False,50,0,1,49,陳以軒,"六1,2()","['', '', '', '', '', '12', '']","《音樂類》
+COMPOSITION(I)",2,期,False,50,0,1,49,陳以軒,,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI610&Crsname=鍵盤（三）,,,False,音樂碩,MUSI610,0,不分班,"鍵盤（三）
-KEYBOARD (III)",2,期,False,50,0,4,46,"唐佳迎,林雅叙,陳宜蓁,顏竹君","六1,2()","['', '', '', '', '', '12', '']","《音樂類》
+KEYBOARD (III)",2,期,False,50,0,4,46,"唐佳迎,林雅叙,陳宜蓁,顏竹君",,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI611&Crsname=鍵盤（四）,,,False,音樂碩,MUSI611,0,不分班,"鍵盤（四）
-KEYBOARD(IV)",2,期,False,50,0,2,48,"陳宜蓁,黃瓊儀","六1,2()","['', '', '', '', '', '12', '']","《音樂類》
+KEYBOARD(IV)",2,期,False,50,0,2,48,"陳宜蓁,黃瓊儀",,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI621&Crsname=弦樂三（大提琴）,,,False,音樂碩,MUSI621,0,不分班,"弦樂三（大提琴）
-STRINGS III (CELLO)",2,期,False,50,0,2,48,"張毅心,曾加宜","六1,2()","['', '', '', '', '', '12', '']","《音樂類》
+STRINGS III (CELLO)",2,期,False,50,0,2,48,"張毅心,曾加宜",,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI622&Crsname=弦樂三（中、小提琴）,,,False,音樂碩,MUSI622,0,不分班,"弦樂三（中、小提琴）
-STRINGS III (VIOLA & VIOLIN)",2,期,False,50,0,1,49,陳鈺雯,"六1,2()","['', '', '', '', '', '12', '']","《音樂類》
+STRINGS III (VIOLA & VIOLIN)",2,期,False,50,0,1,49,陳鈺雯,,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI627&Crsname=弦樂室內樂（二）,,,False,音樂碩,MUSI627,0,不分班,"弦樂室內樂（二）
-STRING CHAMBER MUSIC (II)",1,期,False,50,0,12,38,"謝孟軒,陳鈺雯","二3,4(文FA 4031)","['', '34', '', '', '', '', '']","《音樂類》
+STRING CHAMBER MUSIC (II)",1,期,False,50,0,12,38,"謝孟軒,陳鈺雯",,"['', '', '', '', '', '', '']","《音樂類》
 限音樂系學生修課",[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI629&Crsname=聲樂室內樂,異動,更換教室9/8,False,音樂碩,MUSI629,0,不分班,"聲樂室內樂
-VOCAL CHAMBER MUSIC",1,期,False,50,0,14,36,黃子珊,"一8,7(文FA 5008)","['78', '', '', '', '', '', '']",《音樂類》,[],False
+VOCAL CHAMBER MUSIC",1,期,False,50,0,14,36,黃子珊,,"['', '', '', '', '', '', '']",《音樂類》,[],False
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=MUSI630&Crsname=弦樂專題研究,新增,9/4,False,音樂碩,MUSI630,0,不分班,"弦樂專題研究
 INDEPENDENT STUDIES IN STRINGS",1,期,False,50,0,1,49,陳鈺雯,三A(),"['', '', 'A', '', '', '', '']","《獨立研究》
 限音樂系學生選修",[],False
@@ -6637,10 +6637,10 @@ ETHICS IN INTERNATIONAL BUSINESS MANAGEMENT",1,期,False,60,2,16,44,"王致遠,�
 『本課程之限修，於加退選2階段開放選修』。網大進行之非同步線上課程(二年級優先選課) 限管理學院研究所學生修習。 CM507與CM511為同系列課程，學生只能夠就此課程當中選擇一門課進行修習，已經修習過上述任何一個課程者均不得選課。",[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=CM511&Crsname=國際商管倫理觀,,,False,管理學院(碩),CM511,0,,"國際商管倫理觀
 ETHICS IN INTERNATIONAL BUSINESS MANAGEMENT",1,期,False,60,2,16,44,"王致遠,王豫萱,鄭安授",二A(網路大學),"['', 'A', '', '', '', '', '']","《講授類》
+企業管理組;
 『本課程之限修，於加退選2階段開放選修』。網大進行之非同步線上課程(二年級優先選課) 限管理學院研究所學生修習。 CM507與CM511為同系列課程，學生只能夠就此課程當中選擇一門課進行修習，已經修習過上述任何一個課程者均不得選課。",[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=CM511&Crsname=國際商管倫理觀,,,False,管理學院(碩),CM511,0,,"國際商管倫理觀
 ETHICS IN INTERNATIONAL BUSINESS MANAGEMENT",1,期,False,60,2,16,44,"王致遠,王豫萱,鄭安授",二A(網路大學),"['', 'A', '', '', '', '', '']","《講授類》
-企業管理組;
 『本課程之限修，於加退選2階段開放選修』。網大進行之非同步線上課程(二年級優先選課) 限管理學院研究所學生修習。 CM507與CM511為同系列課程，學生只能夠就此課程當中選擇一門課進行修習，已經修習過上述任何一個課程者均不得選課。",[],True
 https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=1&CrsDat=CM511&Crsname=國際商管倫理觀,,,False,管理學院(碩),CM511,0,,"國際商管倫理觀
 ETHICS IN INTERNATIONAL BUSINESS MANAGEMENT",1,期,False,60,2,16,44,"王致遠,王豫萱,鄭安授",二A(網路大學),"['', 'A', '', '', '', '', '']","《講授類》
