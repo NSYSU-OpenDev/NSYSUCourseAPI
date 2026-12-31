@@ -1,0 +1,53 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO331&Crsname=古海洋學概論,,,False,海科系,DO331,4,不分班,"古海洋學概論
+INTRODUCTION TO PALEOCEANOGRAPHY",3,期,False,50,0,0,50,王興麟,"三2,3,4(海MA 3040)","['', '', '234', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO334&Crsname=海岸地質學,,,False,海科系,DO334,3,不分班,"海岸地質學
+COASTAL GEOLOGY",3,期,False,50,0,0,50,張瑜峻,"四2,3,4(海MA 3040)","['', '', '', '234', '', '', '']","《講授類》
+1. 與DO602併班上課。 2. 限三年級以上學生選修，一、二年級欲修課者建議先修畢沉積學。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO337&Crsname=地層學,,,False,海科系,DO337,3,不分班,"地層學
+STRATIGRAPHY",2,期,False,50,0,0,50,徐澔德,"四6,7(海MA 3040)","['', '', '', '67', '', '', '']","《講授類》
+與DO5101併班上課。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO338&Crsname=海岸地質作用野外調查,,,False,海科系,DO338,3,不分班,"海岸地質作用野外調查
+COASTAL GEOLOGICAL PROCESSES FIELD EXCURSION",2,期,False,20,0,0,20,徐澔德,"四8,9(海MA 3040)","['', '', '', '89', '', '', '']","《講授類》
+1.限本系大學部學生及研究生選修。2.與DO5102併班上課。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO342&Crsname=流體力學（二）,,,False,海科系,DO342,3,不分班,"流體力學（二）
+FLUID MECHANICS (II)",2,期,False,50,0,0,50,曾若玄,"五3,4(海MA 2042)","['', '', '', '', '34', '', '']","《講授類》
+與DO552併班上課。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO346&Crsname=波浪與潮汐,,,False,海科系,DO346,3,不分班,"波浪與潮汐
+WAVE AND TIDE",3,期,False,50,0,0,50,陳冠宇,"二3,4(海MA 2042) 四3(海MA 2042)","['', '34', '', '3', '', '', '']","《講授類》
+1. 與DO665併班上課。 2. 本課程星期四採隔周上課方式進行。星期四實際上課時間為10:10~12:00，請選修的同學注意衝堂問題。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO405&Crsname=進階科學英文,,,False,海科系,DO405,4,不分班,"進階科學英文
+ADVANCED SCIENTIFIC ENGLISH",3,期,False,50,0,0,50,王敬湧,"四2,3,4(海MA 2009)","['', '', '', '234', '', '', '']","《講授類》
+與DO701併班上課。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO406&Crsname=專題討論,,,False,海科系,DO406,4,不分班,"專題討論
+SEMINAR",2,期,True,50,0,0,50,簡國童,"一6,7(海MA 3040)","['67', '', '', '', '', '', '']",《研討類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO408&Crsname=海洋GIS資料實作,,,False,海科系,DO408,4,不分班,"海洋GIS資料實作
+PRACTICE OF MARINE GIS DATA",2,期,False,50,0,0,50,林玉詩,"一1,2(海MA 3040)","['12', '', '', '', '', '', '']","《講授類》
+與DO723併班上課。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO409&Crsname=科學倫理導論,,,False,海科系,DO409,4,不分班,"科學倫理導論
+INTRODUCTION TO SCIENCE ETHICS",2,期,False,50,0,0,50,熊寶兒,"五3,4(海MA 2022)","['', '', '', '', '34', '', '']","《講授類》
+與DO724併班上課。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO425&Crsname=海洋地球化學,,,False,海科系,DO425,4,不分班,"海洋地球化學
+MARINE GEOCHEMISTRY",3,期,False,50,0,0,50,簡國童,"二8,6,7(海MA 2042)","['', '678', '', '', '', '', '']","《講授類》
+與DO666併班上課。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO434&Crsname=海洋地質論文研究（二）,,,False,海科系,DO434,4,不分班,"海洋地質論文研究（二）
+INDEPENDENT STUDIES IN MARINE GEOLOGY (Ⅱ)",2,期,False,50,0,0,50,"張詠斌,林玉詩",二1() 三1(),"['', '1', '1', '', '', '', '']",《獨立研究》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO436&Crsname=地球科學探究與實作,,,False,海科系,DO436,4,不分班,"地球科學探究與實作
+EXPLORATION AND IMPLEMENT OF GEOSCIENCES",3,期,False,50,0,0,50,張詠斌,"一8,9,C(海MA 2009)","['89C', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO439&Crsname=放射性同位素與輻射科學,,,False,海科系,DO439,4,不分班,"放射性同位素與輻射科學
+RADIOISOTOPES AND RADIATION",3,期,False,50,0,0,50,王興麟,"四3,4,B(海MA 2022)","['', '', '', '34B', '', '', '']","《講授類》
+與DO5103併班上課。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DO447&Crsname=海洋災害,,,False,海科系,DO447,3,不分班,"海洋災害
+OCEAN HAZARDS",2,期,False,50,0,0,50,陳冠宇,"三3,4(海MA 2042)","['', '', '34', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MRSC102&Crsname=基礎海洋學,,,False,海科院（學）,MRSC102,0,不分班,"基礎海洋學
+FUNDAMENTALS OF OCEANOGRAPHY",3,期,False,10,0,0,10,"張詠斌,托星豪,李逸環","五2,3,4(海MA 3021)","['', '', '', '', '234', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MRSC110&Crsname=漁業政策概論,,,False,海科院（學）,MRSC110,0,不分班,"漁業政策概論
+INTRODUCTION TO FISHERIES POLICY",3,期,False,10,0,0,10,高世明,"三5,6,7(海MA 3021)","['', '', '567', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MRSC115&Crsname=海洋應用科學,,,False,海科院（學）,MRSC115,1,不分班,"海洋應用科學
+APPLIED MARINE SCIENCES",2,期,True,150,0,0,150,"廖志中,方力行,李世緯,林裕䕒,樊同雲,王右仁,謝孟璋,邱永盛,鄭源斌,陳信宏","一6,7(海MA 3021)","['67', '', '', '', '', '', '']","《講授類》
+海資系、海工系及海科系大一必修。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MRSC119&Crsname=國家公園概論,,,False,海科院（學）,MRSC119,0,不分班,"國家公園概論
+INTRODUCTION TO NATIONAL PARKS",2,期,False,40,0,0,40,塗子萱,"五B,5(海MA 3020)","['', '', '', '', 'B5', '', '']","《講授類》
+共同授課業界專家：海洋國家工園管理處林尚卿處長、吳岱穎科長。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MRSC121&Crsname=海洋永續發展產業概論,,,False,海科院（學）,MRSC121,0,不分班,"海洋永續發展產業概論
+INTRODUCTION TO MARINE SUSTAINABLE DEVELOPMENT INDUSTRIES",2,期,False,40,0,0,40,"張懿,葉博弘","四3,4(海MA 2016)","['', '', '', '34', '', '', '']",《講授類》,[],False

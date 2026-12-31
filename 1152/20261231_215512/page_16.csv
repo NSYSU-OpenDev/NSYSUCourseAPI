@@ -1,0 +1,61 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1432&Crsname=會計學（二）,,,False,跨院選修(管),GEAI1432,0,不分班,"會計學（二）
+ACCOUNTING (II)",3,期,True,10,0,0,10,王萬成,"四5,6,7(管CM 3015)","['', '', '', '567', '', '', '']","《講授類》
+會計學(一)不及格者不得選課。跨院通識與企管系BM102課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1432A&Crsname=會計學（二）,,,False,跨院選修(管),GEAI1432A,0,不分班,"會計學（二）
+ACCOUNTING (II)",3,期,True,10,0,0,10,羅勝議,"一2,3,4(管CM 3019)","['234', '', '', '', '', '', '']","《講授類》
+會計學(一)不及格不能選課。與企管系BM102A課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1433&Crsname=會計學實習（二）,,,False,跨院選修(管),GEAI1433,0,不分班,"會計學實習（二）
+ACCOUNTING PRACTICE (II)",1,期,False,10,0,0,10,王萬成,"四8,9(管CM 3015)(實驗)","['', '', '', '89', '', '', '']","《實習類》
+與企管系BM104課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1433A&Crsname=會計學實習（二）,,,False,跨院選修(管),GEAI1433A,0,不分班,"會計學實習（二）
+ACCOUNTING PRACTICE (II)",1,期,False,10,0,0,10,羅勝議,"一8,9(管CM 3019)(實驗)","['89', '', '', '', '', '', '']","《實習類》
+跨院通識與企管系BM104A課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1444&Crsname=國際企業實務,,,False,跨院選修(管),GEAI1444,0,不分班,"國際企業實務
+INTERNATIONAL BUSINESS PRACTICES",3,期,False,30,0,0,30,蔡宗霖,"三5,6,7(管CM 3015)","['', '', '567', '', '', '', '']","《講授類》
+跨院通識與企管系BM364課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1458&Crsname=商事法,,,False,跨院選修(管),GEAI1458,0,不分班,"商事法
+BUSINESS LAW",3,期,True,20,0,0,20,李清潭,"一5,6,7(管CM 3015)","['567', '', '', '', '', '', '']","《講授類》
+與企管系BM328課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1464&Crsname=行銷個案,,,False,跨院選修(管),GEAI1464,0,不分班,"行銷個案
+CASE STUDIES IN MARKETING",3,期,False,10,0,0,10,林政佑,"二5,6,7(管CM 3019)","['', '567', '', '', '', '', '']","《講授類》
+跨院通識與企管系BM408課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1466&Crsname=數據偵探：你看到的健康新聞是真的嗎？,,,False,跨院選修(管),GEAI1466,0,不分班,"數據偵探：你看到的健康新聞是真的嗎？
+DATA DETECTIVES: CAN YOU TRUST THE HEALTH NEWS YOU SEE?",3,期,False,20,0,0,20,林芳伃,"三5,6,7(管CM 0052)","['', '', '567', '', '', '', '']","《講授類》
+跨院通識與企管系BM430課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1518&Crsname=海洋中藥概論,,,False,跨院選修(海),GEAI1518,0,不分班,"海洋中藥概論
+INTRODUCTION TO MARINE CHINESE MEDICINE",2,期,False,20,0,0,20,廖志中,"五5,6(海MB 2016)","['', '', '', '', '56', '', '']","《講授類》
+跨院通識與海資系MBR225課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1523&Crsname=計畫學導論,,,False,跨院選修(海),GEAI1523,0,不分班,"計畫學導論
+INTRODUCTION TO PLANNING THEORY",3,期,True,7,0,0,7,王右仁,"四8,6,7(海ME 3006)","['', '', '', '678', '', '', '']","《講授類》
+跨院通識與海工系MAEV260課程併班上課",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1529&Crsname=流體力學,,,False,跨院選修(海),GEAI1529,0,不分班,"流體力學
+FLUID MECHANICS",3,期,True,7,0,0,7,葉博弘,"一2,3,4(海ME 3006)","['234', '', '', '', '', '', '']","《講授類》
+跨院通識與海工系MAEV220課程併班上課",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1532&Crsname=應用測量學,,,False,跨院選修(海),GEAI1532,0,不分班,"應用測量學
+APPLIED SURVEYING TECHNOLOGY",3,期,False,7,0,0,7,鍾秉宸,"五5,6,7(海ME 2005)","['', '', '', '', '567', '', '']","《講授類》
+跨院通識與海工系MAEV263課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1544&Crsname=漁業政策概論,,,False,跨院選修(海),GEAI1544,0,不分班,"漁業政策概論
+INTRODUCTION TO FISHERIES POLICY",3,期,False,40,0,0,40,高世明,"三5,6,7(海MA 3021)","['', '', '567', '', '', '', '']","《講授類》
+跨院通識與海科院（學）MRSC110課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1559&Crsname=基礎海洋學,,,False,跨院選修(海),GEAI1559,0,不分班,"基礎海洋學
+FUNDAMENTALS OF OCEANOGRAPHY",3,期,False,95,0,0,95,"張詠斌,托星豪,李逸環","五2,3,4(海MA 3021)","['', '', '', '', '234', '', '']","《講授類》
+跨院通識與海科院（學）MRSC102課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1576&Crsname=生物製藥,,,False,跨院選修(海),GEAI1576,0,不分班,"生物製藥
+BIOPHARMACEUTICALS",3,期,False,20,0,0,20,翁靖如,"二5,6,7(海MB 2016)","['', '567', '', '', '', '', '']","《講授類》
+跨院通識與海資系MBR363課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1581&Crsname=疾病與海洋藥物,,,False,跨院選修(海),GEAI1581,0,不分班,"疾病與海洋藥物
+DISEASES AND MARINE DRUGS",2,期,False,20,0,0,20,"溫志宏,翁靖如","五3,4(海MB 1009)","['', '', '', '', '34', '', '']","《講授類》
+跨院通識與海資系MBR231課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1584&Crsname=海洋生態學概論,,,False,跨院選修(海),GEAI1584,0,不分班,"海洋生態學概論
+PRINCIPLES OF MARINE ECOLOGY",3,期,False,25,0,0,25,熊寶兒,"二5,6,7(海MA 2022)","['', '567', '', '', '', '', '']","《講授類》
+跨院通識與海科系DO220課程併班上課",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1585&Crsname=海洋與大氣環流,,,False,跨院選修(海),GEAI1585,0,不分班,"海洋與大氣環流
+OCEAN AND ATMOSPHERE CIRCULATIONS",2,期,False,20,0,0,20,李逸環,"四6,7(海MA 3020)","['', '', '', '67', '', '', '']","《講授類》
+跨院通識與海科系DO249課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1587&Crsname=海洋政策概論,,,False,跨院選修(海),GEAI1587,0,不分班,"海洋政策概論
+INTRODUCTION TO MARINE POLICY",3,期,False,20,0,0,20,高世明,"一5,6,7(海MB 2016)","['567', '', '', '', '', '', '']","《講授類》
+跨院通識與海資系MBR423課程併班上課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAI1589&Crsname=工程力學,,,False,跨院選修(海),GEAI1589,0,不分班,"工程力學
+ENGINEERING MECHANICS",3,期,True,7,0,0,7,李政賢,"一2,3,4(海ME 2005)","['234', '', '', '', '', '', '']","《講授類》
+跨院通識與海工系MAEV240課程併班上課",[],True

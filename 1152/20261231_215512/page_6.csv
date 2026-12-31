@@ -1,0 +1,56 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE223&Crsname=運動與健康：初級競技桌球,,,False,運動健康(必),GEPE223,2,不分班,"運動與健康：初級競技桌球
+SPORT & HEALTH: BASIC SPORT TABLE TENNIS",1,期,True,50,0,0,50,莊智淵,"三1,2(桌球室/Table tennis room)","['', '', '12', '', '', '', '']","《體育類》
+限大二以上選修。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE227&Crsname=運動與健康：初級複合弓,,,False,運動健康(必),GEPE227,2,不分班,"運動與健康：初級複合弓
+SPORT & HEALTH: BASIC COMPOUND BOW",1,期,True,20,0,0,20,黃義博,"五6,7(射箭場/Archery field)","['', '', '', '', '67', '', '']","《體育類》
+限大二以上選修。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE228&Crsname=運動與健康：初級競技羽球,,,False,運動健康(必),GEPE228,2,不分班,"運動與健康：初級競技羽球
+SPORT & HEALTH：BASIC ATHLETIC BADMINTON",1,期,True,50,0,0,50,林國欽,"二8,9(體育館3樓/3rd floors of Gym)","['', '89', '', '', '', '', '']","《體育類》
+限大二以上選修。請有修習過初級羽球或具基本能力者再進行選修，授課教師於第一堂課測試基本能力後始得修習。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE229&Crsname=運動與健康：初級水中救生,,,False,運動健康(必),GEPE229,2,不分班,"運動與健康：初級水中救生
+SPORT & HEALTH: BASIC LIFE SAVING",2,期,True,20,0,0,20,羅凱暘,,"['CD', 'CD', 'DE', 'CD', 'CD', '1234B5678', '']","《體育類》
+限大二以上選修。200公尺(自由式、蛙式各100公尺)游泳6分鐘完成，方得修習本課程。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE230&Crsname=運動與健康：初級衝浪,,,False,運動健康(必),GEPE230,2,不分班,"運動與健康：初級衝浪
+SPORT & HEALTH：BASIC SURF",1,期,True,25,0,0,25,蔡睿洋,"三1,2(海域中心/Marine sports center)","['', '', '12', '', '', '', '']","《體育類》
+限大二以上選修，且海泳200公尺不落地完成(不限泳姿不限時)，方得修習本課程",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE231&Crsname=運動與健康：初級動作教育,,,False,運動健康(必),GEPE231,2,不分班,"運動與健康：初級動作教育
+SPORT & HEALTH BASIC MOVEMENT EDUCATION",1,期,True,40,0,0,40,羅凱暘,"二3,4(韻律教室/Aerobics classroom)","['', '34', '', '', '', '', '']","《體育類》
+限大二以上選修。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE232&Crsname=運動與健康：初級桌球集訓班,,,False,運動健康(必),GEPE232,2,不分班,"運動與健康：初級桌球集訓班
+SPORT & HEALTH: BASIC TABLE TENNIS ASSEMBLED TRAINING CLASS",1,期,True,100,0,0,100,莊智淵,一A() 三A(),"['A', '', 'A', '', '', '', '']","《體育類》
+限大二以上選修且本校校隊學生需自行加選；非校隊加選以零分計。以運動績優管道入學之學生必修此課程二個學期。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE233&Crsname=運動與健康：初級正念瑜伽,,,False,運動健康(必),GEPE233,2,不分班,"運動與健康：初級正念瑜伽
+SPORT & HEALTH: BASIC MINDFULNESS-BASED YOGA",1,期,True,30,0,0,30,李佳倫,"一3,4(韻律教室/Aerobics classroom)","['34', '', '', '', '', '', '']","《體育類》
+限大二以上選修。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE234&Crsname=運動與健康：初級匹克球,,,False,運動健康(必),GEPE234,2,不分班,"運動與健康：初級匹克球
+SPORT & HEALTH: BASIC PICKLEBALL",1,期,True,50,0,0,50,洪維辰,"二1,2(體育館3樓/3rd floors of Gym)","['', '12', '', '', '', '', '']","《體育類》
+限大二以上選修。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE234A&Crsname=運動與健康：初級匹克球,,,False,運動健康(必),GEPE234A,2,不分班,"運動與健康：初級匹克球
+SPORT & HEALTH: BASIC PICKLEBALL",1,期,True,50,0,0,50,洪維辰,"二3,4(體育館3樓/3rd floors of Gym)","['', '34', '', '', '', '', '']","《體育類》
+限大二以上選修。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE303&Crsname=運動與健康：進階集訓班,,,False,運動進階(選),GEPE303,3,不分班,"運動與健康：進階集訓班
+SPORT & HEALTH:  ADVANCED ASSEMBLED TRAINING CLASS",2,期,False,100,0,0,100,"林國欽,羅凱暘,蔡鋒樺,黃義博",二A() 四A(),"['', 'A', '', 'A', '', '', '']","《體育類》
+限大三以上選修且本校校隊學生需自行加選；非校隊加選以零分計。以運動績優管道入學之學生必修此課程二學期。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE306&Crsname=運動與健康：進階競技桌球,,,False,運動進階(選),GEPE306,3,不分班,"運動與健康：進階競技桌球
+SPORT & HEALTH ADVANCED ATHLETIC TABLE TENNIS TRAINING",2,期,False,24,0,0,24,莊智淵,"三3,4(桌球室/Table tennis room)","['', '', '34', '', '', '', '']","《體育類》
+限大三以上選修。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEPE307&Crsname=運動與健康：進階桌球集訓班,,,False,運動進階(選),GEPE307,3,不分班,"運動與健康：進階桌球集訓班
+SPORT & HEALTH:ADVANCED TABLE TENNIS ASSEMBLED TRAINING CLASS",2,期,False,100,0,0,100,莊智淵,二A() 四A() 五A(),"['', 'A', '', 'A', 'A', '', '']","《體育類》
+限大三以上選修。本校校隊學生需自行加選，非校隊加選以零分計算。以運動績優管道入學之學生必修此課程二學期。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAE2105&Crsname=莎劇與文化詮釋,,,False,博雅向度一,GEAE2105,0,不分班,"莎劇與文化詮釋
+APPROACHING SHAKESPEARE：FROM PAGE TO PERFORMANCE",3,期,True,50,0,0,50,林季怡,"四8,6,7(通GE 2006)","['', '', '', '678', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAE2108&Crsname=台灣社會與文化,,,False,博雅向度一,GEAE2108,0,不分班,"台灣社會與文化
+SOCIETY AND CULTURE IN TAIWAN",3,期,True,70,0,0,70,江政寬,"一5,6,7(通GE 1008)","['567', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAE2109&Crsname=生命禮儀與文化詮釋,,,False,博雅向度一,GEAE2109,0,不分班,"生命禮儀與文化詮釋
+ANALYSIS OF CULTURE PERSPECTIVE ABOUT LIFE CEREMONY",3,期,True,80,0,0,80,楊濟襄,"一2,3,4(文LA 0002)","['234', '', '', '', '', '', '']","《講授類》
+限非中文系學生修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAE2117&Crsname=當代劇場藝術的價值與思維,,,False,博雅向度一,GEAE2117,0,不分班,"當代劇場藝術的價值與思維
+MODERNISM IN THEATRE",2,期,True,50,0,0,50,林宜誠,"二8,9(文FA 3007)","['', '89', '', '', '', '', '']","《講授類》
+限非劇藝系學生修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAE2127&Crsname=台灣的族群文化與文學,,,False,博雅向度一,GEAE2127,0,不分班,"台灣的族群文化與文學
+TAIWAN ETHNIC CULTURE AND LITERATURE",2,期,True,50,0,0,50,劉庭彰,"二3,4(通GE 3011)","['', '34', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAE2130&Crsname=紀錄片與台灣社會,,,False,博雅向度一,GEAE2130,0,不分班,"紀錄片與台灣社會
+DOCUMENTARIES AND TAIWAN SOCIETY",3,期,True,50,0,0,50,顏蘭權,"二5,6,7(通GE 2006)","['', '567', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=GEAE2136&Crsname=飲食與文學,,,False,博雅向度一,GEAE2136,0,不分班,"飲食與文學
+PLEASURE OF THE LITERARY MEAL",3,期,True,60,0,0,60,吳亦昕,"三2,3,4(通GE 1008)","['', '', '234', '', '', '', '']",《講授類》,[],False

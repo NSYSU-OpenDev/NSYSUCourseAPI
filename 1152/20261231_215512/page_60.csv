@@ -1,0 +1,61 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM225&Crsname=生殖與遺傳基礎醫學,,,False,後醫學系,DPBM225,2,不分班,"生殖與遺傳基礎醫學
+THE BASIC MEDICAL SCIENCE OF REPRODICTIVE BIOLOGY AND GENETICS",2,期,True,50,0,0,50,"待聘,李昇翰,柯瓊媛,甘祐瑜,陳亮傑,陳彥樺",,"['3456', '23456789', '256', '23456', '23456', '', '']","《醫學類》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM226&Crsname=生殖與遺傳臨床醫學,,,False,後醫學系,DPBM226,2,不分班,"生殖與遺傳臨床醫學
+CLINICAL MEDICINE OF REPRODICTIVE BIOLOGY AND GENETICS",2,期,True,50,0,0,50,"何淳寧,劉文雄,唐逸文,待聘,李如悅,林立德,陳三農,陳建良",,"['34567', '12345', '234', '3456789', '1234567', '', '']","《講授類》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM227&Crsname=成長與兒童醫學基礎醫學,,,False,後醫學系,DPBM227,2,不分班,"成長與兒童醫學基礎醫學
+THE BASIC MEDICAL SCIENCE OF DEVELOPMENT AND PEDIATRICS",1,期,True,50,0,0,50,"待聘,鄭雅勻,陳亮傑,陳彥樺",,"['34', '2345678', '23', '2345', '1', '', '']","《醫學類》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM228&Crsname=成長與兒童醫學臨床醫學,,,False,後醫學系,DPBM228,2,不分班,"成長與兒童醫學臨床醫學
+CLINICAL MEDICINE OF DEVELOPMENT AND PEDIATRICS",3,期,True,50,0,0,50,"刁茂盟,劉亦修,呂穎怡,待聘,洪碧蓮,王慧婷,郭光哲,陳志誠,黃新純",,"['235678', '1234', '1234', '234567', '12345678', '', '']","《醫學類》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM229&Crsname=老化與高齡醫學基礎醫學,,,False,後醫學系,DPBM229,2,不分班,"老化與高齡醫學基礎醫學
+THE BASIC MEDICAL SCIENCE OF GERIATRICS AND GERONTOLOGY",0.5,期,True,50,0,0,50,"柯瓊媛,甘祐瑜,鄭雅勻,陳亮傑,陳建良",,"['234', '234', '34', '', '', '', '']","《醫學類》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM230&Crsname=老化與高齡醫學臨床醫學,,,False,後醫學系,DPBM230,2,不分班,"老化與高齡醫學臨床醫學
+CLINICAL MEDICINE OF GERIATRICS AND GERONTOLOGY",3.5,期,True,50,0,0,50,"何淳寧,劉亦修,周明岳,待聘,徐盈欣,柯瓊媛,王慧婷,王郁鈞,陳俊嘉,陳建良",,"['123456789', '5678', '34', '123456789', '123456789', '', '']","《醫學類》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM231&Crsname=家庭、社區、預防與偏鄉醫療實務,,,False,後醫學系,DPBM231,2,不分班,"家庭、社區、預防與偏鄉醫療實務
+FAMILY MEDICINE, COMMUNITY MEDICINE, PREVENTIVE MEDICINE AND  MEDICAL CARE IN THE REMOTE AREAS",2,期,True,50,0,0,50,"待聘,郭婉吟,鄭雅勻,陳如意",,"['48', '123456789', '5', '45678', '2345678', '', '']","《醫學類》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM232&Crsname=醫學與分子病毒學特論,,,False,後醫學系,DPBM232,2,不分班,"醫學與分子病毒學特論
+ADVANCED TOPICS IN MEDICAL AND MOLECULAR VIROLOGY",2,期,False,50,0,0,50,王文宏,"三5,6(醫IL 9017)","['', '', '56', '', '', '', '']","《講授類》
+限後醫系修習",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM233&Crsname=藥物研發與開發,,,False,後醫學系,DPBM233,2,不分班,"藥物研發與開發
+DRUG DISCOVERY AND DEVELOPMENT",2,期,False,50,0,0,50,趙敏吾,"三5,6(醫IL 9024)","['', '', '56', '', '', '', '']","《講授類》
+限後醫系修習",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM234&Crsname=實用流行病學與研究設計方法論,,,False,後醫學系,DPBM234,2,不分班,"實用流行病學與研究設計方法論
+APPLIED EPIDEMIOLOGY AND RESEARCH DESIGN METHODOLOGY",2,期,False,50,0,0,50,鄭雅勻,"三5,6(醫IL 9023)","['', '', '56', '', '', '', '']","《講授類》
+限後醫系修習",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM308&Crsname=復健科學實習,,,False,後醫學系,DPBM308,3,不分班,"復健科學實習
+CLERKSHIP IN REHABILITATION MEDICINE",2,年,True,50,0,0,50,陳俊嘉,,"['12345678', '12345678', '1234567', '12345678', '12345678', '', '']","《臨床實習》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM309&Crsname=家庭醫學實習,,,False,後醫學系,DPBM309,3,不分班,"家庭醫學實習
+CLERKSHIP IN FAMILY MEDICINE",2,年,True,50,0,0,50,待聘,,"['12345678', '12345678', '1234567', '12345678', '12345678', '', '']","《臨床實習》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM313&Crsname=溝通與專業素養（五）,,,False,後醫學系,DPBM313,3,不分班,"溝通與專業素養（五）
+COMMUNICATION AND PROFESSIONALISM(V)",1,期,True,50,0,0,50,陳德全,,"['678', '678', '', '', '678', '', '']","《醫學類》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM323&Crsname=神經科學實習,,,False,後醫學系,DPBM323,3,不分班,"神經科學實習
+CLERKSHIP IN NEUROLOGY",2,年,True,50,0,0,50,謝孟倉,,"['12345678', '12345678', '1234567', '1234B56789', '12345678', '', '']","《臨床實習》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM324&Crsname=精神科學實習,,,False,後醫學系,DPBM324,3,不分班,"精神科學實習
+CLERKSHIP IN PSYCHIATRY",2,年,True,50,0,0,50,洪琪發,,"['12345678', '12345678', '1234567', '12345678', '12345678', '', '']","《臨床實習》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM325&Crsname=臨床技能測驗（一）,,,False,後醫學系,DPBM325,3,不分班,"臨床技能測驗（一）
+CLINICAL TECHNIQUES (I)",0,期,True,50,0,0,50,"待聘,王慧婷",,"['', '', '', '1234', '12345', '123456789', '']","《臨床實習》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM326&Crsname=法醫學,,,False,後醫學系,DPBM326,3,不分班,"法醫學
+FORENSIC MEDICINE",0.5,期,True,50,0,0,50,許博欽,,"['', '1234', '3456', '', '', '', '']","《醫學類》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM327&Crsname=口腔醫學概論,,,False,後醫學系,DPBM327,3,不分班,"口腔醫學概論
+DENTAL MEDICINE INTRODUCTION",0.5,期,True,50,0,0,50,許博欽,,"['4', '12345678', '', '', '', '', '']","《醫學類》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM329&Crsname=臨床實習選修（一）,,,False,後醫學系,DPBM329,3,不分班,"臨床實習選修（一）
+CLERKSHIP IN ELECTIVE COURSE (I)",6,年,True,50,0,0,50,待聘,,"['12345678', '12345678', '1234567', '12345678', '12345678', '', '']","《臨床實習》
+限後醫系修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DPBM414&Crsname=社區與偏鄉實習（二）,,,False,後醫學系,DPBM414,4,不分班,"社區與偏鄉實習（二）
+CLERKSHIP IN COMMUNITY MEDICINE, AND MEDICAL CARE IN THE REMOTE AREAS (II)",4,年,True,50,0,0,50,徐盈欣,,"['12345678', '12345678', '1234567', '12345678', '12345678', '', '']","《臨床實習》
+限後醫系修習",[],False

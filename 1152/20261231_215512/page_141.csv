@@ -1,0 +1,15 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRMA963&Crsname=績效管理與人才發展,,,False,策略人才碩專,HRMA963,0,,"績效管理與人才發展
+PERFORMANCE MANAGEMENT AND TALENT DEVELOPMENT",3,期,False,50,0,0,50,王豫萱,"五C,D,E(管CM 4112)","['', '', '', '', 'CDE', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRMA971&Crsname=策略性人力資源管理,,,False,策略人才碩專,HRMA971,0,,"策略性人力資源管理
+STRATEGIC HUMAN RESOURCE MANAGEMENT",3,期,False,50,0,0,50,陳寶蓮,"日2,3,4(管CM 1032)","['', '', '', '', '', '', '234']","《講授類》
+限修過策略管理選修",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MIS703&Crsname=研究方法（二）,,,False,資管博,MIS703,1,,"研究方法（二）
+RESEARCH METHODOLOGY(II)",3,期,True,50,0,0,50,待聘,"一8,6,7(管CM 2016)","['678', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MBR725&Crsname=高等海洋微生物學,,,False,海資博,MBR725,1,,"高等海洋微生物學
+ADVANCED MARINE MICROBIOLOGY",2,期,False,50,0,0,50,王亮鈞,"二6,7(海MB 2009)","['', '67', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MBR739&Crsname=海洋活性成分於線蟲平台：實驗設計與分析,,,False,海資博,MBR739,1,,"海洋活性成分於線蟲平台：實驗設計與分析
+MARINE BIOACTIVE COMPOUNDS IN NEMATODE PLATFORM: EXPERIMENTAL DESIGN AND ANALYSIS",3,期,False,50,0,0,50,張鈞涵,"二2,3,4(海MB 3013)","['', '234', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=IPS753&Crsname=比較政治研究,,,False,政治博,IPS753,0,,"比較政治研究
+STUDIES IN COMPARATIVE POLITICS",3,期,False,50,0,0,50,張晉赫,"三2,3,4(社SS 3008)","['', '', '234', '', '', '', '']","《講授類》
+限政治所博士生選修",[],True

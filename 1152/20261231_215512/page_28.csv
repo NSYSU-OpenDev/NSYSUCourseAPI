@@ -1,0 +1,53 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA277&Crsname=舞臺設計（二）,,,False,劇藝系,TA277,2,不分班,"舞臺設計（二）
+STAGE DESIGN (II)",3,期,False,50,0,0,50,李怡賡,"五2,3,4(文FA 1014)","['', '', '', '', '234', '', '']","《展演》
+限修畢舞臺設計一",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA278&Crsname=電腦輔助繪圖,,,False,劇藝系,TA278,2,不分班,"電腦輔助繪圖
+COMPUTER-AIDED DRAFTING",2,期,False,50,0,0,50,李怡賡,"一3,4(文LA 1012)","['34', '', '', '', '', '', '']","《講授類》
+限修畢技術繪圖",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA280&Crsname=劇場服裝設計,,,False,劇藝系,TA280,2,不分班,"劇場服裝設計
+COSTUME DESIGN FOR THEATRE",3,期,False,50,0,0,50,吳怡瑱,"三5,6,7(文FA 2016)","['', '', '567', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA281&Crsname=佈景、道具製作技術,,,False,劇藝系,TA281,1,不分班,"佈景、道具製作技術
+TECHNIQUES OF SETS AND PROPS PRODUCTION",3,期,False,50,0,0,50,李怡賡,,"['12345678', '12345678', 'A1234567', '12345678', '12345678', '12345678', '']","《展演》
+限本系，寒假集中先修",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA283&Crsname=舞臺化妝與造型,,,False,劇藝系,TA283,2,不分班,"舞臺化妝與造型
+MAKEUP & STYLING FOR PERFORMING ARTS",2,期,False,50,0,0,50,陳盈汝,"二6,7(文FA 2016)","['', '67', '', '', '', '', '']","《展演》
+限修畢劇場技術基礎",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA332&Crsname=基礎研究方法,,,False,劇藝系,TA332,3,不分班,"基礎研究方法
+INTRODUCTION TO RESEARCH METHODS",2,期,True,50,0,0,50,黃資絜,"四3,4(文FA 3012)","['', '', '', '34', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA339&Crsname=戲劇與電影專題討論,,,False,劇藝系,TA339,3,不分班,"戲劇與電影專題討論
+SEMINAR IN DRAMA AND FILM",3,期,False,50,0,0,50,約書亞沙發兒,"二8,6,7(文FA 3009)","['', '678', '', '', '', '', '']",《研討類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA353&Crsname=創意導演（一）,,,False,劇藝系,TA353,4,不分班,"創意導演（一）
+CREATIVE DIRECTING(Ⅰ)",2,期,False,50,0,0,50,杜思慧,"一8,9(文FA 2017)","['89', '', '', '', '', '', '']","《展演》
+限修畢導演（一）",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA360&Crsname=進階表演（四）,,,False,劇藝系,TA360,3,不分班,"進階表演（四）
+ADVANCED ACTING（Ⅳ）",3,期,False,50,0,0,50,何怡璉,"四5,6,7(文FA 2017)","['', '', '', '567', '', '', '']","《展演》
+限修畢進階表演三",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA365&Crsname=歌唱技巧（一）,,,False,劇藝系,TA365,2,不分班,"歌唱技巧（一）
+SINGING TECHNIQUE AND STYLE (I)",2,期,False,50,0,0,50,林宜誠,"一3,4(文FA 2017)","['34', '', '', '', '', '', '']",《展演》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA375&Crsname=舞臺設計（四）,,,False,劇藝系,TA375,3,不分班,"舞臺設計（四）
+STAGE DESIGN (IV)",3,期,False,50,0,0,50,蔡詔羽,"三2,3,4(文FA 3012, 2019)","['', '', '234', '', '', '', '']","《展演》
+限修畢舞臺設計三",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA376&Crsname=服裝造型與構成（二）,,,False,劇藝系,TA376,2,不分班,"服裝造型與構成（二）
+CLOTHES PATTERN DESIGN AND PRACTICE(Ⅱ)",3,期,False,20,0,0,20,劉美蓮,"一5,6,7(文FA 2016)","['567', '', '', '', '', '', '']","《展演》
+限修畢服裝造型與構成一或劇場技術基礎",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA377&Crsname=燈光設計（二）,,,False,劇藝系,TA377,2,不分班,"燈光設計（二）
+LIGHTING DESIGN (II)",3,期,False,50,0,0,50,蔡詔羽,"二5,6,7(文FA 1014)","['', '567', '', '', '', '', '']","《展演》
+限修畢燈光設計一",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA378&Crsname=劇場服裝設計專題研討,,,False,劇藝系,TA378,4,不分班,"劇場服裝設計專題研討
+SEMINAR IN THEATRE COSTUME DESIGN",3,期,False,50,0,0,50,吳怡瑱,"二2,3,4(文FA 2016)","['', '234', '', '', '', '', '']","《研討類》
+限修畢劇場服裝設計",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA392&Crsname=舞蹈創作,,,False,劇藝系,TA392,4,不分班,"舞蹈創作
+CHOREOGRAPHY",2,期,False,50,0,0,50,左涵潔,"一3,4(文FA 2019)","['34', '', '', '', '', '', '']","《展演》
+限修畢基礎表演（二）",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=TA404&Crsname=畢業製作（二）,,,True,劇藝系,TA404,4,不分班,"畢業製作（二）
+GRADUATION PRODUCTION (Ⅱ)",3,期,True,50,0,0,50,"何怡璉,康尹貞,李怡賡","四8,9,C(文FA 3009, 2016, 2019)","['', '', '', '89C', '', '', '']","《展演》
+限修畢畢業製作（一）",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=LIBA122&Crsname=跨文化人文思潮與美學導論,,,False,文學院,LIBA122,0,不分班,"跨文化人文思潮與美學導論
+INTRODUCTION TO CROSS-CULTURAL STUDIES AND AESTHETICS",3,期,False,20,0,0,20,何重誼,"四2,3,4(文LA 1001)","['', '', '', '234', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=LIBA143&Crsname=基礎程式設計應用,,,False,文學院,LIBA143,0,不分班,"基礎程式設計應用
+APPLICATION OF BASIC PROGRAMMING",3,期,False,20,0,0,20,溫嘉榮,"五2,3,4(圖IL PC03)","['', '', '', '', '234', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=LIBA147&Crsname=數位人文與 AI 藝術導論,,,False,文學院,LIBA147,0,不分班,"數位人文與 AI 藝術導論
+INTRODUCTION TO DIGITAL HUMANITIES AND AI ART",3,期,False,30,0,0,30,"吳怡瑱,羅景文,陳以軒","三2,3,4(文LA 1003)","['', '', '234', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=LIBA251&Crsname=哲學問題導論,,,False,文學院,LIBA251,0,不分班,"哲學問題導論
+INTRODUCTION TO PHILOSOPHICAL PROBLEMS",3,期,False,30,0,0,30,許家裕,"二8,6,7(LA 1001)","['', '678', '', '', '', '', '']",《講授類》,[],False

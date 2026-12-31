@@ -1,0 +1,51 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS321&Crsname=基礎組織學實驗,,,False,生科系,BIOS321,3,不分班,"基礎組織學實驗
+BASIC HISTOLOGY LABORATORY",1,期,False,50,0,0,50,汪海晏,"三5,6,7(理SC 3008)(實驗)","['', '', '567', '', '', '', '']",《實驗類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS330&Crsname=免疫學,,,False,生科系,BIOS330,2,不分班,"免疫學
+IMMUNOLOGY",3,期,False,50,0,0,50,李哲欣,"一2,3,4(理SC 3005)","['234', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS339&Crsname=生物化學分析方法,,,False,生科系,BIOS339,3,不分班,"生物化學分析方法
+ANALYTICAL TECHNIQUES IN BIOCHEMISTRY",3,期,False,50,0,0,50,傅瀚儀,"一5,6,7(理BI 3001)","['567', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS364&Crsname=植物形態學,,,False,生科系,BIOS364,3,不分班,"植物形態學
+PLANT MORPHOLOGY",3,期,False,50,0,0,50,高資棟,"三5,6,7(理SC 3010)","['', '', '567', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS370&Crsname=古生物學和古生態學概論,,,False,生科系,BIOS370,3,不分班,"古生物學和古生態學概論
+INTRODUCTION TO PALEOBIOLOGY AND PALEOECOLOGY",3,期,False,50,0,0,50,邊安台,"一5,6,7(理SC 3005)","['567', '', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS397&Crsname=生物科學專題（二）,,,False,生科系,BIOS397,3,不分班,"生物科學專題（二）
+INDEPENDENT STUDIES IN BIOLOGICAL SCIENCES (II)",3,期,False,50,0,0,50,"吳長益,張楊家豪,陳俊霖",三A() 四A() 五A(),"['', '', 'A', 'A', 'A', '', '']",《獨立研究》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS411&Crsname=書報討論（二）,,,False,生科系,BIOS411,4,不分班,"書報討論（二）
+SEMINAR(II)",1,期,True,50,0,0,50,江友中,"四B,5(理SC 3005)","['', '', '', 'B5', '', '', '']","《演講/參訪》
+限本系大四生修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS411A&Crsname=書報討論（二）,,,False,生科系,BIOS411A,4,全英班,"書報討論（二）
+SEMINAR(II)",1,期,True,50,0,0,50,張楊家豪,"四B,5(理SC 2001)","['', '', '', 'B5', '', '', '']","《演講/參訪》
+限本系大四生修習",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS442&Crsname=基因組學,,,False,生科系,BIOS442,3,不分班,"基因組學
+GENOMICS",3,期,False,50,0,0,50,"傅瀚儀,劉世慧,黃明德","四5,6,7(理 BI 3001)","['', '', '', '567', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS461&Crsname=生物多樣性與保育,,,False,生科系,BIOS461,4,不分班,"生物多樣性與保育
+BIODIVERSITY AND CONSERVATION",2,期,False,50,0,0,50,江友中,"二8,7(理BI 6005)","['', '78', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS496&Crsname=生物科學學士論文專題（二）,,,False,生科系,BIOS496,4,不分班,"生物科學學士論文專題（二）
+INDEPENDENT STUDIES IN BACHELOR'S THESIS OF BIOLOGICAL SCIENCES (II)",3,期,False,50,0,0,50,"張楊家豪,李昆澤,汪海晏",二1() 四1() 五1(),"['', '1', '', '1', '1', '', '']","《獨立研究》
+限修過生物科學學士論文專題（一）同學選修",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CHEM103&Crsname=化學實驗（一）,,,False,化學系,CHEM103,1,不分班,"化學實驗（一）
+CHEMISTRY LABORATORY(I)",2,期,False,50,0,0,50,梁子輝,"一2(理SC 4019) 一3,4(理SC 4019)(實驗)","['234', '', '', '', '', '', '']","《實驗類》
+台積電計畫課程。可抵免物理系、材光系、生科系普通化學實驗或普通化學實驗(一), 輔系、雙主修本系，以及轉學、轉系生可選修，但不適用上述所有科系之英語專班課程。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CHEM106&Crsname=微積分（二）,,,False,化學系,CHEM106,1,不分班,"微積分（二）
+CALCULUS(II)",3,期,True,50,0,0,50,莊秉樺,"一2,3,4(理SC 1005)","['234', '', '', '', '', '', '']","《講授類》
+限化學系同學選修。與光電系及材光系併班。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CHEM106A&Crsname=微積分（二）,,,True,化學系,CHEM106A,1,全英班,"微積分（二）
+CALCULUS(II)",3,期,True,50,0,0,50,翁鵬絜,"一2,3,4(工EC 1009)","['234', '', '', '', '', '', '']","《講授類》
+限化學系同學選修。與光電系及材光系併班。擋修條件:微積分(一)學期總成績至少有D等第。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CHEM111&Crsname=普通生物學,,,False,化學系,CHEM111,1,不分班,"普通生物學
+GENERAL BIOLOGY",3,期,False,50,0,0,50,謝文發,"三5,6,7(理SC 0008)","['', '', '567', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CHEM112&Crsname=化學實驗（二）,,,True,化學系,CHEM112,1,不分班,"化學實驗（二）
+CHEMISTRY LABORATORY(II)",2,期,True,50,0,0,50,廖軒宏,"四5(理SC 4020) 四6,7(理SC 4020)(實驗)","['', '', '', '567', '', '', '']","《實驗類》
+限學號雙號選",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CHEM112A&Crsname=化學實驗（二）,,,True,化學系,CHEM112A,1,全英班,"化學實驗（二）
+CHEMISTRY LABORATORY(II)",2,期,True,50,0,0,50,張均然,"五6(理SC 4020) 五8,7(理SC 4020)(實驗)","['', '', '', '', '678', '', '']","《實驗類》
+限學號單號選",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CHEM112B&Crsname=化學實驗（二）,,,True,化學系,CHEM112B,1,不分班,"化學實驗（二）
+CHEMISTRY LABORATORY(II)",2,期,True,50,0,0,50,張柏齡,"四5(理SC 4032) 四6,7(理SC 4032)(實驗)","['', '', '', '567', '', '', '']","《實驗類》
+限學號單號選",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CHEM112C&Crsname=化學實驗（二）,,,True,化學系,CHEM112C,1,全英班,"化學實驗（二）
+CHEMISTRY LABORATORY(II)",2,期,True,50,0,0,50,吳慧芬,"五6(理SC 4032) 五8,7(理SC 4032)(實驗)","['', '', '', '', '678', '', '']","《實驗類》
+限學號雙號選",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CHEM113&Crsname=有機化學（一）,,,False,化學系,CHEM113,1,不分班,"有機化學（一）
+ORGANIC CHEMISTRY (I)",3,期,True,60,0,0,60,廖軒宏,"四4(理SC 0008) 五5,6(理SC 0008)","['', '', '', '4', '56', '', '']",《講授類》,[],False
