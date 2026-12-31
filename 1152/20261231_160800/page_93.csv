@@ -1,0 +1,44 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=PAM616&Crsname=社區治理,,,False,公事碩,PAM616,0,不分班,"社區治理
+COMMUNITY GOVERNANCE",2,期,False,50,0,0,50,謝政勳,"三3,4(管CM 1035)","['', '', '34', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM506&Crsname=量化研究方法,,,False,人管碩,HRM506,0,不分班,"量化研究方法
+QUANTITATIVE RESEARCH METHODS",3,期,False,50,0,0,50,"李澄賢,王豫萱","一2,3,4(管CM 3051)","['234', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM507&Crsname=企業管理專案研究,,,False,人管碩,HRM507,1,不分班,"企業管理專案研究
+INDEPENDENT STUDIES IN CORPORATE MANAGEMENT",3,期,True,50,0,0,50,"李澄賢,王豫萱,謝慧賢","五1,B,5(管CM 3044)","['', '', '', '', '1B5', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM561&Crsname=質化研究方法,,,False,人管碩,HRM561,0,不分班,"質化研究方法
+QUALITATIVE RESEARCH METHODS",3,期,False,30,0,0,30,何佳澔,"四8,6,7(管CM 1036)","['', '', '', '678', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM603&Crsname=人力發展管理,,,False,人管碩,HRM603,0,不分班,"人力發展管理
+HUMAN RESOURCE DEVELOPMENT MANAGEMENT",3,期,False,30,0,0,30,謝慧賢,"一8,6,7(管CM 1036)","['678', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM613&Crsname=績效管理與人才發展,,,False,人管碩,HRM613,0,不分班,"績效管理與人才發展
+PERFORMANCE MANAGEMENT AND TALENT DEVELOPMENT",3,期,False,50,0,0,50,王豫萱,"五C,D,E(管CM 4112)","['', '', '', '', 'CDE', '', '']","《講授類》
+一般生碩2優先",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM632&Crsname=產業個案專題研討,,,False,人管碩,HRM632,0,不分班,"產業個案專題研討
+SEMINAR IN MANAGEMENT CASE APPLICATIONS",3,期,False,10,0,0,10,"段逸君,陳世哲","五2,3,4(管CM 1038)","['', '', '', '', '234', '', '']",《研討類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM655&Crsname=工作與文化,,,False,人管碩,HRM655,0,不分班,"工作與文化
+WORK AND CULTURE",3,期,False,30,0,0,30,葉致微,"三2,3,4(管CM 1036)","['', '', '234', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM676&Crsname=人工智慧在測驗下的相關應用與發展,,,False,人管碩,HRM676,0,不分班,"人工智慧在測驗下的相關應用與發展
+RELEVANT APPLICATIONS AND DEVELOPMENT OF ARTIFICIAL INTELLIGENCE IN MEASUREMENT",3,期,False,30,0,0,30,鄭怡玲,"二5,6,7(管CM 1036)","['', '567', '', '', '', '', '']",《研討類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ICM504&Crsname=質性研究方法,,,False,行銷傳播碩,ICM504,0,不分班,"質性研究方法
+QUALITATIVE RESEARCH METHODS",3,期,False,50,0,0,50,蕭蘋,"五8,6,7(管CM 2029)","['', '', '', '', '678', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ICM526&Crsname=行銷傳播策略,,,False,行銷傳播碩,ICM526,0,不分班,"行銷傳播策略
+MARKETING COMMUNICATIONS STRATEGY",3,期,False,50,0,0,50,鄭安授,"二C,D,E(管CM 2032)","['', 'CDE', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ICM531&Crsname=廣告與文化,,,False,行銷傳播碩,ICM531,0,不分班,"廣告與文化
+ADVERTISING AND CULTURE",3,期,False,50,0,0,50,蕭蘋,"一8,6,7(管CM 2029)","['678', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ICM534&Crsname=消費者心理與行為學,,,False,行銷傳播碩,ICM534,0,不分班,"消費者心理與行為學
+CONSUMER PSYCHOLOGY AND BEHAVIOR",3,期,False,50,0,0,50,周軒逸,"一C,D,E(管CM 2032)","['CDE', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ICM539&Crsname=策略寫作,,,False,行銷傳播碩,ICM539,0,不分班,"策略寫作
+STRATEGIC WRITING",3,期,False,50,0,0,50,鄭安授,"四8,6,7(管CM 2032)","['', '', '', '678', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ICM540&Crsname=廣告創意,,,False,行銷傳播碩,ICM540,0,不分班,"廣告創意
+ADVERTISING CREATIVITY",3,期,False,50,0,0,50,張榮華,"三D,E,F(管CM 2037)","['', '', 'DEF', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ICM558&Crsname=行銷傳播管理講座（二）,,,False,行銷傳播碩,ICM558,0,不分班,"行銷傳播管理講座（二）
+SEMINAR ON MARKETING COMMUNICATIONS (II)",1,期,False,50,0,0,50,蕭蘋,五C(管CM 2037),"['', '', '', '', 'C', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ICM559&Crsname=數位內容與社會網絡分析,,,False,行銷傳播碩,ICM559,0,不分班,"數位內容與社會網絡分析
+DIGITAL CONTENT  ANALYSIS AND SOCIAL NETWOK ANALYSIS",3,期,False,50,0,0,50,譚躍,"三5,6,7(管CM 2023)","['', '', '567', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ICM562&Crsname=媒體與民意研究,,,False,行銷傳播碩,ICM562,0,不分班,"媒體與民意研究
+MEDIA AND PUBLIC OPINION RESEARCH",3,期,False,50,0,0,50,譚躍,"一8,6,7(管CM 2032)","['678', '', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ICM642&Crsname=服務業行銷專題研究,,,False,行銷傳播碩,ICM642,0,不分班,"服務業行銷專題研究
+INDEPENDENT STUDIES IN SERVICE MARKETING",3,期,False,50,0,0,50,周軒逸,"五8,6,7(管CM 2032)","['', '', '', '', '678', '', '']","《獨立研究》
+限本所碩士班二年級研究生選修",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ICM643&Crsname=社群網路產業專題研究,,,False,行銷傳播碩,ICM643,0,不分班,"社群網路產業專題研究
+INDEPENDENT STUDIES IN WEB 2.0 INDUSTRY",3,期,False,50,0,0,50,王紹蓉,"二2,3,4(管CM 2032)","['', '234', '', '', '', '', '']","《獨立研究》
+限本所碩士班二年級研究生選修",[],False
