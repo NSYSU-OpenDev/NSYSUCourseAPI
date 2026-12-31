@@ -1,0 +1,52 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MOES437&Crsname=半導體物理導論,,,False,材光系,MOES437,3,不分班,"半導體物理導論
+INTRODUCTION TO SEMICONDUCTOR PHYSICS",3,期,False,50,0,0,50,"呂德,李明賢,林仕鑫,蘇威宏","二8,6,7(工MS 2001)","['', '678', '', '', '', '', '']","《講授類》
+台積電半導體人才培育計畫補助課程",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MOES452&Crsname=專題討論,,,False,材光系,MOES452,3,不分班,"專題討論
+SEMINAR",2,期,True,50,0,0,50,陳致光,二2(工MS 4019),"['', '2', '', '', '', '', '']","《研討類》
+材光系一般組選修，和全英組併班",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MOES452A&Crsname=專題討論,,,False,材光系,MOES452A,3,全英班,"專題討論
+SEMINAR",2,期,True,50,0,0,50,陳致光,二2(工MS 4019),"['', '2', '', '', '', '', '']","《研討類》
+全英組學生必須選修此課程，與一般組併班上課。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MOES454&Crsname=進階固態物理,,,False,材光系,MOES454,3,不分班,"進階固態物理
+ADVANCED SOLID STATE PHYSICS",3,期,False,55,0,0,55,李廣輝,"四2,3,4()","['', '', '', '234', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MOES456&Crsname=材料顯微分析實驗,,,False,材光系,MOES456,4,不分班,"材料顯微分析實驗
+EXPERIMENTS OF MATERIAL MICROANALYSIS",2,期,False,30,0,0,30,"張六文,李廣輝,王致傑,蔣酉旺,邱政維,郭哲男,郭紹偉","一2,3,4,B(工MS 4023)(實驗)","['234B', '', '', '', '', '', '']","《實驗類》
+台積電半導體人才培育計畫補助課程",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MOES457&Crsname=功能性高分子材料先進製程與應用,,,False,材光系,MOES457,4,不分班,"功能性高分子材料先進製程與應用
+ADVANCED PROCESSING AND APPLICATIONS OF FUNCTIONAL POLYMER MATERIALS",3,期,False,25,0,0,25,"蔣酉旺,邱政維,郭紹偉,陳致光","四2,3,4(工MS 4023)","['', '', '', '234', '', '', '']","《講授類》
+受限儀器數量和課程分組，限修人數25人",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CSE1005&Crsname=數位電子學,,,False,資工全英班,CSE1005,1,全英班,"數位電子學
+DIGITAL ELECTRONICS",3,期,True,50,0,0,50,郭可驥,"二5,6,7(工EC 5012)","['', '567', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CSE2002&Crsname=資料結構,,,False,資工全英班,CSE2002,1,全英班,"資料結構
+DATA STRUCTURES",3,期,True,50,0,0,50,楊惠芳,"四2,3,4(工EC 9032)","['', '', '', '234', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CSE2004&Crsname=計算機組織,,,False,資工全英班,CSE2004,2,全英班,"計算機組織
+COMPUTER ORGANIZATION",3,期,True,50,0,0,50,吳建澄,"二2,3,4(工EC 9032)","['', '234', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CSE2006&Crsname=機率學,,,False,資工全英班,CSE2006,2,全英班,"機率學
+PROBABILITY",3,期,True,50,0,0,50,陳嘉平,"三2,3,4(工EC 9032)","['', '', '234', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CSE3001&Crsname=演算法,,,False,資工全英班,CSE3001,2,全英班,"演算法
+ALGORITHMS",3,期,True,50,0,0,50,蔡崇煒,"四8,6,7(工EC 9032)","['', '', '', '678', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CSE3004&Crsname=電腦網路,,,False,資工全英班,CSE3004,3,全英班,"電腦網路
+COMPUTER NETWORK",3,期,True,50,0,0,50,邱勝敏,"五2,3,4(工EC 5012)","['', '', '', '', '234', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CSE3005&Crsname=編譯器製作,,,False,資工全英班,CSE3005,3,全英班,"編譯器製作
+DESIGN AND IMPLEMENTATION OF COMPILER",3,期,True,50,0,0,50,希家史提夫,"一8,6,7(工EC 1005)","['678', '', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CSE3006&Crsname=UNIX系統程式,,,False,資工全英班,CSE3006,3,全英班,"UNIX系統程式
+UNIX SYSTEM PROGRAMMING",3,期,True,50,0,0,50,希家史提夫,"一2,3,4(工EC 9032)","['234', '', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=CSE3007&Crsname=專題製作實驗（一）,,,False,資工全英班,CSE3007,3,全英班,"專題製作實驗（一）
+SPECIAL TOPICS LABORATORY (I)",1,期,True,50,0,0,50,柯拉飛,"五8,9,7(工EC 1005)(實驗)","['', '', '', '', '789', '', '']","《實驗類》
+限本系大三學生修習",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BM102&Crsname=會計學（二）,,,False,企管系,BM102,1,甲班,"會計學（二）
+ACCOUNTING (II)",3,期,True,50,0,0,50,王萬成,"四5,6,7(管CM 3015)","['', '', '', '567', '', '', '']","《講授類》
+限企管系(含雙主修、輔系)；會計學(一)不及格者不得選課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BM102A&Crsname=會計學（二）,,,False,企管系,BM102A,1,乙班,"會計學（二）
+ACCOUNTING (II)",3,期,True,50,0,0,50,羅勝議,"一2,3,4(管CM 3019)","['234', '', '', '', '', '', '']","《講授類》
+限企管系(含雙主修、輔系)；會計學(一)不及格不能選課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BM104&Crsname=會計學實習（二）,,,False,企管系,BM104,1,甲班,"會計學實習（二）
+ACCOUNTING PRACTICE (II)",1,期,False,50,0,0,50,王萬成,"四8,9(管CM 3015)(實驗)","['', '', '', '89', '', '', '']","《實習類》
+限企管系(含雙主修、輔系)",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BM104A&Crsname=會計學實習（二）,,,False,企管系,BM104A,1,乙班,"會計學實習（二）
+ACCOUNTING PRACTICE (II)",1,期,False,50,0,0,50,羅勝議,"一8,9(管CM 3019)(實驗)","['89', '', '', '', '', '', '']","《實習類》
+限企管系(含雙主修、輔系)",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BM106&Crsname=經濟學（二）,,,False,企管系,BM106,1,甲班,"經濟學（二）
+ECONOMICS(II)",3,期,True,50,0,0,50,彭聖翔,"五5,6,7(管CM 0052)","['', '', '', '', '567', '', '']","《講授類》
+限企管系(含雙主修、輔系)；併班上課",[],True

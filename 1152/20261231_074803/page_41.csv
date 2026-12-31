@@ -1,0 +1,50 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME210&Crsname=微機電製程實務,,,False,機電系,MEME210,2,甲班,"微機電製程實務
+EXPERIMENT OF MEMS FABRICATION PROCESS",2,期,True,50,0,0,50,張安鎰,"四1,4(工EN 4055-1)","['', '', '', '14', '', '', '']","《講授類》
+本課程須配合實驗設備彈性安排實驗時間，實驗室在工EV 2007、3007。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME210A&Crsname=微機電製程實務,,,False,機電系,MEME210A,2,乙班,"微機電製程實務
+EXPERIMENT OF MEMS FABRICATION PROCESS",2,期,True,50,0,0,50,張安鎰,四3(工EN 4055-1) 五4(工EC 3001),"['', '', '', '3', '4', '', '']","《講授類》
+本課程須配合實驗設備彈性安排實驗時間，實驗室在工EV 2007、3007。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME210B&Crsname=微機電製程實務,,,False,機電系,MEME210B,2,全英班,"微機電製程實務
+EXPERIMENT OF MEMS FABRICATION PROCESS",2,期,True,50,0,0,50,張安鎰,四2(工EN 4055-1) 五3(工EC 3001),"['', '', '', '2', '3', '', '']","《講授類》
+本課程須配合實驗設備彈性安排實驗時間，實驗室在工EV 2007、3007。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME212&Crsname=中等熱力學,,,False,機電系,MEME212,2,不分班,"中等熱力學
+INTERMEDIATE THERMODYNAMICS",3,期,False,50,0,0,50,鄭威利,"三5,6,7(工EN 2022)","['', '', '567', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME302&Crsname=流體力學,,,False,機電系,MEME302,2,甲班,"流體力學
+FLUID MECHANICS",3,期,True,50,0,0,50,廖俊忠,"二5,6,7(工EC 2003)","['', '567', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME302A&Crsname=流體力學,,,False,機電系,MEME302A,2,乙班,"流體力學
+FLUID MECHANICS",3,期,True,50,0,0,50,梁俊德,"二5,6,7(工EC 3003)","['', '567', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME302B&Crsname=流體力學,,,False,機電系,MEME302B,2,全英班,"流體力學
+FLUID MECHANICS",3,期,True,50,0,0,50,鄭威利,"二5,6,7(工EN 2022)","['', '567', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME308&Crsname=固力實驗,,,False,機電系,MEME308,3,甲班,"固力實驗
+MATERIAL TESTING LABORATORY",1,期,True,60,0,0,60,吳美玲,"一1,2,3(工EC 2006)(實驗)","['123', '', '', '', '', '', '']","《實驗類》
+實驗室在工EV 2015",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME308A&Crsname=固力實驗,,,False,機電系,MEME308A,3,乙班,"固力實驗
+MATERIAL TESTING LABORATORY",1,期,True,60,0,0,60,吳美玲,"一4,5,6(工EC 2006)(實驗)","['456', '', '', '', '', '', '']","《實驗類》
+實驗室在工EV 2015",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME308B&Crsname=固力實驗,,,False,機電系,MEME308B,3,全英班,"固力實驗
+MATERIAL TESTING LABORATORY",1,期,True,60,0,0,60,吳美玲,"一8,9,7(工EC 2006)(實驗)","['789', '', '', '', '', '', '']","《實驗類》
+實驗室在工EV 2015",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME309&Crsname=控制實驗,,,False,機電系,MEME309,3,甲班,"控制實驗
+CONTROL LABORATORY",1,期,True,60,0,0,60,李明展,"三5,6,7(工EC 2006)(實驗)","['', '', '567', '', '', '', '']","《實驗類》
+實驗室在工EV 2008",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME309A&Crsname=控制實驗,,,False,機電系,MEME309A,3,乙班,"控制實驗
+CONTROL LABORATORY",1,期,True,60,0,0,60,李明展,"二2,3,4(工EC 2006)(實驗)","['', '234', '', '', '', '', '']","《實驗類》
+實驗室在工EV 2008",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME309B&Crsname=控制實驗,,,False,機電系,MEME309B,3,全英班,"控制實驗
+CONTROL LABORATORY",1,期,True,60,0,0,60,李明展,"二5,6,7(工EC 2006)(實驗)","['', '567', '', '', '', '', '']","《實驗類》
+實驗室在工EV 2008",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME314&Crsname=微機電系統概論,,,False,機電系,MEME314,3,不分班,"微機電系統概論
+INTRODUCTION TO MICROELECTROMECHANICAL SYSTEMS",3,期,False,50,0,0,50,林哲信,"五5,6,7(工EN 3021)","['', '', '', '', '567', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME317&Crsname=電子封裝簡介,,,False,機電系,MEME317,3,不分班,"電子封裝簡介
+AN INTRODUCTION OF IC PACKAGING",3,期,False,70,0,0,70,張安鎰,"一8,6,7(工EC 3002)","['678', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME318&Crsname=機械振動,,,False,機電系,MEME318,4,不分班,"機械振動
+MECHANICAL VIBRATION",3,期,False,50,0,0,50,盧威廷,"三5,6,7(工EN 3021)","['', '', '567', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME328&Crsname=機械設計原理（二）,,,False,機電系,MEME328,3,不分班,"機械設計原理（二）
+PRINCIPLES OF MACHINE DESIGN(II)",3,期,False,50,0,0,50,蔡尚南,"一8,6,7(工EC 2003)","['678', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME329&Crsname=英文會議簡報與科技交流,,,False,機電系,MEME329,4,不分班,"英文會議簡報與科技交流
+ORAL PRESENTATIONS IN ENGLISH AND TECHNICAL COMMUNICATION",3,期,False,50,0,0,50,胡龍豪,"二5,6,7(工EC 3002)","['', '567', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME333&Crsname=中等熱傳學,,,False,機電系,MEME333,3,不分班,"中等熱傳學
+INTERMEDIATE HEAT TRANSFER",3,期,False,50,0,0,50,鄭威利,"五5,6,7(工EN 2022)","['', '', '', '', '567', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEME335&Crsname=綠色創新設計,,,False,機電系,MEME335,4,不分班,"綠色創新設計
+GREEN INNOVATIVE DESIGN",3,期,False,50,0,0,50,楊政融,"三5,6,7(工EC 3002)","['', '', '567', '', '', '', '']",《講授類》,[],True

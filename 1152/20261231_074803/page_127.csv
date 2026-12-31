@@ -1,0 +1,47 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM706&Crsname=產業專案研究,,,False,人管博,HRM706,2,不分班,"產業專案研究
+INDEPENDENT STUDIES IN INDUSTRY",3,期,True,50,0,0,50,陳旻男,"三A,1,B(管CM 3044)","['', '', 'A1B', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM713&Crsname=英文論文寫作（二）,,,False,人管博,HRM713,0,不分班,"英文論文寫作（二）
+PAPER WRITING IN ENGLISH (II)",3,期,False,10,0,0,10,紀乃文,"一8,6,7(管CM 4091)","['678', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM721&Crsname=研究方法專題研討,,,False,人管博,HRM721,0,不分班,"研究方法專題研討
+SEMINAR IN RESEARCH METHODS",3,期,False,50,0,0,50,李澄賢,"二2,3,4(管CM 3044)","['', '234', '', '', '', '', '']",《研討類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM749&Crsname=新興科技與人才評量研討,,,False,人管博,HRM749,0,不分班,"新興科技與人才評量研討
+SEMINAR ON EMERGING TECHNOLOGIES AND TALENT ASSESSMENT",3,期,False,50,0,0,50,鄭怡玲,"一1,B,5(管CM 3044)","['1B5', '', '', '', '', '', '']",《研討類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM750&Crsname=公司治理,,,False,人管博,HRM750,0,不分班,"公司治理
+CORPORATE GOVERNANCE",3,期,False,50,0,0,50,陳世哲,"四1,B,5(管CM 3044)","['', '', '', '1B5', '', '', '']",《研討類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM755&Crsname=工作情緒專題研討,,,False,人管博,HRM755,0,不分班,"工作情緒專題研討
+SEMINAR IN MOODS AND EMOTIONS AT WORK",3,期,False,10,0,0,10,紀乃文,"五2,3,4(管CM 4091)","['', '', '', '', '234', '', '']","《研討類》
+限修過""員工工作態度與行為研討""課程者修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HRM757&Crsname=員工工作態度與行為研討,,,False,人管博,HRM757,0,不分班,"員工工作態度與行為研討
+SEMINAR IN EMPLOYEE ATTITUDES AND BEHAVIORS AT WORK",3,期,False,20,0,0,20,紀乃文,"三5,6,7(管CM 1036)","['', '', '567', '', '', '', '']",《研討類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HCM701&Crsname=高等組織及管理理論,,,False,企醫管博,HCM701,1,不分班,"高等組織及管理理論
+ADVANCED MANAGEMENT THEORY",3,期,True,50,0,0,50,施欣宜,"二2,3,4(管CM 2021)","['', '234', '', '', '', '', '']","《講授類》
+與企管博併班",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HCM703&Crsname=高等統計分析（二）,,,False,企醫管博,HCM703,1,不分班,"高等統計分析（二）
+ADVANCED STATISTICAL ANALYSIS (II)",3,期,True,50,0,0,50,林芳伃,"一5,6,7(管CM 2021)","['567', '', '', '', '', '', '']","《講授類》
+與企管博併班",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HCM704&Crsname=高等醫務管理研究方法,,,False,企醫管博,HCM704,1,不分班,"高等醫務管理研究方法
+ADVANCED RESEARCH METHODOLOGY IN HEALTHCARE",3,期,True,50,0,0,50,葉淑娟,"二8,6,7(管CM 2021)","['', '678', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HCM704A&Crsname=高等醫務管理研究方法,,,False,企醫管博,HCM704A,2,不分班,"高等醫務管理研究方法
+ADVANCED RESEARCH METHODOLOGY IN HEALTHCARE",3,期,True,50,0,0,50,葉淑娟,"二8,6,7(管CM 2021)","['', '678', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=HCM708&Crsname=健康經濟評估,,,False,企醫管博,HCM708,0,不分班,"健康經濟評估
+HEALTH ECONOMIC EVALUATION",3,期,False,50,0,0,50,黃俊智,"四5,6,7(管CM 3035)","['', '', '', '567', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MBR702&Crsname=海洋生物科技專題研討（六）,,,True,海資博,MBR702,1,不分班,"海洋生物科技專題研討（六）
+SEMINAR IN MARINE BIOTECHNOLOGY (VI)",2,期,True,50,0,0,50,張鈞涵,"一6,7(海MB 2020)","['67', '', '', '', '', '', '']","《研討類》
+碩博士班併班上課。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MBR704&Crsname=海洋生態專題研討（六）,,,True,海資博,MBR704,1,不分班,"海洋生態專題研討（六）
+SEMINAR IN MARINE ECOLOGY (VI)",2,期,True,50,0,0,50,張桂祥,"一6,7(海MB 3013)","['67', '', '', '', '', '', '']","《研討類》
+碩博士班併班上課。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MBR708&Crsname=海洋化學資源專題研討（六）,,,True,海資博,MBR708,1,不分班,"海洋化學資源專題研討（六）
+SEMINAR IN MARINE CHEMICAL RESOURCES (VI)",2,期,True,50,0,0,50,翁靖如,"一6,7(海MB 2014)","['67', '', '', '', '', '', '']","《研討類》
+碩博士班併班上課。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MBR725&Crsname=高等海洋微生物學,,,False,海資博,MBR725,1,不分班,"高等海洋微生物學
+ADVANCED MARINE MICROBIOLOGY",2,期,False,50,0,0,50,王亮鈞,"二6,7(海MB 2009)","['', '67', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MBR727&Crsname=海洋化學生物學專題研究（六）,,,False,海資博,MBR727,1,不分班,"海洋化學生物學專題研究（六）
+INDEPENDENT STUDIES IN MARINE CHEMICAL BIOLOGY (VI)",2,期,False,50,0,0,50,"廖志中,李益銘,翁靖如,鄭源斌","三A,1()","['', '', 'A1', '', '', '', '']",《獨立研究》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MBR735&Crsname=水生生態專題研究（六）,,,False,海資博,MBR735,1,不分班,"水生生態專題研究（六）
+INDEPENDENT STUDIES IN AQUATIC ECOLOGY (６)",2,期,False,50,0,0,50,"劉商隱,張桂祥,林梅芳,林秀瑾,水晶","三A,1()","['', '', 'A1', '', '', '', '']",《獨立研究》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MBR738&Crsname=海洋生物科技專題研究（六）,,,False,海資博,MBR738,1,不分班,"海洋生物科技專題研究（六）
+INDEPENDENT STUDIES IN MARINE BIOTECHNOLOGY(VI)",2,期,False,50,0,0,50,"廖睿妘,李澤民,王亮鈞","三A,1()","['', '', 'A1', '', '', '', '']",《獨立研究》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MBR739&Crsname=海洋活性成分於線蟲平台：實驗設計與分析,,,False,海資博,MBR739,1,不分班,"海洋活性成分於線蟲平台：實驗設計與分析
+MARINE BIOACTIVE COMPOUNDS IN NEMATODE PLATFORM: EXPERIMENTAL DESIGN AND ANALYSIS",3,期,False,50,0,0,50,張鈞涵,"二2,3,4(海MB 3013)","['', '234', '', '', '', '', '']",《講授類》,[],True

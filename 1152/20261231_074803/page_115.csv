@@ -1,0 +1,52 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=SBF565&Crsname=商用英文實務（二）,,,False,國際資產所,SBF565,1,不分班,"商用英文實務（二）
+ENGLISH FOR BUSINESS (II)",1,期,False,100,0,0,100,李汀洧,四D(MS Teams),"['', '', '', 'D', '', '', '']","《講授類》
+本課程實際上課時間為19:00-19:50。本課程限國金學院學生加選。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=SBF572&Crsname=專題研究（二）,,,False,國際資產所,SBF572,2,不分班,"專題研究（二）
+INDEPENDENT STUDIES (II)",3,期,False,50,0,0,50,羅毅恩,"二2,3,4(文FA 3013)","['', '234', '', '', '', '', '']","《獨立研究》
+本課程限藝管所二年級以上選修",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=SBF573&Crsname=新興市場,,,False,國際資產所,SBF573,2,不分班,"新興市場
+EMERGING MARKETS",2,期,False,25,0,0,25,安大衛,,"['A', 'A', 'A', 'A', 'A234B', '', 'A']","《講授類》
+本課程包含前往越南實地參訪(預計4/25-5/1)，課程補助當地住宿與交通，機票由修課學生自付。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=SBF574&Crsname=企業財務與評價：永續實務應用,,,False,國際資產所,SBF574,1,不分班,"企業財務與評價：永續實務應用
+CORPORATE FINANCE, VALUATION AND SUSTAINABILITY",3,期,False,60,0,0,60,貝賽峰,"六8,9,7(85大樓3210教室)","['', '', '', '', '', '789', '']","《講授類》
+本課程實際上課時間為15:40-18:30。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=SBF575&Crsname=顧客關係管理,,,False,國際資產所,SBF575,1,不分班,"顧客關係管理
+CUSTOMER RELATIONSHIP MANAGEMENT",3,期,False,60,0,0,60,杰柏威,"三5,6,7(管CM 3022)","['', '', '567', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF504&Crsname=大數據與分析於金融業的實務,,,True,數位金融所,DSF504,1,不分班,"大數據與分析於金融業的實務
+THE PRACTICE OF BIG DATA AND ANALYSIS IN THE FINANCIAL INDUSTRY",3,期,True,60,0,0,60,王可言,,"['', '', '', '234', '', '', '']","《講授類》
+本課程限數金所(一般組)學生加選。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF504A&Crsname=大數據與分析於金融業的實務,,,True,數位金融所,DSF504A,1,不分班,"大數據與分析於金融業的實務
+THE PRACTICE OF BIG DATA AND ANALYSIS IN THE FINANCIAL INDUSTRY",3,期,True,60,0,0,60,王可言,,"['', '', '', '', '234', '', '']","《講授類》
+本課程限數金所(企業組)學生加選。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF505&Crsname=綠色金融工具與應用,,,False,數位金融所,DSF505,1,不分班,"綠色金融工具與應用
+GREEN FINANCIAL TOOLS AND APPLICATIONS",3,期,True,60,0,0,60,黃正忠,,"['', '', '', '', '23456789', '23456789CD', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF506&Crsname=人工智慧在金融界的應用,,,True,數位金融所,DSF506,1,不分班,"人工智慧在金融界的應用
+APPLICATION OF ARTIFICIAL INTELLIGENCE IN FINANCE",3,期,True,60,0,0,60,彭聰敏,,"['', '', '', '', '567', '', '']","《講授類》
+本課程限數金所(一般組)學生加選。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF506A&Crsname=人工智慧在金融界的應用,,,True,數位金融所,DSF506A,1,不分班,"人工智慧在金融界的應用
+APPLICATION OF ARTIFICIAL INTELLIGENCE IN FINANCE",3,期,True,60,0,0,60,王瑞民,,"['', '', '', '', '567', '', '']","《講授類》
+本課程限數金所(企業組)學生加選。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF507&Crsname=創新商業模式實作（二）,,,False,數位金融所,DSF507,1,不分班,"創新商業模式實作（二）
+IMPLEMENTATION OF INNOVATIVE BUSINESS MODELS (II)",1,期,True,60,0,0,60,"竹下誠二郎,蔡宏政",,"['', '', '', '', '8', '', '']","《獨立研究》
+本課程限數金所學生加選。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF510&Crsname=創新商業模式實作（四）,,,False,數位金融所,DSF510,2,不分班,"創新商業模式實作（四）
+IMPLEMENTATION OF INNOVATIVE BUSINESS MODELS (IV)",1,期,True,60,0,0,60,"竹下誠二郎,蔡宏政",,"['', '', '', '', '8', '', '']","《獨立研究》
+本課程限數金所學生加選。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF512&Crsname=電子商務,,,False,數位金融所,DSF512,1,不分班,"電子商務
+ELECTRONIC COMMERCE",3,期,False,60,0,0,60,杰柏威,"一2,3,4(管CM 1023)","['234', '', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF550&Crsname=氣候變遷與永續金融,,,False,數位金融所,DSF550,2,不分班,"氣候變遷與永續金融
+CLIMATE CHANGE AND SUSTAINABLE FINANCE",2,期,False,60,0,0,60,蔡宏政,"四8,9(85大樓3310教室)","['', '', '', '89', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF554&Crsname=開放型總體經濟與國際金融,,,False,數位金融所,DSF554,1,不分班,"開放型總體經濟與國際金融
+OPEN MACROECONOMICS AND INTERNATIONAL FINANCE",2,期,False,60,0,0,60,林建甫,,"['', '', '', '', '', '789CD', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF560&Crsname=商用英文實務（四）,,,False,數位金融所,DSF560,1,不分班,"商用英文實務（四）
+ENGLISH FOR BUSINESS (IV)",1,期,False,100,0,0,100,李汀洧,四E(MS Teams),"['', '', '', 'E', '', '', '']","《講授類》
+本課程實際上課時間為20:00-20:50。本課程限國金學院學生加選。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF562&Crsname=數位金融創新與道德規範,,,False,數位金融所,DSF562,1,不分班,"數位金融創新與道德規範
+DIGITAL FINANCIAL INNOVATION AND ETHICS",2,期,False,60,0,0,60,竹下誠二郎,,"['', '', '', '', '', '5678', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF566&Crsname=創業精神與韌性,,,False,數位金融所,DSF566,1,不分班,"創業精神與韌性
+ENTREPRENEURSHIP AND RESILIENCE",2,期,False,60,0,0,60,古納敏,"四6,7(85大樓3310教室)","['', '', '', '67', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=DSF567&Crsname=創意與創新管理,,,False,數位金融所,DSF567,1,不分班,"創意與創新管理
+CREATIVITY AND INNOVATION MANAGEMENT",3,期,False,60,0,0,60,竹下誠二郎,"一8,6,7(管CM 1023)","['678', '', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BIOS902&Crsname=碩士論文,,,False,生科碩專,BIOS902,2,不分班,"碩士論文
+MASTER THESIS",3,期,True,50,0,0,50,指導教授,"六5,6,7()","['', '', '', '', '', '567', '']",《研討類》,[],False

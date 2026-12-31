@@ -1,0 +1,50 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=UT634&Crsname=水中聲學專題研究（二）,,,False,海下科技碩,UT634,0,不分班,"水中聲學專題研究（二）
+INDEPENDENT STUDIES IN UNDERWATER ACOUSTICS (II)",2,期,False,50,0,0,50,"周佑誠,王兆璋,謝孟璋,邱永盛,陳信宏,魏瑞昌","一3,4(海MA 2052)","['34', '', '', '', '', '', '']",《獨立研究》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=UT634A&Crsname=水中聲學專題研究（二）,,,False,海下科技碩,UT634A,0,不分班,"水中聲學專題研究（二）
+INDEPENDENT STUDIES IN UNDERWATER ACOUSTICS (II)",2,期,False,50,0,0,50,"周佑誠,王兆璋,謝孟璋,邱永盛,陳信宏,魏瑞昌","一3,4(海MA 2052)","['34', '', '', '', '', '', '']",《獨立研究》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=UT635&Crsname=水下機電專題研究（二）,,,False,海下科技碩,UT635,0,不分班,"水下機電專題研究（二）
+INDEPENDENT STUDIES IN UNDERWATER MECHATRONICS (II)",2,期,False,50,0,0,50,"周佑誠,王兆璋,謝孟璋,邱永盛,陳信宏,魏瑞昌","一1,2(海MA 2052)","['12', '', '', '', '', '', '']",《獨立研究》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=UT635A&Crsname=水下機電專題研究（二）,,,False,海下科技碩,UT635A,0,不分班,"水下機電專題研究（二）
+INDEPENDENT STUDIES IN UNDERWATER MECHATRONICS (II)",2,期,False,50,0,0,50,"周佑誠,王兆璋,謝孟璋,邱永盛,陳信宏,魏瑞昌","一1,2(海MA 2052)","['12', '', '', '', '', '', '']",《獨立研究》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEC502&Crsname=海洋生態與保育專題討論（二）,,,False,海生保育碩,MEC502,1,不分班,"海洋生態與保育專題討論（二）
+SEMINAR IN MARINE ECOLOGY AND CONSERVATION（II）",1,期,True,20,0,0,20,"李宗賢,李欣",三6(海生館R 2002),"['', '', '6', '', '', '', '']","《研討類》
+請注意，上課地點在海生館。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEC504&Crsname=海洋生態與保育專題研究（二）,,,False,海生保育碩,MEC504,2,不分班,"海洋生態與保育專題研究（二）
+INDEPENDENT STUDIES IN MARINE ECOLOGY AND CONSERVATION（II）",3,期,True,10,0,0,10,"李宗賢,李欣,林裕䕒,黃奕臻","一C,D,E(各教師研究室)","['CDE', '', '', '', '', '', '']",《獨立研究》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEC509&Crsname=海洋生態與保育專題討論（四）,,,False,海生保育碩,MEC509,0,不分班,"海洋生態與保育專題討論（四）
+SEMINAR IN MARINE ECOLOGY AND CONSERVATION（IV）",1,期,False,20,0,0,20,塗子萱,三7(海MA 2022),"['', '', '7', '', '', '', '']",《研討類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEC510&Crsname=海洋生態學,,,True,海生保育碩,MEC510,1,不分班,"海洋生態學
+MARINE ECOLOGY",3,期,True,20,0,0,20,"李宗賢,李欣","二8,6,7(海生館R 2002)","['', '678', '', '', '', '', '']","《講授類》
+請注意，上課地點在海生館。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEC524&Crsname=海洋生態與保育特論,,,False,海生保育碩,MEC524,1,不分班,"海洋生態與保育特論
+SPECIAL TOPICS IN MARINE ECOLOGY AND CONSERVATION",3,期,False,20,0,0,20,"李宗賢,李欣","四8,6,7(海生館R 2002)","['', '', '', '678', '', '', '']","《講授類》
+請注意，上課地點在海生館。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEC525&Crsname=海洋保育醫學,,,False,海生保育碩,MEC525,0,不分班,"海洋保育醫學
+MARINE CONSERVATION MEDICINE",3,期,False,20,0,0,20,李宗賢,"三2,3,4(海生館)","['', '', '234', '', '', '', '']","《講授類》
+請注意，上課地點在海生館。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MEC526&Crsname=海洋生物多樣性之分子分析與實務,,,False,海生保育碩,MEC526,0,不分班,"海洋生物多樣性之分子分析與實務
+MOLECULAR APPROACHES TO MARINE BIODIVERSITY",2,期,False,20,0,0,20,李欣,"四3,4(海生館R 2002)","['', '', '', '34', '', '', '']","《講授類》
+請注意，上課地點在海生館。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=OWP503&Crsname=離岸風電書報討論（二）,,,False,離岸風電碩,OWP503,1,不分班,"離岸風電書報討論（二）
+SEMINAR IN OFFSHORE WIND POWER (Ⅱ)",2,期,False,50,0,0,50,葉博弘,"四6,7()","['', '', '', '67', '', '', '']",《演講/參訪》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=OWP505&Crsname=離岸風電書報討論（四）,,,False,離岸風電碩,OWP505,2,不分班,"離岸風電書報討論（四）
+SEMINAR IN OFFSHORE WIND POWER (Ⅳ)",2,期,False,50,0,0,50,陸曉筠,"四6,7()","['', '', '', '67', '', '', '']",《演講/參訪》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=OWP516&Crsname=離岸風電運維實務,,,False,離岸風電碩,OWP516,1,不分班,"離岸風電運維實務
+OPERATION AND MAINTENANCE OF OFFSHORE WIND FARMS",3,期,False,50,0,0,50,王右仁,"四3,4,B(海ME 2001)","['', '', '', '34B', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=IPS510&Crsname=探索式資料分析,,,False,政治碩,IPS510,0,不分班,"探索式資料分析
+EXPLORATORY DATA ANALYSIS",3,期,False,20,0,0,20,劉正山,"四5,6,7(社SS 3010-1)","['', '', '', '567', '', '', '']","《講授類》
+限兩年內修習過至少一門R相關課程，或已加入「政經大數據分析微學程」者",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=IPS511&Crsname=近代政治思想,,,False,政治碩,IPS511,0,不分班,"近代政治思想
+MODERN POLITICAL THOUGHT",3,期,False,50,0,0,50,楊尚儒,"二5,6,7(社SS 3008)","['', '567', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=IPS558&Crsname=比較政治,,,True,政治碩,IPS558,1,不分班,"比較政治
+COMPARATIVE POLITICS",3,期,True,40,0,0,40,張晉赫,"三5,6,7(社SS 3010-2)","['', '', '567', '', '', '', '']","《講授類》
+限政治所碩士生選修",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=IPS562&Crsname=中國政治經濟發展,,,False,政治碩,IPS562,0,不分班,"中國政治經濟發展
+POLITICAL AND ECONOMIC DEVELOPMENT IN CHINA",3,期,False,50,0,0,50,陳若蘭,"二5,6,7(社SS 3010-2)","['', '567', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=IPS603&Crsname=專題研究（二）,,,False,政治碩,IPS603,0,不分班,"專題研究（二）
+INDEPENDENT STUDIES(II)",3,期,False,50,0,0,50,陳宗巖,"五2,3,4()","['', '', '', '', '234', '', '']","《獨立研究》
+限政治所碩、博士生選修，選課前請先與指導教授討論。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=IPS603A&Crsname=專題研究（二）,,,False,政治碩,IPS603A,0,不分班,"專題研究（二）
+INDEPENDENT STUDIES(II)",3,期,False,50,0,0,50,劉正山,"五2,3,4()","['', '', '', '', '234', '', '']","《獨立研究》
+限政治所碩、博士生選修，選課前請先與指導教授討論。",[],False

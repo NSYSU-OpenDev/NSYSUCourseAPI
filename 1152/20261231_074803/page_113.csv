@@ -1,0 +1,61 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ISM585&Crsname=半導體特殊技術專論,,,False,半導體製造碩,ISM585,1,不分班,"半導體特殊技術專論
+SEMICONDUCTOR SPECIALTY TECHNOLOGIES",3,期,True,60,0,0,60,黃義佑,"一8,6,7(國IR 1001)","['678', '', '', '', '', '', '']","《講授類》
+網路選課期間先以創新半導體製造所學生修課為優先，外院、材料機電所及半導體封測所的學生於選課異常處理期間進行紙本加簽選修。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ISM592&Crsname=專題研究（一）,,,False,半導體製造碩,ISM592,1,不分班,"專題研究（一）
+INDEPENDENT STUDIES(I)",3,期,False,31,0,0,31,"張鼎張,李英杰,林勇志,林明德,林瑞欽,王俊明,謝佳旭,邱奎霖,陳信助,馬誠佑,黃仲平","六C,D,E(教授研究室)","['', '', '', '', '', 'CDE', '']","《獨立研究》
+網路選課期間先以創新半導體製造所學生修課為優先，外院、材料機電所及半導體封測所的學生於選課異常處理期間進行紙本加簽選修。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=ISM593&Crsname=智慧型微感測晶片設計專題,,,False,半導體製造碩,ISM593,1,不分班,"智慧型微感測晶片設計專題
+INDEPENDENT STUDIES IN SMART-SENSING MICROCHIPS DESIGN",3,期,False,5,0,0,5,黃義佑,"三5,6,7(國IR 6002K)","['', '', '567', '', '', '', '']","《獨立研究》
+網路選課期間先以創新半導體製造所學生修課為優先，外院、材料機電所及半導體封測所的學生於選課異常處理期間進行紙本加簽選修。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM646&Crsname=薄膜製程技術與實作,,,False,材料機電所,EMM646,1,不分班,"薄膜製程技術與實作
+THIN FILM PROCESS TECHNOLOGY AND PRACTICE",3,期,False,10,0,0,10,林瑞欽,"五2,3,4(工EC 3005)","['', '', '', '', '234', '', '']","《講授類》
+網路選課期間先以電子材料與機電整合研究所學生修課為優先，其他系所學生於選課異常處理期間進行紙本加簽選修。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM652&Crsname=感測元件,,,False,材料機電所,EMM652,1,不分班,"感測元件
+SENSORS",3,期,False,10,0,0,10,林瑞欽,"四8,6,7(國IR 6002J)","['', '', '', '678', '', '', '']","《講授類》
+網路選課期間先以電子材料與機電整合研究所學生修課為優先，其他系所學生於選課異常處理期間進行紙本加簽選修。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM654&Crsname=電子材料,,,True,材料機電所,EMM654,1,不分班,"電子材料
+ELECTRONIC MATERIALS",3,期,True,12,0,0,12,鍾秀瑩,"一2,3,4(國IR 6002J)","['234', '', '', '', '', '', '']","《講授類》
+網路選課期間先以電子材料與機電整合研究所學生修課為優先，其他系所學生於選課異常處理期間進行紙本加簽選修。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM656&Crsname=積層陶瓷元件,,,True,材料機電所,EMM656,1,不分班,"積層陶瓷元件
+MULTILAYER CERAMIC DEVICES",3,期,True,12,0,0,12,李英杰,"一5,6,7(國IR 6002J)","['567', '', '', '', '', '', '']","《講授類》
+網路選課期間先以電子材料與機電整合研究所學生修課為優先，其他系所學生於選課異常處理期間進行紙本加簽選修。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM659&Crsname=半導體設備,,,False,材料機電所,EMM659,1,不分班,"半導體設備
+SEMICONDUCTOR EQUIPMENT",3,期,False,5,0,0,5,謝佳旭,"四2,3,4(國IR 6002J)","['', '', '', '234', '', '', '']","《講授類》
+網路選課期間先以電子材料與機電整合研究所學生修課為優先，其他系所學生於選課異常處理期間進行紙本加簽選修。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM663&Crsname=陶瓷介電材料基礎理論與實習,,,True,材料機電所,EMM663,1,不分班,"陶瓷介電材料基礎理論與實習
+INTERNSHIP IN BASIC THEORY OF CERAMIC DIELECTRIC MATERIALS",3,期,True,8,0,0,8,胡慶利,"二8,2,3,4,5,6,7(國巨廠區)(實驗)","['', '2345678', '', '', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-甲組學生修課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM664&Crsname=電阻元件原理暨應用概論與實習,,,True,材料機電所,EMM664,1,不分班,"電阻元件原理暨應用概論與實習
+INTERNSHIP IN INTRODUCTION TO PRINCIPLE AND APPLICATION OF RESISTOR",3,期,True,8,0,0,8,楊凱勛,"三1,2,3,4,5,6,7(國巨廠區)(實驗)","['', '', '1234567', '', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-甲組學生修課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM668&Crsname=MLCC製程概要與實習（二）,,,True,材料機電所,EMM668,2,不分班,"MLCC製程概要與實習（二）
+INTERNSHIP IN INTRODUCTION OF MLCC MANUFACTURE PROCESS PART 2",3,期,True,2,0,0,2,李俊德,"二1,2,3,4(國巨廠區)(實驗)","['', '1234', '', '', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-甲組學生修課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM669&Crsname=鈦酸鋇粉末合成材料導論與實習,,,True,材料機電所,EMM669,2,不分班,"鈦酸鋇粉末合成材料導論與實習
+INTERNSHIP IN INTRODUCTION TO THE SYNTHESIS OF CERAMIC POWDER",3,期,True,2,0,0,2,徐豐麒,"二8,5,6,7(國巨廠區)(實驗)","['', '5678', '', '', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-甲組學生修課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM671&Crsname=統計與實驗設計實作,,,True,材料機電所,EMM671,1,不分班,"統計與實驗設計實作
+INTERNSHIP IN STATISTICS AND EXPERIMENTAL DESIGN",3,期,True,12,0,0,12,待聘,"二8,2,3,4,5,6,7(國IR 6002J)(實驗)","['', '2345678', '', '', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-乙組學生修課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM678&Crsname=初階企業實習,,,True,材料機電所,EMM678,1,不分班,"初階企業實習
+ENTRY-LEVEL CORPORATE INTERNSHIP",3,期,True,12,0,0,12,李英杰,"三1,2,3,4,5,6,7(國IR 6002J)(實驗)","['', '', '1234567', '', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-乙組學生修課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM684&Crsname=進階企業實習（三）,,,True,材料機電所,EMM684,2,不分班,"進階企業實習（三）
+ADVANCED CORPORATE INTERNSHIP（III）",3,期,True,2,0,0,2,熊學毅,"四1,2,3,4(雷科廠區)(實驗)","['', '', '', '1234', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-乙組學生修課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM684A&Crsname=進階企業實習（三）,,,True,材料機電所,EMM684A,2,不分班,"進階企業實習（三）
+ADVANCED CORPORATE INTERNSHIP（III）",3,期,True,2,0,0,2,陳金財,"四1,2,3,4(穎崴廠區)(實驗)","['', '', '', '1234', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-乙組學生修課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM684B&Crsname=進階企業實習（三）,,,True,材料機電所,EMM684B,2,不分班,"進階企業實習（三）
+ADVANCED CORPORATE INTERNSHIP（III）",3,期,True,2,0,0,2,林震,"四1,2,3,4(台虹廠區)(實驗)","['', '', '', '1234', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-乙組學生修課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM684C&Crsname=進階企業實習（三）,,,True,材料機電所,EMM684C,2,不分班,"進階企業實習（三）
+ADVANCED CORPORATE INTERNSHIP（III）",3,期,True,2,0,0,2,陳昭明,"四1,2,3,4(鈦昇廠區)(實驗)","['', '', '', '1234', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-乙組學生修課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM686&Crsname=進階企業實習（四）,,,True,材料機電所,EMM686,2,不分班,"進階企業實習（四）
+ADVANCED CORPORATE INTERNSHIP（IV）",3,期,True,2,0,0,2,熊學毅,"四8,5,6,7(雷科廠區)(實驗)","['', '', '', '5678', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-乙組學生修課",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EMM686A&Crsname=進階企業實習（四）,,,True,材料機電所,EMM686A,2,不分班,"進階企業實習（四）
+ADVANCED CORPORATE INTERNSHIP（IV）",3,期,True,2,0,0,2,陳金財,"四8,5,6,7(穎崴廠區)(實驗)","['', '', '', '5678', '', '', '']","《企業實習》
+限電子材料與機電整合研究所-乙組學生修課",[],False

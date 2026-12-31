@@ -1,0 +1,47 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BM836&Crsname=組織學習專題研討,,,False,企管博,BM836,0,不分班,"組織學習專題研討
+SEMINAR IN ORGANIZATIONAL LEARNING",3,期,False,50,0,0,50,林豪傑,"二2,3,4(管CM 1026)","['', '234', '', '', '', '', '']","《研討類》
+企業管理組;",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BM837&Crsname=組織理論專題研討,,,False,企管博,BM837,0,不分班,"組織理論專題研討
+INDEPENDENT STUDIES IN ORGANIZATION THEORY",3,期,False,50,0,0,50,王致遠,"二C,D,E(管CM 1032)","['', 'CDE', '', '', '', '', '']","《研討類》
+企業管理組;",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BM847&Crsname=產業經濟學專題研討,,,False,企管博,BM847,0,不分班,"產業經濟學專題研討
+SPECIAL TOPICS IN INDUSTRIAL ECONOMICS",3,期,False,50,0,0,50,吳基逞,"五8,6,7(管CM 4078)","['', '', '', '', '678', '', '']","《研討類》
+企業管理組;",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BM854&Crsname=組織雙元專題研討,,,False,企管博,BM854,0,不分班,"組織雙元專題研討
+SEMINAR IN ORGANIZATIONAL AMBIDEXTERITY",3,期,False,50,0,0,50,林杏娥,"四2,3,4(管CM 1026)","['', '', '', '234', '', '', '']","《研討類》
+企業管理組;",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=BM858&Crsname=亞太經貿環境專題研討,,,False,企管博,BM858,0,不分班,"亞太經貿環境專題研討
+SEMINAR IN ASIA-PACIFIC ECONOMIC AND TRADE ENVIRONMENT",3,期,False,50,0,0,50,林晉禾,"三5,6,7(管CM 1026)","['', '', '567', '', '', '', '']","《研討類》
+企業管理組;",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MIS701&Crsname=管理資訊系統研究,,,False,資管博,MIS701,0,不分班,"管理資訊系統研究
+MANAGEMENT INFORMATION SYSTEMS RESEARCH",3,期,False,50,0,0,50,徐士傑,"六2,3,4(管CM 2016)","['', '', '', '', '', '234', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MIS703&Crsname=研究方法（二）,,,False,資管博,MIS703,1,不分班,"研究方法（二）
+RESEARCH METHODOLOGY(II)",3,期,True,50,0,0,50,待聘,"一8,6,7(管CM 2016)","['678', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MIS705&Crsname=高等資管專題研討（二）,,,False,資管博,MIS705,1,不分班,"高等資管專題研討（二）
+SEMINAR IN ADVANCED INFORMATION SYSTEMS (II)",1,期,True,50,0,0,50,"李家瑩,李怡珍","四6,7(管CM 2016)","['', '', '', '67', '', '', '']",《研討類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MIS707&Crsname=高等資管專題研討（四）,,,False,資管博,MIS707,2,不分班,"高等資管專題研討（四）
+SEMINAR IN ADVANCED INFORMATION SYSTEMS (IV)",1,期,True,50,0,0,50,"李家瑩,李怡珍","四6,7(管CM 2016)","['', '', '', '67', '', '', '']",《研討類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=FM706&Crsname=財金專題評析（二）,,,False,財管博,FM706,1,不分班,"財金專題評析（二）
+FINANCIAL STUDIES REVIEW (II)",1,期,True,20,0,0,20,封之遠,二6(管CM 2020),"['', '6', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=FM709&Crsname=財務理論分析,,,False,財管博,FM709,0,不分班,"財務理論分析
+FINANCIAL THEORY ANALYSIS",3,期,False,50,0,0,50,廖源星,"一2,3,4(管CM 2020)","['234', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=FM803&Crsname=投資理論與實證研究,,,False,財管博,FM803,0,不分班,"投資理論與實證研究
+INVESTMENT THEORY AND EMPIRICAL STUDY",3,期,False,20,0,0,20,王昭文,"二2,3,4(管CM 2026)","['', '234', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=FM808&Crsname=財務模型與應用,,,False,財管博,FM808,0,不分班,"財務模型與應用
+FINANCIAL MODELING AND APPLICATIONS",3,期,False,20,0,0,20,劉名育,"五2,3,4(管CM 2020)","['', '', '', '', '234', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=FM809&Crsname=財金專題評析（四）,,,False,財管博,FM809,0,不分班,"財金專題評析（四）
+FINANCIAL STUDIES REVIEW (IV)",1,期,False,20,0,0,20,封之遠,二7(管CM 2020),"['', '7', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=FM812&Crsname=財務工程,,,False,財管博,FM812,0,不分班,"財務工程
+FINANCIAL ENGINEERING",3,期,False,20,0,0,20,蔡維哲,"五8,6,7(管CM 2020)","['', '', '', '', '678', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=FM817&Crsname=國際會計準則與權益評價,,,False,財管博,FM817,0,不分班,"國際會計準則與權益評價
+INTERNATIONAL FINANCIAL REPORTING STANDARDS AND EQUITY VALUATION",3,期,False,20,0,0,20,羅勝議,"四5,6,7(管CM 2026)","['', '', '', '567', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=PAM708&Crsname=高等公共事務管理,,,False,公事博,PAM708,1,不分班,"高等公共事務管理
+ADVANCED PUBLIC AFFAIRS MANAGEMENT",3,期,True,50,0,0,50,"張瓊婷,蔡錦昌","三5,6,7(管CM 1020)","['', '', '567', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=PAM727&Crsname=倫理與衝突,,,False,公事博,PAM727,2,不分班,"倫理與衝突
+ETHICS AND CONFLICT",2,期,True,50,0,0,50,吳偉寧,"二3,4(管CM 1020)","['', '34', '', '', '', '', '']","《講授類》
+限公事所博二以上修習",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=PAM754&Crsname=第三部門經營與社會參與,,,False,公事博,PAM754,0,不分班,"第三部門經營與社會參與
+THE MANAGEMENT AND SOCIAL PARTICIPATION OF THE THIRD SECTOR",2,期,False,50,0,0,50,蔡錦昌,"二8,7(管CM 1035)","['', '78', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=PAM756&Crsname=高等公共政策分析,,,False,公事博,PAM756,0,不分班,"高等公共政策分析
+ADVANCED PUBLIC POLICY ANALYSIS",3,期,False,50,0,0,50,彭渰雯,"四8,6,7(管CM 1035)","['', '', '', '678', '', '', '']",《講授類》,[],False
