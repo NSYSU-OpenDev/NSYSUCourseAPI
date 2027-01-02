@@ -1,0 +1,54 @@
+url,change,changeDescription,multipleCompulsory,department,id,grade,class,name,credit,yearSemester,compulsory,restrict,select,selected,remaining,teacher,room,classTime,description,tags,english
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH307&Crsname=機率論（二）,,,False,應數系,MATH307,2,不分班,"機率論（二）
+PROBABILITY THEORY (II)",3,期,False,50,0,0,50,李欣倫,"一2,3,4(理SC 4011)","['234', '', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH308&Crsname=代數學（二）,,,False,應數系,MATH308,3,不分班,"代數學（二）
+ALGEBRA (II)",3,期,False,50,0,0,50,王彩蓮,"一B,5,6(理SC 4027)","['B56', '', '', '', '', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH309&Crsname=複變函數論（二）,,,False,應數系,MATH309,3,不分班,"複變函數論（二）
+COMPLEX ANALYSIS (II)",3,期,False,50,0,0,50,黃毅青,"二5(理SC 4009-1) 五3,4(理SC 0012)","['', '5', '', '', '34', '', '']",《講授類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH403&Crsname=高等機率論（一）,,,False,應數系,MATH403,4,不分班,"高等機率論（一）
+ADVANCED PROBABILITY THEORY (I)",3,期,False,50,0,0,50,許柏翰,"五5,6,7(理SC 4011)","['', '', '', '', '567', '', '']","《講授類》
+與碩士班併班上課。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH428&Crsname=精算財務數學（二）,,,False,應數系,MATH428,3,不分班,"精算財務數學（二）
+ACTUARIAL FINANCIAL MATHEMATICS (II)",3,期,False,50,0,0,50,李欣倫,"二2,3,4(理SC 4011)","['', '234', '', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH429&Crsname=幾何拓樸,,,False,應數系,MATH429,3,不分班,"幾何拓樸
+GEOMETRIC TOPOLOGY",3,期,False,50,0,0,50,王以晟,"三3,4,B(理SC 4011)","['', '', '34B', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH430&Crsname=代數幾何（一）,,,False,應數系,MATH430,4,不分班,"代數幾何（一）
+ALGEBRAIC GEOMETRY (I)",3,期,False,50,0,0,50,陳延安,"三5(理SC 1003) 五2,3(理SC 4011)","['', '', '5', '', '23', '', '']","《講授類》
+與碩士班併班上課。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH445&Crsname=分析代數專題研討（二）,,,False,應數系,MATH445,4,不分班,"分析代數專題研討（二）
+SEMINAR IN ANALYSIS AND ALGEBRA (II)",3,期,False,50,0,0,50,翁鵬絜,"二5,6,7(理SC 4011-2)","['', '567', '', '', '', '', '']",《研討類》,[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH451&Crsname=數理統計,,,False,應數系,MATH451,3,不分班,"數理統計
+MATHEMATICAL STATISTICS",3,期,False,50,0,0,50,林建同,"五8,6,7(理SC 4009-1)","['', '', '', '', '678', '', '']","《講授類》
+與碩士班併班上課。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH456&Crsname=存活分析,,,False,應數系,MATH456,4,不分班,"存活分析
+SURVIVAL ANALYSIS",3,期,False,50,0,0,50,張中,"一8,6,7(理SC 4009-1)","['678', '', '', '', '', '', '']","《講授類》
+與碩士班併班上課。",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH457&Crsname=數據科學實務與創新,,,False,應數系,MATH457,4,不分班,"數據科學實務與創新
+PRACTICAL AND INNOVATIVE ANALYTICS IN DATA SCIENCE",3,期,False,15,0,0,15,鍾思齊,"一9(理SC 4009-1) 三5,6(理SC 4009-1)","['9', '', '56', '', '', '', '']","《講授類》
+修習本課程者，須全程參與為期兩週、於美國華盛頓大學舉辦之研習課程。修課前須已修畢微積分（一）及（二）。初選及加退選第一階段僅開放本系學生選課。其他修課相關規定將於開學第一週課堂中說明。外系學生若無法選課，請於選課異常處理階段辦理加簽。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=MATH463&Crsname=統計模擬,,,False,應數系,MATH463,4,不分班,"統計模擬
+STATISTICAL SIMULATION",3,期,False,50,0,0,50,施嘉翰,"二3,4(理SC 4009-1) 三4(理SC 4009-1)","['', '34', '4', '', '', '', '']","《講授類》
+與碩士班併班上課。",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EE1004&Crsname=微積分（二）,,,False,電機系,EE1004,1,甲班,"微積分（二）
+CALCULUS(II)",3,期,True,50,0,0,50,陳美如,"五5,6,7(工EC 1001)","['', '', '', '', '567', '', '']","《講授類》
+甲、乙班與物理系併班上課；本課程英語專班無法抵免",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EE1004A&Crsname=微積分（二）,,,False,電機系,EE1004A,1,乙班,"微積分（二）
+CALCULUS(II)",3,期,True,50,0,0,50,陳美如,"五5,6,7(工EC 1001)","['', '', '', '', '567', '', '']","《講授類》
+甲、乙班與物理系併班上課；本課程英語專班無法抵免",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EE1004B&Crsname=微積分（二）,,,False,電機系,EE1004B,1,全英班,"微積分（二）
+CALCULUS(II)",3,期,True,60,0,0,60,陳美如,"五2,3,4(工EC 1001)","['', '', '', '', '234', '', '']","《講授類》
+與物理系全英語班併班上課",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EE1201&Crsname=微分方程,,,False,電機系,EE1201,1,甲班,"微分方程
+DIFFERENTIAL EQUATIONS",3,期,True,60,0,0,60,莊子肇,"三5,6,7(工EC 1009)","['', '', '567', '', '', '', '']","《講授類》
+甲、乙班併班上課；本課程英語專班無法抵免",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EE1201A&Crsname=微分方程,,,False,電機系,EE1201A,1,乙班,"微分方程
+DIFFERENTIAL EQUATIONS",3,期,True,60,0,0,60,莊子肇,"三5,6,7(工EC 1009)","['', '', '567', '', '', '', '']","《講授類》
+甲、乙班併班上課；本課程英語專班無法抵免",[],False
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EE1201B&Crsname=微分方程,,,False,電機系,EE1201B,1,全英班,"微分方程
+DIFFERENTIAL EQUATIONS",3,期,True,75,0,0,75,吳珮歆,"三5,6,7(工EC 6019)","['', '', '567', '', '', '', '']",《講授類》,[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EE2007&Crsname=電工實驗（二）,,,False,電機系,EE2007,2,甲班,"電工實驗（二）
+ELECTRICAL ENGINEERING LAB. (II)",1,期,True,56,0,0,56,"謝東佑,陳有德","四5,6,7(工EC 6023)(實驗)","['', '', '', '567', '', '', '']","《實驗類》
+甲、乙、英文班併班上課",[],True
+https://selcrs.nsysu.edu.tw/menu5/showoutline.asp?SYEAR=115&SEM=2&CrsDat=EE2007A&Crsname=電工實驗（二）,,,False,電機系,EE2007A,2,乙班,"電工實驗（二）
+ELECTRICAL ENGINEERING LAB. (II)",1,期,True,56,0,0,56,"謝東佑,陳有德","四5,6,7(工EC 6023)(實驗)","['', '', '', '567', '', '', '']","《實驗類》
+甲、乙、英文班併班上課",[],True
